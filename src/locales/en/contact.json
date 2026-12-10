@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "Contact & Support | Book Your Journey to India | Indiara Tours",
+    "description": "Contact Indiara Tours specialists. We design your private tailor-made journey across India in Spanish, English, French, or German with a response within 24 hours."
+  },
+  "hero": {
+    "eyebrow": "PERSONALIZED ATTENTION",
+    "title": "We Are Here to Help Design Your Journey",
+    "description": "Get in touch with our international travel advisors to answer any questions or request a bespoke itinerary in Spanish, English, French, or German."
+  },
+  "cards": {
+    "whatsapp_title": "Direct WhatsApp",
+    "whatsapp_desc": "Fast response for immediate inquiries, itinerary questions, and on-route traveler support.",
+    "whatsapp_action": "Chat on WhatsApp",
+    "email_title": "Email",
+    "email_desc": "Send us your preferences and travel ideas; we will reply with a detailed itinerary proposal.",
+    "email_action": "Send Email",
+    "phone_title": "Phone Support",
+    "phone_desc": "Call us during working hours or schedule a consultation with one of our trip specialists.",
+    "phone_action": "Call Now",
+    "hours_title": "Business Hours",
+    "hours_desc": "Monday to Saturday: 09:00 - 20:00 (India Standard Time / IST). 24/7 assistance for travelers on route.",
+    "hours_val": "9:00 - 20:00 IST"
+  },
+  "form_section": {
+    "eyebrow": "CONTACT FORM",
+    "title": "Send Us a Message",
+    "subtitle": "Fill in the fields below and a destination specialist will reply promptly."
+  },
+  "cta": {
+    "eyebrow": "LOOKING FOR INSPIRATION?",
+    "title": "Discover our most requested itineraries.",
+    "description": "Explore our curated selection of private tours designed to showcase the finest highlights of every region.",
+    "btn_packages": "Explore Tour Packages"
+  },
+  "info_cards": {
+    "email_label": "Direct Email",
+    "email_title": "Write Directly to Us",
+    "email_desc": "We respond to all requests for information and tailor-made proposals within 24 hours.",
+    "email_aria": "Send email to {{email}}",
+    "whatsapp_label": "Instant Assistance",
+    "whatsapp_title": "WhatsApp & Phone",
+    "whatsapp_desc": "Chat with a travel specialist in real time to resolve questions regarding itineraries or travel visas.",
+    "whatsapp_aria": "Open WhatsApp conversation with Indiara Tours",
+    "hours_label": "Availability",
+    "hours_title": "Consultation Hours",
+    "hours_desc": "Monday to Sunday: 09:00 - 20:00 hrs IST.",
+    "hours_badge": "Active 24/7 concierge support for travelers on route in India",
+    "presence_label": "Presence & Operations",
+    "presence_title": "Khajuraho, MP",
+    "presence_desc": "Dedicated international traveler support. Direct coordination between destination and travelers worldwide.",
+    "presence_meta": "Service in Spanish, English, French & German"
+  }
+}

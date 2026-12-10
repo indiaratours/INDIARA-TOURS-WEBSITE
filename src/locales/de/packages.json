@@ -1,0 +1,166 @@
+{
+  "seo": {
+    "title": "Indien Reisepakete | Private & Exklusive Rundreisen | Indiara Tours",
+    "description": "Entdecken Sie unsere privaten Indien-Reiserouten: Rajasthan, Goldenes Dreieck, Varanasi, Khajuraho und Kerala. Maßgeschneiderte Reisen auf Spanisch, Englisch, Französisch und Deutsch."
+  },
+  "hero": {
+    "eyebrow": "REISEKATALOG",
+    "title": "Private Reiserouten durch Indien",
+    "description": "Maßgeschneiderte Routen, die Sie mit dem Komfort eines persönlichen Rundum-Services in Geschichte, Kultur und landschaftliche Vielfalt eintauchen lassen."
+  },
+  "intro": {
+    "lead": "Wählen Sie eine Region aus, um verfügbare Rundreisen zu erkunden, oder kontaktieren Sie uns für eine individuelle Reiseroute nach Ihren Wünschen."
+  },
+  "filters": {
+    "all": "Alle",
+    "northern-india": "Nordindien",
+    "central-north-india": "Zentral- & Nordindien",
+    "south-india": "Südindien",
+    "special-tours": "Besondere Reisen"
+  },
+  "results": {
+    "showing": "Angezeigt",
+    "of": "von",
+    "tours": "Reiserouten",
+    "found": "{{count}} Reiserouten gefunden"
+  },
+  "card": {
+    "badge_default": "Privatreise",
+    "cities": "Städte",
+    "duration": "Dauer",
+    "view_details": "Vollständigen Reiseverlauf ansehen",
+    "cta_inquire": "Informationen anfordern",
+    "destinations_label": "Ziele",
+    "days_suffix": "Tage",
+    "price_label": "Preis",
+    "price_value": "Auf Anfrage",
+    "price_note": "Maßgeschneiderte Privatreise"
+  },
+  "empty": {
+    "title": "Keine Reiserouten gefunden",
+    "description": "In dieser Kategorie sind derzeit keine Reisepakete verfügbar. Bitte wählen Sie eine andere Kategorie oder kontaktieren Sie uns direkt.",
+    "btn_reset": "Alle Reiserouten ansehen"
+  },
+  "cta": {
+    "eyebrow": "MASSGESCHNEIDERTE REISEN",
+    "title": "Suchen Sie eine exklusive, individuelle Rundreise?",
+    "description": "Wir kombinieren Destinationen, passen Reisedauern an, wählen Unterkünfte Ihrer bevorzugten Kategorie und integrieren besondere Aktivitäten ganz nach Ihrem Geschmack.",
+    "btn_contact": "Mit einem Berater sprechen"
+  },
+  "categories": [
+    {
+      "id": "all",
+      "slug": "alle",
+      "label": "Alle Rundreisen",
+      "description": "Vollständige Auswahl an exklusiven Privatreisen durch den gesamten indischen Subkontinent.",
+      "icon": "Compass"
+    },
+    {
+      "id": "northern-india",
+      "slug": "nordindien",
+      "label": "Nordindien",
+      "description": "Das Goldene Dreieck Delhi, Agra und Jaipur sowie prachtvolle Festungen und Paläste in Rajasthan.",
+      "icon": "Crown"
+    },
+    {
+      "id": "central-north-india",
+      "slug": "zentral-nordindien",
+      "label": "Zentral-Nordindien",
+      "description": "Die spirituelle Atmosphäre am Ganges in Varanasi und die kunstvollen Tempel von Khajuraho.",
+      "icon": "Sparkles"
+    },
+    {
+      "id": "south-india",
+      "slug": "suedindien",
+      "label": "Südindien",
+      "description": "Tropische Backwaters in Kerala, idyllische Teeplantagen und die faszinierende Malabarküste.",
+      "icon": "Palmtree"
+    },
+    {
+      "id": "special-tours",
+      "slug": "spezialreisen",
+      "label": "Besondere Reisen",
+      "description": "Thematische Rundreisen, spirituelle Vertiefungen und exklusive Expeditionsrouten.",
+      "icon": "Sparkles"
+    }
+  ],
+  "pagination": {
+    "aria": "Seitennavigation der Ergebnisse",
+    "prev": "Zurück",
+    "prev_aria": "Vorherige Seite",
+    "next": "Weiter",
+    "next_aria": "Nächste Seite",
+    "page_aria": "Gehe zu Seite {{num}}"
+  },
+  "special_tours": [
+    {
+      "id": "special-holi-tour",
+      "type": "special",
+      "category": "special-tours",
+      "title": "Spezielle Holi-Tour",
+      "tagline": "Fest der Farben",
+      "badge": "Besonderes Erlebnis",
+      "description": "Feiern Sie das authentische Holi-Fest in einem sicheren, privaten und respektvollen Rahmen. Genießen Sie traditionelle Musik, natürliche Bio-Farben und herzliche Gastfreundschaft mit persönlicher Betreuung.",
+      "highlights": [
+        "Sicherer & privater Rahmen",
+        "Natürliche organische Farbpulver",
+        "Traditionelle Musik & Festmahl"
+      ],
+      "whatsapp_message": "Hallo Indiara Tours, ich interessiere mich für das Spezielle Holi-Tour Erlebnis.",
+      "buttons": {
+        "whatsapp": "Per WhatsApp anfragen",
+        "contact": "Reise anpassen"
+      },
+      "image": {
+        "src": "https://images.unsplash.com/photo-1617184003107-0df15fea4903?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "alt": "Farbenfrohe Feier des Holi-Festes in Indien"
+      }
+    },
+    {
+      "id": "join-indian-wedding",
+      "type": "special",
+      "category": "special-tours",
+      "title": "Nehmen Sie an einer indischen Hochzeit teil",
+      "tagline": "Kulturelle Tradition & Glanz",
+      "badge": "Kulturelles Eintauchen",
+      "description": "Nehmen Sie als geschätzter Gast an einer authentischen indischen Hochzeitsfeier teil. Erleben Sie jahrhundertealte Zeremonien, kunstvolle Henna-Rituale (Mehendi), mitreißende Tänze und festliche königliche Bankette.",
+      "highlights": [
+        "Authentischer, herzlicher Empfang",
+        "Traditionelle Festkleidung",
+        "Live-Musik, Tänze & opulentes Festmahl"
+      ],
+      "whatsapp_message": "Hallo Indiara Tours, ich interessiere mich für das Nehmen Sie an einer indischen Hochzeit teil Erlebnis.",
+      "buttons": {
+        "whatsapp": "Per WhatsApp anfragen",
+        "contact": "Reise anpassen"
+      },
+      "image": {
+        "src": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1000&q=80",
+        "alt": "Traditionelle indische Hochzeitszeremonie mit prachtvollen Gewändern"
+      }
+    },
+    {
+      "id": "customize-your-india-tour",
+      "type": "special",
+      "category": "special-tours",
+      "title": "Gestalten Sie Ihre Indienreise",
+      "tagline": "100% Individuelle Reiseroute",
+      "badge": "100% Individuell",
+      "description": "Entwerfen Sie eine maßgeschneiderte Reiseroute ganz nach Ihren Vorstellungen, Reiseterminen und Vorlieben. Wählen Sie Ihre Lieblingsregionen, exklusive Palasthotels und private Guides für ein unvergleichliches Reiseerlebnis.",
+      "highlights": [
+        "Vollständig maßgeschneiderte Route",
+        "Eigener Chauffeur & Premium-Fahrzeug",
+        "Volle Flexibilität bei Reisedaten & Tempo"
+      ],
+      "whatsapp_message": "Hallo Indiara Tours, ich möchte eine individuelle maßgeschneiderte Reise durch Indien planen.",
+      "buttons": {
+        "whatsapp": "Per WhatsApp planen",
+        "contact": "Reise anpassen"
+      },
+      "image": {
+        "src": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
+        "alt": "Exklusive maßgeschneiderte Reisen und persönliche Erlebnisse in Indien"
+      }
+    }
+  ]
+}

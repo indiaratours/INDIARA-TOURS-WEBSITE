@@ -1,0 +1,218 @@
+{
+  "seo": {
+    "title": "Indien Fotogalerie | Reisen & Landschaften | Indiara Tours",
+    "description": "Entdecken Sie unsere visuelle Indien-Galerie: ikonische Monumente, heilige Tempel in Varanasi, Paläste in Rajasthan und tropische Landschaften in Kerala."
+  },
+  "hero": {
+    "eyebrow": "VISUELLE INSPIRATION",
+    "title": "Eine Reise durch die Sinne",
+    "description": "Erleben Sie Authentizität, jahrtausendealte Architektur und einzigartige Landschaften Indiens durch unsere sorgfältig kuratierte Fotosammlung."
+  },
+  "lightbox": {
+    "close_aria": "Bildansicht schließen",
+    "prev_aria": "Vorheriges Bild",
+    "next_aria": "Nächstes Bild",
+    "counter": "Bild {{current}} von {{total}}"
+  },
+  "cta": {
+    "eyebrow": "INSPIRIERT VON DIESEN EINDRÜCKEN?",
+    "title": "Erleben Sie diese Postkartenmotive hautnah.",
+    "description": "Jede Fotografie fängt einen echten Ort und Moment ein, den Sie auf unseren Privatreisen selbst erleben können.",
+    "btn_contact": "Jetzt planen",
+    "btn_packages": "Reisepakete Entdecken"
+  },
+  "items": [
+    {
+      "id": "gal-01",
+      "title": "Gruppe am Humayun-Mausoleum",
+      "location": "Neu-Delhi",
+      "src": "/images/Gallery-Img/Gallery1.webp",
+      "description": "Reisende versammelt in den roten Sandsteingärten vor dem majestätischen Humayun-Mausoleum unter blauem Himmel.",
+      "alt": "Reisegruppe lächelt gemeinsam vor dem Humayun-Mausoleum in Neu-Delhi",
+      "featured": true
+    },
+    {
+      "id": "gal-02",
+      "title": "Goldener Sonnenuntergang am Wasser",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery2.webp",
+      "description": "Warmer Sonnenuntergang über ruhigem Wasser, eingerahmt von Palmensilhouetten und sanften Hügeln am Horizont.",
+      "alt": "Goldene Sonne geht über ruhigem Wasser mit Palmen- und Bergsilhouetten unter",
+      "featured": false
+    },
+    {
+      "id": "gal-03",
+      "title": "Begegnung am Verzierten Tempel",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery3.webp",
+      "description": "Unsere Reisenden auf den Steinstufen vor dem kunstvoll gemeißelten Eingang eines historischen Sandsteintempels.",
+      "alt": "Reisegruppe posiert auf den Stufen eines alten geschnitzten Sandsteintempels",
+      "featured": true
+    },
+    {
+      "id": "gal-04",
+      "title": "Humayun durch das Steinfenster",
+      "location": "Neu-Delhi",
+      "src": "/images/Gallery-Img/Gallery4.webp",
+      "description": "Geometrischer Blick auf die Mogul-Architektur des Humayun-Mausoleums durch eine achteckige Steinöffnung.",
+      "alt": "Blick auf das Humayun-Mausoleum in Neu-Delhi durch ein achteckiges Steinfenster",
+      "featured": false
+    },
+    {
+      "id": "gal-05",
+      "title": "Feier des Holi-Festivals",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery5.webp",
+      "description": "Reisende in weißen Kurtas voller leuchtender Farbpulver genießen die ausgelassene Stimmung von Holi im Freien.",
+      "alt": "Reisegruppe in weißen Gewändern voller Farben feiert das Holi-Fest im Freien",
+      "featured": true
+    },
+    {
+      "id": "gal-06",
+      "title": "Lächeln und Farbenpracht zu Holi",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery6.webp",
+      "description": "Spontanes Holi-Porträt einer lächelnden Reisenden mit buntem Pulver im Gesicht und orangefarbenem Gulal.",
+      "alt": "Lächelnde Reisende mit Sonnenbrille und buntem Farbpulver hält orangefarbenes Holi-Pulver",
+      "featured": false
+    },
+    {
+      "id": "gal-07",
+      "title": "Blick auf Fort Amber mit Musikern",
+      "location": "Jaipur, Rajasthan",
+      "src": "/images/Gallery-Img/Gallery7.webp",
+      "description": "Gruppenfoto mit traditionellen Musikern auf einer Aussichtsterrasse vor der Kulisse von Fort Amber und den Hügeln.",
+      "alt": "Reisegruppe posiert mit lokalen Musikern vor dem Fort Amber in Jaipur, Rajasthan",
+      "featured": true
+    },
+    {
+      "id": "gal-08",
+      "title": "Traditioneller Kamelreiter",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery8.webp",
+      "description": "Reiter mit buntem Turban und weißem Gewand auf einem festlich geschmückten Kamel vor einer Terrakotta-Fassade.",
+      "alt": "Mann mit buntem Turban und weißer Kleidung auf einem geschmückten Kamel vor roter Fassade",
+      "featured": false
+    },
+    {
+      "id": "gal-09",
+      "title": "Gruppenerinnerung an Holi",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery9.webp",
+      "description": "Die gesamte Gruppe versammelt auf der Wiese nach einem unvergesslichen Morgen voller Musik, Farbe und Freude.",
+      "alt": "Lächelnde Reisegruppe in farbenfrohen weißen Kurtas auf einer Wiese beim Holi-Fest",
+      "featured": false
+    },
+    {
+      "id": "gal-10",
+      "title": "Hausboote unter Palmen",
+      "location": "Kerala",
+      "src": "/images/Gallery-Img/Gallery10.webp",
+      "description": "Bildcollage traditioneller hölzerner Hausboote auf den ruhigen, palmengesäumten Wasserwegen Keralas.",
+      "alt": "Collage traditioneller Hausboote auf den palmengesäumten Backwaters in Kerala",
+      "featured": true
+    },
+    {
+      "id": "gal-11",
+      "title": "Vor dem Turm des Qutub Minar",
+      "location": "Neu-Delhi",
+      "src": "/images/Gallery-Img/Gallery11.webp",
+      "description": "Reisegruppe im historischen Innenhof vor dem hoch aufragenden Sandsteinminarett des Qutub Minar.",
+      "alt": "Reisegruppe posiert im Steinhof vor dem Qutub Minar in Neu-Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-12",
+      "title": "Fröhliche Busfahrt mit Girlanden",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery12.webp",
+      "description": "Drei Reisende lachen gemeinsam im Reisebus mit Studentenblumen-Girlanden und bunten Holi-Farben im Gesicht.",
+      "alt": "Drei lächelnde Reisende im Reisebus mit orangefarbenen Blumengirlanden und Holi-Farben",
+      "featured": false
+    },
+    {
+      "id": "gal-13",
+      "title": "Besuch im Gurudwara Bangla Sahib",
+      "location": "Neu-Delhi",
+      "src": "/images/Gallery-Img/Gallery13.webp",
+      "description": "Reisende mit orangefarbenen Kopfbedeckungen am heiligen Wasserbecken des Sikh-Tempels Gurudwara Bangla Sahib.",
+      "alt": "Drei Reisende mit orangefarbenen Kopftüchern am heiligen Teich des Gurudwara Bangla Sahib in Neu-Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-14",
+      "title": "Erkundung des Qutub-Komplexes",
+      "location": "Neu-Delhi",
+      "src": "/images/Gallery-Img/Gallery14.webp",
+      "description": "Drei Reisende in der Morgensonne vor der monumentalen Silhouette des Qutub Minar.",
+      "alt": "Drei Reisende lächeln im Steinhof des Qutub-Minar-Komplexes in Neu-Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-15",
+      "title": "Heiterer Moment in Galta Ji",
+      "location": "Jaipur, Rajasthan",
+      "src": "/images/Gallery-Img/Gallery15.webp",
+      "description": "Spontaner Schnappschuss einer lachenden Reisenden mit einem neugierigen Affen auf ihrer Schulter in Galta Ji.",
+      "alt": "Lächelnde Reisende beim Fotografieren mit einem Affen auf der Schulter in Galta Ji, Jaipur",
+      "featured": true
+    },
+    {
+      "id": "gal-16",
+      "title": "Herzlicher Empfang mit Blumen",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery16.webp",
+      "description": "Zwei Reisende winken fröhlich mit traditionellen gelben und orangefarbenen Blumengirlanden zur Begrüßung.",
+      "alt": "Zwei lächelnde Reisende winken mit gelb-orangefarbenen Willkommensgirlanden",
+      "featured": false
+    },
+    {
+      "id": "gal-17",
+      "title": "Säulengänge am Qutub Minar",
+      "location": "Neu-Delhi",
+      "src": "/images/Gallery-Img/Gallery17.webp",
+      "description": "Ein Paar vor den alten geschnitzten Sandsteinkolonnaden und dem historischen Turm des Qutub Minar.",
+      "alt": "Paar lächelt vor alten Steinsäulen und dem Qutub Minar in Neu-Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-18",
+      "title": "Alte Reliefs am Tempeleingang",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery18.webp",
+      "description": "Ein Paar vor dem detailreich gemeißelten Eingang eines alten Sandsteintempels mit historischen Steinreliefs.",
+      "alt": "Paar vor dem kunstvoll verzierten Eingang eines alten Sandsteintempels",
+      "featured": false
+    },
+    {
+      "id": "gal-19",
+      "title": "Festlicher Gruppenstart am Hotel",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery19.webp",
+      "description": "Die gesamte Gruppe versammelt sich mit Blumengirlanden vor dem Hotel zu einem festlichen Reisetag.",
+      "alt": "Reisegruppe mit orangefarbenen Blumengirlanden gemeinsam vor einem Hoteleingang",
+      "featured": false
+    },
+    {
+      "id": "gal-20",
+      "title": "Nebliger Morgen in der Jama Masjid",
+      "location": "Neu-Delhi",
+      "src": "/images/Gallery-Img/Gallery20.webp",
+      "description": "Vier Reisende im weitläufigen roten Sandsteinhof der Moschee Jama Masjid an einem nebligen Morgen.",
+      "alt": "Vier Reisende im Hof der Jama-Masjid-Moschee in Neu-Delhi an einem nebligen Morgen",
+      "featured": true
+    }
+  ],
+  "ui": {
+    "view_photo": "Foto ansehen",
+    "zoom_aria": "Foto vergrößern: {{title}} ({{location}})",
+    "pagination_aria": "Galerie-Seitennavigation",
+    "prev_page": "Zurück",
+    "prev_aria": "Vorherige Seite",
+    "next_page": "Weiter",
+    "next_aria": "Nächste Seite",
+    "page_aria": "Gehe zu Seite {{num}}",
+    "lightbox_aria": "Vollbild-Fotobetrachter",
+    "grid_aria": "Galerie-Fotosammlung"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "seo": {
+    "title": "Testimonios y Opiniones de Viajeros | Indiara Tours",
+    "description": "Descubre las opiniones, valoraciones y experiencias reales de viajeros internacionales que han recorrido la India con Indiara Tours."
+  },
+  "hero": {
+    "eyebrow": "EXPERIENCIAS REALES",
+    "title": "La Huella de Nuestros Viajeros",
+    "description": "Historias, sensaciones y recuerdos de quienes confiaron en nosotros para vivir un viaje transformador por la India."
+  },
+  "stats": {
+    "rating_val": "4.9 / 5",
+    "rating_label": "Valoración media verificada",
+    "travelers_val": "+1.200",
+    "travelers_label": "Viajeros acompañados",
+    "satisfaction_val": "99%",
+    "satisfaction_label": "Recomienda viajar con nosotros"
+  },
+  "sources": {
+    "google": "Google Reviews",
+    "tripadvisor": "Tripadvisor",
+    "direct": "Opinión Directa",
+    "video": "Vídeo Testimonio"
+  },
+  "verified_badge": "Viajero verificado",
+  "video_modal": {
+    "close_aria": "Cerrar modal de vídeo",
+    "title": "Vídeo Testimonio de Viajeros",
+    "tagline": "Experiencias contadas en primera persona."
+  },
+  "cta": {
+    "eyebrow": "TU HISTORIA COMIENZA AQUÍ",
+    "title": "¿Listo para escribir tu propio relato de viaje?",
+    "description": "Permítenos diseñar una experiencia personalizada que supere todas tus expectativas.",
+    "btn_contact": "Hablar con un Asesor",
+    "btn_packages": "Ver Paquetes Recomendados"
+  },
+  "items": [
+    {
+      "id": "rev-01",
+      "author": "Laura Fernández & Miguel Torres",
+      "country": "España (Barcelona)",
+      "tripTitle": "Triángulo Dorado Clásico",
+      "travelDate": "Octubre 2026",
+      "type": "text",
+      "reviewText": "Nuestra experiencia en India fue maravillosa. Desde nuestra llegada a Delhi, todo estuvo muy bien organizado. Nuestro conductor siempre fue puntual y el guía en español nos explicó la historia de cada lugar con mucha paciencia. El Taj Mahal fue simplemente espectacular. Sin duda, volveríamos a viajar con ellos.",
+      "source": "google",
+      "sourceLabel": "Google Reviews",
+      "rating": 5,
+      "videoUrl": null,
+      "videoEmbedUrl": null,
+      "videoThumbnail": null,
+      "verified": true
+    },
+    {
+      "id": "rev-02",
+      "author": "Sofía Ramírez",
+      "country": "México (Guadalajara)",
+      "tripTitle": "Triángulo Dorado",
+      "travelDate": "Septiembre 2026",
+      "type": "text",
+      "reviewText": "Al principio teníamos algunas dudas sobre viajar por India por nuestra cuenta, pero Indiara Tours hizo que todo fuera mucho más sencillo. Los hoteles, los traslados y las visitas estuvieron perfectamente coordinados. Nos encantó especialmente Jaipur y sus mercados tradicionales. En algunos trayectos hubo pequeños retrasos, pero la atención del equipo fue excelente.",
+      "source": "tripadvisor",
+      "sourceLabel": "Tripadvisor",
+      "rating": 4.5,
+      "videoUrl": null,
+      "videoEmbedUrl": null,
+      "videoThumbnail": null,
+      "verified": true
+    },
+    {
+      "id": "rev-03",
+      "author": "Andrés Molina & Patricia Rojas",
+      "country": "Chile (Santiago)",
+      "tripTitle": "Esplendor de Rajastán",
+      "travelDate": "Octubre 2026",
+      "type": "text",
+      "reviewText": "Hicimos un recorrido de 12 días por Rajasthan y quedamos encantados. Cada ciudad tenía algo especial, pero Udaipur fue nuestra favorita. Los hoteles tenían mucho encanto y siempre tuvimos ayuda cuando la necesitamos. Se agradece muchísimo poder comunicarse en español durante todo el viaje. Una experiencia que recomendamos sin dudarlo.",
+      "source": "direct",
+      "sourceLabel": "Opinión Directa",
+      "rating": 5,
+      "videoUrl": null,
+      "videoEmbedUrl": null,
+      "videoThumbnail": null,
+      "verified": true
+    }
+  ],
+  "ui": {
+    "pagination_aria": "Paginación de testimonios",
+    "prev_page": "Anterior",
+    "prev_aria": "Página anterior de testimonios",
+    "next_page": "Siguiente",
+    "next_aria": "Página siguiente de testimonios",
+    "page_aria": "Ir a la página {{num}}",
+    "rating_aria": "Valoración: {{rating}} de 5 estrellas",
+    "play_aria": "Reproducir vídeo testimonio de {{author}}",
+    "empty_eyebrow": "Compromiso de Autenticidad",
+    "empty_title": "Próximamente: Las Historias Reales de Nuestros Viajeros",
+    "empty_desc": "En Indiara Tours creemos firmemente en la transparencia absoluta. No añadimos reseñas falsas ni compramos valoraciones. Esta sección se nutre exclusivamente de vivencias y valoraciones compartidas por viajeros reales.",
+    "empty_btn": "Planifica Tu Viaje",
+    "empty_btn_contact": "Contactar con un Asesor"
+  }
+}

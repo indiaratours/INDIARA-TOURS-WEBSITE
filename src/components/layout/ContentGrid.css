@@ -1,0 +1,66 @@
+/* ==========================================================================
+   CONTENT GRID COMPONENT STYLES
+   ========================================================================== */
+
+.content-grid {
+  display: grid;
+  width: 100%;
+}
+
+/* Gap variants */
+.content-grid--gap-sm {
+  gap: var(--space-4);
+}
+
+.content-grid--gap-md {
+  gap: var(--space-6);
+}
+
+.content-grid--gap-lg {
+  gap: var(--space-8);
+}
+
+.content-grid--gap-xl {
+  gap: var(--space-12);
+}
+
+/* Column Variants */
+.content-grid--cols-1 {
+  grid-template-columns: 1fr;
+}
+
+.content-grid--cols-2 {
+  grid-template-columns: 1fr;
+}
+
+.content-grid--cols-3 {
+  grid-template-columns: 1fr;
+}
+
+.content-grid--cols-4 {
+  grid-template-columns: 1fr;
+}
+
+/* Tablet: >= 640px */
+@media (min-width: 640px) {
+  .content-grid--cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .content-grid--cols-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .content-grid--cols-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop: >= 1024px */
+@media (min-width: 1024px) {
+  .content-grid--cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .content-grid--cols-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+

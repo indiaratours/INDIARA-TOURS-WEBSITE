@@ -1,0 +1,213 @@
+{
+  "seo": {
+    "title": "Sobre Nosotros | Agencia Especializada en Viajes a la India | Indiara Tours",
+    "description": "Conoce a Indiara Tours: agencia boutique especializada en viajes privados y personalizados por la India en español, inglés, francés y alemán, con asistencia personal 24/7."
+  },
+  "hero": {
+    "eyebrow": "QUIÉNES SOMOS",
+    "title": "Un Puente Cultural Entre Viajeros Internacionales y la India",
+    "description": "Creemos que viajar a la India debe ser una experiencia transformadora, segura y profundamente enriquecedora, vivida en tu propio idioma."
+  },
+  "story": {
+    "eyebrow": "Nuestra Historia",
+    "title": "Nacidos para Transformar la Experiencia de Viajar a la India",
+    "p1": "La India es un país de contrastes deslumbrantes, espiritualidad milenaria y una riqueza arquitectónica inigualable. Sin embargo, para muchos viajeros internacionales, planificar una expedición aquí solía suponer enfrentarse a barreras idiomáticas, agencias impersonales y paquetes turísticos estandarizados con paradas comerciales innecesarias.",
+    "p2": "Indiara Tours nació con un propósito claro y transparente: ofrecer una alternativa auténtica, refinada y humana. Creemos firmemente que la mejor manera de descubrir la magia del Taj Mahal, los palacios de Rajastán o los remansos de Kerala es a través de un viaje privado, guiado por profesionales locales en español, inglés, francés y alemán que comprenden la sensibilidad de cada viajero.",
+    "p3": "Cuidamos de cada detalle logístico —desde la selección de hoteles con encanto patrimonial hasta el recibimiento personalizado en el aeropuerto— para que tu única misión sea sumergirte y emocionarte con la India.",
+    "f1_title": "Itinerarios a Tu Ritmo",
+    "f1_desc": "Sin prisas ni grupos masificados. Cada jornada se adapta a tus intereses y curiosidad.",
+    "f2_title": "Seguridad y Confort Total",
+    "f2_desc": "Vehículos climatizados modernos, chófer particular y asistencia personalizada en español, inglés, francés y alemán.",
+    "f3_title": "Conexión Humana Real",
+    "f3_desc": "Guías locales que aman su tierra y transmiten su cultura en tu idioma (español, inglés, francés o alemán).",
+    "badge_num": "100%",
+    "badge_lbl": "Viajes Privados y Personalizados",
+    "highlights": [
+      {
+        "icon": "Compass",
+        "title": "Itinerarios a Tu Ritmo",
+        "description": "Sin prisas ni grupos masificados. Cada jornada se adapta a tus intereses y curiosidad."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Seguridad y Confort Total",
+        "description": "Vehículos climatizados modernos, chófer particular y asistencia personalizada en español, inglés, francés y alemán."
+      },
+      {
+        "icon": "HeartHandshake",
+        "title": "Conexión Humana Real",
+        "description": "Guías locales que aman su tierra y transmiten su cultura en tu propio idioma."
+      }
+    ]
+  },
+  "mv": {
+    "eyebrow": "Compromiso y Futuro",
+    "title": "Misión y Visión de Indiara Tours",
+    "subtitle": "Los cimientos que guían cada uno de nuestros itinerarios y definen nuestra relación con los viajeros.",
+    "mission_badge": "Nuestra Razón de Ser",
+    "mission_title": "Nuestra Misión",
+    "mission_text": "Diseñar y ejecutar viajes privados, seguros y memorables en la India, ofreciendo a viajeros internacionales un puente cultural directo mediante guías oficiales en español, inglés, francés y alemán, chóferes experimentados y alojamientos seleccionados con esmero, garantizando precios honestos y atención personalizada 24/7.",
+    "mission_point1": "Traducción cultural sin barreras idiomáticas.",
+    "mission_point2": "Logística meticulosa y soporte continuo en ruta.",
+    "mission_point3": "Cero intermediarios innecesarios ni comisiones ocultas.",
+    "vision_badge": "Hacia Dónde Vamos",
+    "vision_title": "Nuestra Visión",
+    "vision_text": "Consolidarnos como la agencia boutique de referencia para viajes privados en el subcontinente indio, reconocida internacionalmente por la calidad humana de su equipo, el rigor ético de sus operaciones y la capacidad de crear viajes respetuosos con las comunidades locales y el patrimonio.",
+    "vision_point1": "Turismo sostenible que impacta positivamente.",
+    "vision_point2": "Excelencia e innovación continua en el servicio.",
+    "vision_point3": "Relaciones de confianza y lealtad con cada viajero."
+  },
+  "values": {
+    "eyebrow": "Nuestros Pilares",
+    "title": "Los Valores que Guían Nuestro Trabajo Diario",
+    "v1_title": "Autenticidad y Respeto Cultural",
+    "v1_desc": "Mostramos la India real con honestidad y admiración, apoyando artesanos y comunidades locales.",
+    "v2_title": "Atención Personalizada 24/7",
+    "v2_desc": "Acompañamiento continuo desde el primer contacto hasta tu regreso a casa, en español, inglés, francés o alemán.",
+    "v3_title": "Transparencia Total",
+    "v3_desc": "Presupuestos claros, inclusiones detalladas y sin cargos imprevistos de última hora.",
+    "v4_title": "Seguridad y Confort",
+    "v4_desc": "Transporte de alta gama, conductores de máxima confianza y alojamientos auditados periódicamente.",
+    "subheading": "La ética y la pasión que guían la forma en que cuidamos de ti en cada rincón de la India.",
+    "items": [
+      {
+        "icon": "Compass",
+        "title": "Autenticidad Cultural",
+        "description": "Mostramos la India real sin filtros artificiales ni montajes turísticos, fomentando el respeto hacia sus costumbres ancestrales."
+      },
+      {
+        "icon": "HeartHandshake",
+        "title": "Atención Humana y Cercana",
+        "description": "Tratamos a cada viajero como un invitado de honor, acompañándote con calidez y dedicación desde la primera consulta hasta tu vuelo de regreso."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Transparencia Absoluta",
+        "description": "Cotizaciones detalladas, sin costes ocultos ni comisiones comerciales forzadas en tiendas de souvenirs."
+      },
+      {
+        "icon": "Car",
+        "title": "Seguridad y Confort",
+        "description": "Flota propia de vehículos climatizados inspeccionados y conductores profesionales que priorizan tu tranquilidad en ruta."
+      },
+      {
+        "icon": "Leaf",
+        "title": "Turismo Responsable",
+        "description": "Colaboramos con guías y conductores locales, apoyamos la artesanía tradicional y fomentamos prácticas respetuosas con el entorno."
+      },
+      {
+        "icon": "Sliders",
+        "title": "Flexibilidad Privada",
+        "description": "Tu viaje te pertenece: ajustamos horarios, paradas fotográficas y tiempos de descanso según tus preferencias del día a día."
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "Nuestro Equipo",
+    "title": "Especialistas Locales que Hablan Tu Mismo Idioma",
+    "subtitle": "Una red de profesionales apasionados dedicados a cuidar de tu viaje en todo momento.",
+    "stat1_val": "100%",
+    "stat1_label": "Guías Oficiales en 4 Idiomas",
+    "stat2_val": "+15",
+    "stat2_label": "Años de Experiencia en Turismo",
+    "stat3_val": "24/7",
+    "stat3_label": "Asistencia Directa por WhatsApp y Teléfono",
+    "badge": "Red Sobre el Terreno",
+    "heading": "Nuestros Especialistas y Red de Expertos Locales",
+    "subheading": "Detrás de cada experiencia en Indiara Tours existe un equipo coordinado de profesionales que aseguran tu confort, seguridad y enriquecimiento cultural en cada ciudad.",
+    "note": "* En Indiara Tours valoramos la honestidad: no publicamos perfiles simulados. Cada uno de nuestros guías y conductores asignados a tu viaje te será presentado con nombre y acreditación oficial antes de tu llegada.",
+    "pillars": [
+      {
+        "icon": "Compass",
+        "role": "Guías Oficiales Hispanohablantes",
+        "scope": "Delhi, Rajastán, Agra, Benarés y Sur de la India",
+        "description": "Profesionales acreditados con titulación oficial de turismo y amplio dominio del idioma español, especializados en transmitir la historia viva, arquitectura y espiritualidad de cada región."
+      },
+      {
+        "icon": "Shield",
+        "role": "Chóferes Privados de Confianza",
+        "scope": "Red de traslados interurbanos y urbanos",
+        "description": "Conductores locales experimentados y comprometidos con una conducción segura, prudente y puntual, garantizando vehículos limpios, climatizados y provistos de agua embotellada."
+      },
+      {
+        "icon": "HeartHandshake",
+        "role": "Coordinadores de Asistencia 24/7",
+        "scope": "Soporte y logística en destino",
+        "description": "Especialistas bilingües que supervisan cada etapa del itinerario, disponibles permanentemente para resolver cualquier consulta o imprevisto y asegurar una estancia fluida."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "¿HABLAMOS DE TU VIAJE?",
+    "title": "Empieza a diseñar tu experiencia en la India hoy mismo.",
+    "description": "Cuéntanos tus intereses y diseñaremos un itinerario a tu medida con toda la tranquilidad que mereces.",
+    "btn_contact": "Contactar con un Especialista",
+    "btn_packages": "Explorar Paquetes de viaje"
+  },
+  "approach": {
+    "eyebrow": "Nuestro Método de Trabajo",
+    "title": "Cómo Organizamos Tu Viaje Paso a Paso",
+    "lead": "Un proceso probado y estructurado para que planificar tu viaje por la India sea tan placentero como vivirlo.",
+    "tag_title": "Viaja Sin Preocupaciones",
+    "tag_desc": "Nosotros cuidamos de la logística, tú vives la India",
+    "steps": [
+      {
+        "number": "01",
+        "icon": "MessageSquareText",
+        "title": "Escucha y Diseño a Medida",
+        "description": "Conversamos contigo sobre tus fechas, prioridades, estilo de viaje y curiosidades para modelar un itinerario privado exclusivo."
+      },
+      {
+        "number": "02",
+        "icon": "FileCheck",
+        "title": "Planificación y Reserva Rigurosa",
+        "description": "Aseguramos habitaciones seleccionadas en hoteles con encanto, vehículos climatizados inspeccionados y guías en español asignados."
+      },
+      {
+        "number": "03",
+        "icon": "MapPinCheck",
+        "title": "Bienvenida Personal en el Aeropuerto",
+        "description": "Desde el primer minuto en Delhi, Bombay o el aeropuerto de llegada, tu chófer particular te espera con un cartel identificativo y asistencia inmediata."
+      },
+      {
+        "number": "04",
+        "icon": "SmilePlus",
+        "title": "Acompañamiento y Tranquilidad 24/7",
+        "description": "Mantenemos contacto diario discreto para coordinar salidas, horarios o cualquier ajuste que desees realizar sobre la marcha."
+      }
+    ]
+  },
+  "why_us": {
+    "eyebrow": "Diferenciación & Calidad",
+    "heading": "Por Qué Viajar con Indiara Tours",
+    "subheading": "Comparamos la experiencia habitual con nuestro modelo de expedición privada y exclusiva.",
+    "reasons": [
+      {
+        "icon": "Languages",
+        "title": "Guías Oficiales Hispanohablantes",
+        "description": "Sin barreras idiomáticas ni explicaciones superficiales. Nuestros guías certificados transmiten la historia viva, la mitología y las sutilezas culturales de cada monumento en español fluido."
+      },
+      {
+        "icon": "Car",
+        "title": "Chófer Privado y Flota Moderna",
+        "description": "Desplázate con total confort y seguridad en vehículos recientes con aire acondicionado potente, agua embotellada de cortesía y conductores experimentados que conocen cada carretera."
+      },
+      {
+        "icon": "Building2",
+        "title": "Alojamientos con Carácter Propio",
+        "description": "Seleccionamos personalmente antiguos palacios de maharajás (Havelis), retiros de serenidad ayurvédica y hoteles boutique donde el descanso y la hospitalidad son excepcionales."
+      },
+      {
+        "icon": "Headphones",
+        "title": "Asistencia y Soporte 24/7 en Español",
+        "description": "Tu tranquilidad es continua. Dispones de un coordinador de viaje directo por WhatsApp y teléfono para resolver consultas, asistirte en compras o adaptar el día a tus necesidades."
+      }
+    ],
+    "checkpoints": [
+      "Itinerarios 100% Personalizables",
+      "Sin Grupos Masificados",
+      "Recibimiento Personalizado en Aeropuertos",
+      "Precios Transparentes y Cerrados"
+    ]
+  }
+}

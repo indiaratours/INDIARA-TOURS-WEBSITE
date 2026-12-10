@@ -1,0 +1,1214 @@
+{
+  "ui": {
+    "breadcrumbs_home": "Startseite",
+    "breadcrumbs_packages": "Reisepakete",
+    "overview": "Übersicht",
+    "itinerary": "Reiseverlauf Tag für Tag",
+    "inclusions_exclusions": "Inklusiv- & Exklusivleistungen",
+    "inclusions_title": "Inbegriffene Leistungen",
+    "exclusions_title": "Nicht inbegriffen",
+    "highlights_title": "Höhepunkte der Reise",
+    "duration": "Dauer",
+    "travel_style": "Reisestil",
+    "private_guide": "Privater lokaler Reiseleiter",
+    "private_transport": "Privatfahrzeug mit Chauffeur",
+    "inquire_btn": "Individuelles Angebot anfordern",
+    "inquire_section_title": "Diesen Reiseverlauf anfragen",
+    "day": "Tag",
+    "expand_all": "Alle aufklappen",
+    "collapse_all": "Alle zuklappen",
+    "related_tours_title": "Weitere empfohlene Reiserouten",
+    "related_tours_subtitle": "Entdecken Sie weitere private Routen, um Indien in Ihrem eigenen Rhythmus zu erleben.",
+    "not_found_title": "Reiseroute nicht gefunden",
+    "not_found_desc": "Das gesuchte Reisepaket existiert nicht oder wurde entfernt.",
+    "back_to_packages": "Zurück zur Paketübersicht",
+    "featured": "Ausgewählte Reiseroute",
+    "destination": "Hauptreiseziel",
+    "modalidad": "Reiseart",
+    "overview_heading": "Eine authentische Rundreise, um Indien mit Eleganz und Tiefe zu erleben.",
+    "highlights_pill": "UNVERGESSLICHE MOMENTE",
+    "highlights_subtitle": "Exklusive Höhepunkte und besondere Erlebnisse, sorgfältig für diese Privatreise ausgewählt.",
+    "itinerary_eyebrow": "TAG FÜR TAG",
+    "itinerary_subtitle": "Detaillierte Tagesplanung mit privaten Transfers, geführten Besichtigungen und Zeit zur freien Verfügung.",
+    "morning": "Vormittag:",
+    "afternoon": "Nachmittag:",
+    "evening": "Abend:",
+    "meals_label": "Verpflegung:",
+    "inclusions_heading": "Was in dieser Reise enthalten ist",
+    "exclusions_heading": "Was in dieser Reise nicht enthalten ist",
+    "pricing_badge": "TRANSPARENTE PREISE",
+    "pricing_title": "Preis auf Anfrage",
+    "pricing_lead": "Da es sich um eine exklusive, maßgeschneiderte Privatreise handelt, richtet sich der Reisepreis nach Reisedaten, Personenzahl und Wünschen.",
+    "pricing_feature1": "Keine versteckten Kosten: detaillierte Aufstellung aller inkludierten Leistungen.",
+    "pricing_feature2": "Klimatisiertes Privatfahrzeug mit persönlichem Chauffeur für die gesamte Rundreise.",
+    "pricing_feature3": "Persönliche 24/7-Reisebetreuung während Ihres gesamten Indien-Aufenthalts.",
+    "pricing_btn": "Unverbindliches Angebot anfordern",
+    "pricing_guarantee": "Persönliche Beratung ohne Buchungsverpflichtung",
+    "related_tours_pill": "WEITERE INSPIRATION",
+    "final_cta_pill": "MASSGESCHNEIDERTE REISEN",
+    "final_cta_title": "Bereit, Indien zu entdecken?",
+    "final_cta_desc": "Erzählen Sie uns von Ihrer Traumreise und unsere Experten erstellen Ihre persönliche, private Route.",
+    "breadcrumbs_aria": "Brotkrumen-Navigation"
+  },
+  "items": {
+    "gran-norte-de-la-india": {
+      "title": "Großes Nordindien",
+      "subtitle": "Eine 18-tägige Rundreise durch Paläste, Wüstenfestungen, Burgen und das heilige Varanasi",
+      "destination": "Delhi - Mandawa - Bikaner - Jaisalmer - Jodhpur - Udaipur - Jaipur - Agra - Gwalior - Orchha - Khajuraho - Varanasi",
+      "duration": "17 Nächte / 18 Tage",
+      "region": "Nordindien",
+      "travelStyle": [
+        "Kultur",
+        "Geschichte",
+        "Abenteuer"
+      ],
+      "shortDescription": "Umfassender 18-tägiger Reiseverlauf zu den Höhepunkten des Nordens: Shekhawati-Havelis, Thar-Dünen, Udaipur-Paläste, Gwalior- und Orchha-Festungen, Khajuraho und Varanasi.",
+      "description": "Die Reise 'Großes Nordindien' zählt zu den faszinierendsten Routen des indischen Subkontinents. Auf einer 18-tägigen Privatreise mit eigenem Chauffeur und lokalen Guides erleben Sie die lebendigen Straßen Delhis, die bemalten Havelis von Mandawa, die goldenen Wüstenfestungen von Bikaner und Jaisalmer, das romantische Udaipur, den Taj Mahal in Agra, die mittelalterlichen Festungen von Gwalior und Orchha, die Tempel von Khajuraho sowie die heiligen Aarti-Zeremonien am Ganges in Varanasi.",
+      "highlights": [
+        "Geführte Besichtigung des Taj Mahal und des Roten Forts von Agra",
+        "Kamel-Safari bei Sonnenuntergang in den Dünen der Wüste Thar in Jaisalmer",
+        "Heilige Aarti-Zeremonie und Bootsfahrt bei Sonnenaufgang auf dem Ganges in Varanasi",
+        "Erkundung der bemalten Havelis von Mandawa, des Forts von Gwalior und der Tempel von Khajuraho"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Delhi (Ankunft per Flug)",
+          "description": "Herzlicher Empfang am Flughafen Delhi durch unseren Repräsentanten und Transfer zu Ihrem Hotel. Sie erhalten alle Reisedetails und Unterlagen. Zeit zur freien Verfügung zum Ausruhen oder für erste Erkundungen. Übernachtung in Delhi."
+        },
+        {
+          "day": 2,
+          "title": "Delhi",
+          "description": "Nach dem Frühstück ganztägige Besichtigung von Delhi. Erkunden Sie Alt-Delhi mit der Freitagsmoschee Jama Masjid, dem Roten Fort (Fotostopp und Rikschafahrt durch Chandni Chowk), Raj Ghat (Gedenkstätte für Mahatma Gandhi), Rashtrapati Bhavan, India Gate, Gurudwara Bangla Sahib, Lotustempel und Qutub Minar. Übernachtung in Delhi."
+        },
+        {
+          "day": 3,
+          "title": "Delhi - Mandawa",
+          "description": "Nach dem Frühstück Fahrt nach Mandawa in der Region Shekhawati, berühmt für kunstvoll bemalte Fresken. Am Nachmittag besichtigen Sie historische Kaufmannshäuser (Havelis) mit einzigartiger Wandmalerei. Übernachtung in Mandawa."
+        },
+        {
+          "day": 4,
+          "title": "Mandawa - Bikaner",
+          "description": "Fahrt nach Bikaner, einer alten Oasenstadt in der Wüste. Nach dem Check-in und Mittagessen besichtigen Sie das prächtige Junagarh Fort und die Kamelzuchtfarm. Nachmittags Spaziergang durch die historische Altstadt. Übernachtung in Bikaner."
+        },
+        {
+          "day": 5,
+          "title": "Bikaner - Jaisalmer",
+          "description": "Nach dem Frühstück Weiterreise nach Jaisalmer. Unterwegs Halt am berühmten Karni-Mata-Tempel in Deshnok. Mittagspause in Pokhran. Ankunft in der 'Goldenen Stadt' Jaisalmer und Check-in. Übernachtung in Jaisalmer."
+        },
+        {
+          "day": 6,
+          "title": "Jaisalmer",
+          "description": "Besichtigung von Jaisalmer: Gadisar-See, das Goldene Fort (Sonar Qila), Salim Singh Ki Haveli, Patwon Ki Haveli und kunstvolle Jain-Tempel. Nachmittags Kamelsafari bei Sonnenuntergang in den Sanddünen der Wüste Thar. Übernachtung in Jaisalmer."
+        },
+        {
+          "day": 7,
+          "title": "Jaisalmer - Jodhpur",
+          "description": "Fahrt nach Jodhpur, der blauen Königsstadt. Nach dem Check-in besichtigen Sie die mächtige Festung Mehrangarh, das Marmor-Mausoleum Jaswant Thada, den Umaid Bhawan Palace und den lebhaften Gewürzbasar am Uhrturm. Übernachtung in Jodhpur."
+        },
+        {
+          "day": 8,
+          "title": "Jodhpur - Udaipur",
+          "description": "Fahrt nach Udaipur mit Zwischenstopp in Ranakpur, wo Sie den atemberaubenden marmornen Jain-Tempelkomplex mit 1.444 individuell gemeißelten Säulen besichtigen. Ankunft in Udaipur und abends traditionelle Tanzvorführung. Übernachtung in Udaipur."
+        },
+        {
+          "day": 9,
+          "title": "Udaipur",
+          "description": "Nach dem Frühstück Stadtrundgang in Udaipur: Jagdish-Tempel, der Stadtpalast mit Museum und die königlichen Gärten Saheliyon Ki Bari. Am Nachmittag malerische Bootsfahrt auf dem Pichola-See. Übernachtung in Udaipur."
+        },
+        {
+          "day": 10,
+          "title": "Udaipur - Jaipur",
+          "description": "Morgens Fahrt nach Jaipur mit Besichtigung der historischen Festung von Chittorgarh und des Padmini-Palastes unterwegs. Ankunft in der rosaroten Stadt Jaipur und Übernachtung."
+        },
+        {
+          "day": 11,
+          "title": "Jaipur",
+          "description": "Besichtigung der Königsstadt Jaipur: Aufstieg zum Amber Fort per Elefant oder Jeep, Fotostopp am Wasserpalast Jal Mahal, Besichtigung des Stadtpalastes, des Observatoriums Jantar Mantar und der Fassade des Hawa Mahal (Palast der Winde). Übernachtung in Jaipur."
+        },
+        {
+          "day": 12,
+          "title": "Jaipur - Agra",
+          "description": "Fahrt nach Agra mit Halt in Fatehpur Sikri, der verlassenen Mogul-Hauptstadt Kaiser Akbars aus rotem Sandstein. Ankunft in Agra und Check-in. Übernachtung in Agra."
+        },
+        {
+          "day": 13,
+          "title": "Agra",
+          "description": "Bei Sonnenaufgang Besuch des unvergleichlichen Taj Mahal, Monument ewiger Liebe. Nach dem Frühstück Besichtigung des Roten Forts von Agra mit Blick auf den Taj Mahal sowie des Grabmals Itimad-ud-Daulah (Baby Taj). Übernachtung in Agra."
+        },
+        {
+          "day": 14,
+          "title": "Agra - Gwalior",
+          "description": "Zugfahrt nach Gwalior. Check-in und Besichtigung der majestätischen Festung Gwalior, des Man Mandir Palastes, des Gujari Mahal und der Sas-Bahu-Tempel. Übernachtung in Gwalior."
+        },
+        {
+          "day": 15,
+          "title": "Gwalior - Orchha",
+          "description": "Fahrt nach Orchha am Fluss Betwa. Besichtigung des Orchha Forts, des Jahangir Mahal, des Raj Mahal und des Ram-Raja-Tempels. Übernachtung in Orchha."
+        },
+        {
+          "day": 16,
+          "title": "Orchha - Khajuraho",
+          "description": "Fahrt nach Khajuraho. Besichtigung der berühmten Chandela-Tempelgruppe, weltberühmt für ihre kunstvollen Skulpturen und Kamasutra-Darstellungen (UNESCO-Weltkulturerbe). Übernachtung in Khajuraho."
+        },
+        {
+          "day": 17,
+          "title": "Khajuraho - Varanasi",
+          "description": "Transfer zum Flughafen Khajuraho und Flug in die heilige Stadt Varanasi. Zeit zum Ausruhen und abends Teilnahme an der faszinierenden Aarti-Feuerzeremonie an den Ghats des Ganges. Übernachtung in Varanasi."
+        },
+        {
+          "day": 18,
+          "title": "Varanasi",
+          "description": "Frühmorgendliche Bootsfahrt auf dem Ganges, um Pilger bei rituellen Waschungen zu beobachten. Besuch der Banaras Hindu University, des Bharat-Mata-Tempels und nachmittags Sarnath, wo Buddha seine erste Lehrrede hielt. Transfer zum Flughafen für Ihren Weiterflug."
+        }
+      ],
+      "inclusions": [
+        "Unterbringung gemäß gewählter Kategorie (3*/4*/5*)",
+        "Tägliches Frühstück im Hotel",
+        "Transfers und Besichtigungen im klimatisierten Privatfahrzeug",
+        "Lokale lizenzierte Reiseleiter laut Programm",
+        "Rikschafahrt durch Chandni Chowk (Alt-Delhi)",
+        "Kamel-Safari bei Sonnenuntergang in Jaisalmer (nach Verfügbarkeit)",
+        "Alle staatlichen Steuern und Mautgebühren"
+      ],
+      "exclusions": [
+        "Internationale und Inlandsflüge",
+        "Mittagessen, Abendessen und Getränke (sofern nicht angegeben)",
+        "Denkmal-Eintrittsgelder (sofern nicht im Angebot enthalten)",
+        "Trinkgelder und persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alle nicht ausdrücklich unter 'Leistungen' genannten Services"
+      ],
+      "seo": {
+        "title": "Großes Nordindien (18 Tage) | Indiara Tours",
+        "description": "Private 18-tägige Rundreise durch Delhi, Rajasthan, Gwalior, Orchha, Khajuraho und Varanasi mit privater Führung.",
+        "canonicalPath": "/packages/gran-norte-de-la-india"
+      },
+      "id": "tour-gran-norte-de-la-india",
+      "slug": "gran-norte-de-la-india",
+      "durationDays": 18,
+      "category": "northern-india",
+      "categories": [
+        "northern-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-gran-norte-card",
+          "src": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Monumentales Großes Nordindien",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-gran-norte-hero",
+          "src": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Monumentales Großes Nordindien",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "rajasthan-clasico": {
+      "title": "Klassisches Rajasthan",
+      "subtitle": "Die mythische Essenz königlicher Paläste, unbezwingbarer Festungen und goldener Dünen",
+      "destination": "Delhi - Mandawa - Bikaner - Jaisalmer - Jodhpur - Ranakpur - Udaipur - Jaipur - Agra - Delhi",
+      "duration": "14 Nächte / 15 Tage",
+      "region": "Nordindien",
+      "travelStyle": [
+        "Kultur",
+        "Festungen",
+        "Wüste"
+      ],
+      "shortDescription": "15-tägige Privatreise durch Delhi, Mandawa, Bikaner, Jaisalmer, Jodhpur, Udaipur, Jaipur und Agra. Der Inbegriff königlicher Rundreisen.",
+      "description": "Tauchen Sie auf einer 15-tägigen maßgeschneiderten Privatreise in das königliche Rajasthan ein. Entdecken Sie die Wüstenkultur von Jaisalmer, die blaue Stadt Jodhpur, die romantischen Seen von Udaipur, die rosarote Stadt Jaipur und das weiße Wunder des Taj Mahal in Agra mit privatem Fahrer und lizenzierten Guides.",
+      "highlights": [
+        "Vollständige Besichtigung von Alt- und Neu-Delhi mit Rikschafahrt in Chandni Chowk",
+        "Besonderes Abendessen unter den Sternen im Wüstencamp Raisar in Bikaner",
+        "Magischer Sonnenuntergang auf den Sam-Sanddünen der Wüste Thar in Jaisalmer",
+        "Amber Fort in Jaipur und Taj Mahal bei Sonnenaufgang"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Ankunft in Delhi",
+          "description": "Empfang am Flughafen Delhi mit Namensschild und Transfer zum Hotel im klimatisierten Privatwagen. Check-in und Besprechung der Reisedetails. Übernachtung in Delhi."
+        },
+        {
+          "day": 2,
+          "title": "Besichtigung von Neu- und Alt-Delhi",
+          "description": "Nach dem Frühstück Tour durch Alt-Delhi: Raj Ghat, Rotes Fort (Rikschafahrt) und Jama Masjid. Fahrt durch die bunten Basare. In Neu-Delhi: Präsidentenpalast, India Gate, Gurudwara Bangla Sahib, Lotustempel und Qutub-Minar-Komplex. Übernachtung in Delhi."
+        },
+        {
+          "day": 3,
+          "title": "Delhi - Mandawa",
+          "description": "Überlandfahrt nach Mandawa, gegründet 1755, berühmt für reich bemalte Havelis mit Szenen aus dem Leben in Rajasthan. Nachmittags Spaziergang durch die historischen Gassen. Übernachtung in Mandawa."
+        },
+        {
+          "day": 4,
+          "title": "Mandawa - Bikaner",
+          "description": "Fahrt nach Bikaner in die Wüste. Check-in und nachmittags Besichtigung des Junagarh Forts mit kunstvollen Palastsälen und der Kamelzuchtfarm. Abends stimmungsvolles Abendessen im Wüstencamp Raisar. Übernachtung in Bikaner."
+        },
+        {
+          "day": 5,
+          "title": "Bikaner - Jaisalmer",
+          "description": "Fahrt durch die Wüste Thar nach Jaisalmer. Unterwegs Halt am Rattentempel Karni Mata in Deshnok. Ankunft in Jaisalmer, Check-in und Zeit für einen Bummel durch die Wüstenstadt. Übernachtung in Jaisalmer."
+        },
+        {
+          "day": 6,
+          "title": "Besichtigung von Jaisalmer",
+          "description": "Ganztägige Erkundung der 'Goldenen Festung': Salim Singh Ki Haveli, Patwon Ki Haveli und mittelalterliche Jain-Heiligtümer. Nachmittags Kamelritt zum Sonnenuntergang über den Sam-Sanddünen. Übernachtung in Jaisalmer."
+        },
+        {
+          "day": 7,
+          "title": "Jaisalmer - Jodhpur",
+          "description": "Fahrt nach Jodhpur, der Blauen Stadt. Check-in und Besichtigung der mächtigen Festung Mehrangarh, des Marmordenkmals Jaswant Thada und des lebhaften Basars rund um den Uhrturm. Übernachtung in Jodhpur."
+        },
+        {
+          "day": 8,
+          "title": "Jodhpur - Ranakpur - Udaipur",
+          "description": "Weiterreise nach Udaipur mit Zwischenstopp im Jain-Tempel von Ranakpur, berühmt für seine 1.444 meisterhaft behauenen Marmorsäulen. Mittagessen und Weiterfahrt ins romantische Udaipur am Pichola-See. Übernachtung in Udaipur."
+        },
+        {
+          "day": 9,
+          "title": "Besichtigung von Udaipur",
+          "description": "Erkundung der 'Stadt der Seen': Stadtpalast-Komplex, Jagdish-Tempel und Saheliyon Ki Bari Ziergärten. Am späten Nachmittag stimmungsvolle Bootsfahrt auf dem Pichola-See. Übernachtung in Udaipur."
+        },
+        {
+          "day": 10,
+          "title": "Udaipur - Jaipur",
+          "description": "Fahrt nach Jaipur, der Hauptstadt Rajasthans. Check-in im Hotel und freie Zeit zum Erkunden der historischen Basare oder zum Entspannen. Übernachtung in Jaipur."
+        },
+        {
+          "day": 11,
+          "title": "Jaipur / Amber / Jaipur",
+          "description": "Auffahrt zum Fort Amber auf dem Rücken eines Elefanten oder per Jeep. Besichtigung des Spiegelpalastes (Sheesh Mahal). Nachmittags Fotostopp am Jal Mahal, Tour durch den Stadtpalast, Jantar Mantar und den Palast der Winde (Hawa Mahal). Übernachtung in Jaipur."
+        },
+        {
+          "day": 12,
+          "title": "Jaipur - Abhaneri - Fatehpur Sikri - Agra",
+          "description": "Fahrt nach Agra mit Besichtigung des Stufenbrunnens Chand Baori in Abhaneri und der verlassenen Mogulstadt Fatehpur Sikri. Ankunft in Agra und Übernachtung."
+        },
+        {
+          "day": 13,
+          "title": "Besichtigung von Agra",
+          "description": "Frühmorgens Sonnenaufgang am unvergleichlichen Taj Mahal. Nach dem Frühstück Tour durch das mächtige Rote Fort von Agra und das kunstvolle Mausoleum Itimad-ud-Daulah. Übernachtung in Agra."
+        },
+        {
+          "day": 14,
+          "title": "Agra - Delhi",
+          "description": "Rückfahrt nach Delhi. Check-in im Hotel und freie Zeit für letzte Einkäufe auf Delhis Märkten oder zur Entspannung vor dem Rückflug. Übernachtung in Delhi."
+        },
+        {
+          "day": 15,
+          "title": "Abreise - Rückflug",
+          "description": "Rechtzeitiger Transfer zum internationalen Flughafen von Delhi für Ihren Rückflug nach Hause."
+        }
+      ],
+      "inclusions": [
+        "Unterbringung gemäß gewählter Kategorie (3*/4*/5*)",
+        "Tägliches Frühstück im Hotel",
+        "Transfers und Besichtigungen im klimatisierten Privatfahrzeug",
+        "Lokale lizenzierte Reiseleiter laut Programm",
+        "Rikschafahrt durch Chandni Chowk (Alt-Delhi)",
+        "Kamel-Safari bei Sonnenuntergang in Jaisalmer (nach Verfügbarkeit)",
+        "Alle staatlichen Steuern und Mautgebühren"
+      ],
+      "exclusions": [
+        "Internationale und Inlandsflüge",
+        "Mittagessen, Abendessen und Getränke (sofern nicht angegeben)",
+        "Denkmal-Eintrittsgelder (sofern nicht im Angebot enthalten)",
+        "Trinkgelder und persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alle nicht ausdrücklich unter 'Leistungen' genannten Services"
+      ],
+      "seo": {
+        "title": "Klassisches Rajasthan (15 Tage) | Indiara Tours",
+        "description": "Klassische 15-tägige Privatreise durch Rajasthan, Delhi und Agra. Festungen, Paläste und Wüste Thar.",
+        "canonicalPath": "/packages/rajasthan-clasico"
+      },
+      "id": "tour-rajasthan-clasico",
+      "slug": "rajasthan-clasico",
+      "durationDays": 15,
+      "category": "northern-india",
+      "categories": [
+        "northern-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-rajasthan-clasico-card",
+          "src": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Festungen und Wüste des Klassischen Rajasthan",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-rajasthan-clasico-hero",
+          "src": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Festungen und Wüste des Klassischen Rajasthan",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "rutas-del-rajasthan": {
+      "title": "Routen durch Rajasthan",
+      "subtitle": "Bemalte Havelis, Wüstenfestungen, heilige Seen und lebendige Basare",
+      "destination": "Delhi - Shekhawati - Bikaner - Jodhpur - Pushkar - Jaipur - Agra - Mathura - Delhi",
+      "duration": "10 Nächte / 11 Tage",
+      "region": "Nordindien",
+      "travelStyle": [
+        "Kultur",
+        "Burgen",
+        "Basare"
+      ],
+      "shortDescription": "11-tägige Rundreise mit Delhi, Shekhawati, Bikaner, Jodhpur, Pushkar, Jaipur und Agra im Privatwagen mit Chauffeur.",
+      "description": "Eine kompakte, ausgewogene 11-tägige Rundreise für Reisende, die die Seele Rajasthans intensiv erleben möchten. Entdecken Sie die Freilichtgalerie von Shekhawati, Festungen in Bikaner und Jodhpur, den heiligen See von Pushkar, Jaipurs Paläste und den weltberühmten Taj Mahal.",
+      "highlights": [
+        "Besuch des Akshardham-Tempels in Delhi mit Wassershow",
+        "Festung Mehrangarh und Altstadt der Blauen Stadt Jodhpur",
+        "Heilige Ghats und Brahma-Tempel in Pushkar",
+        "Geführte Besichtigung des Taj Mahal und des Krishna-Heiligtums in Mathura"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Delhi",
+          "description": "Ankunft in Delhi, der geschichtsträchtigen Hauptstadt Indiens. Transfer zum Hotel. Nachmittags Besuch des spektakulären Akshardham-Tempels (montags geschlossen), der jahrtausendealte indische Kunst und Architektur würdigt. Abendessen und Übernachtung in Delhi."
+        },
+        {
+          "day": 2,
+          "title": "Delhi",
+          "description": "Nach dem Frühstück Tour durch Alt-Delhi: Raj Ghat, Jama Masjid und Blick auf das Rote Fort. Nachmittags in Neu-Delhi: Qutub Minar, India Gate, Rashtrapati Bhavan und Gurudwara Bangla Sahib. Abendessen und Übernachtung in Delhi."
+        },
+        {
+          "day": 3,
+          "title": "Delhi - Shekhawati",
+          "description": "Frühe Fahrt nach Shekhawati. Check-in und nachmittags Besichtigung prachtvoll bemalter Kaufmannshäuser (Havelis) mit mythologischen und volkstümlichen Fresken. Bummel durch lokale Basare. Abendessen und Übernachtung in Shekhawati."
+        },
+        {
+          "day": 4,
+          "title": "Shekhawati - Bikaner",
+          "description": "Fahrt nach Bikaner. Check-in und Besichtigung des Junagarh Forts mit kunstvollen Palästen aus Sandstein und Marmor sowie der nationalen Kamelforschungsstation. Abendessen und Übernachtung in Bikaner."
+        },
+        {
+          "day": 5,
+          "title": "Bikaner - Jodhpur",
+          "description": "Fahrt nach Jodhpur, der 'Sonnenstadt'. Besichtigung der Festung Mehrangarh, 125 Meter hoch über den kobaltblauen Häusern thronend, des Denkmals Jaswant Thada und des Gewürzbasars. Abendessen und Übernachtung in Jodhpur."
+        },
+        {
+          "day": 6,
+          "title": "Jodhpur - Pushkar",
+          "description": "Fahrt in die heilige Oasenstadt Pushkar. Besichtigung des seltenen Brahma-Tempels aus dem 14. Jahrhundert und der 52 Ghats, an denen Pilger heilige Bäder nehmen. Farbenfrohe Basare. Abendessen und Übernachtung in Pushkar."
+        },
+        {
+          "day": 7,
+          "title": "Pushkar - Jaipur",
+          "description": "Weiterreise nach Jaipur, der rosaroten Stadt. Nach dem Check-in Zeit für einen Spaziergang durch die Kunsthandwerksmärkte für Textildruck, Schmuck und Töpferwaren. Abendessen und Übernachtung in Jaipur."
+        },
+        {
+          "day": 8,
+          "title": "Jaipur / Amber / Jaipur",
+          "description": "Morgens Auffahrt zum Fort Amber per Elefant oder Jeep. Besichtigung der Audienzsäle und des Spiegelsaals. Nachmittags Stadtpalast, Jantar-Mantar-Observatorium, Fotostopps am Hawa Mahal und Jal Mahal. Abendessen und Übernachtung in Jaipur."
+        },
+        {
+          "day": 9,
+          "title": "Jaipur - Fatehpur Sikri - Agra",
+          "description": "Fahrt nach Agra mit Besichtigung der verlassenen Kaiserstadt Fatehpur Sikri. Ankunft in Agra, Check-in und Besichtigung des imposanten Roten Forts am Ufer der Yamuna. Abendessen und Übernachtung in Agra."
+        },
+        {
+          "day": 10,
+          "title": "Agra",
+          "description": "Sonnenaufgang am Taj Mahal, dem Meisterwerk aus weißem Marmor von Shah Jahan für Mumtaz Mahal. Nach dem Frühstück Besuch des Mausoleums Itimad-ud-Daulah und der Mehtab-Bagh-Gärten. Abendessen und Übernachtung in Agra."
+        },
+        {
+          "day": 11,
+          "title": "Agra - Mathura - Delhi",
+          "description": "Rückfahrt nach Delhi mit Zwischenstopp in Mathura, dem mythologischen Geburtsort von Lord Krishna, und Besichtigung des Tempels Krishna Janmabhoomi. Weiterfahrt nach Delhi zum Flughafen oder Hotel."
+        }
+      ],
+      "inclusions": [
+        "Unterbringung gemäß gewählter Kategorie (3*/4*/5*)",
+        "Tägliches Frühstück im Hotel",
+        "Transfers und Besichtigungen im klimatisierten Privatfahrzeug",
+        "Lokale lizenzierte Reiseleiter laut Programm",
+        "Rikschafahrt durch Chandni Chowk (Alt-Delhi)",
+        "Kamel-Safari bei Sonnenuntergang in Jaisalmer (nach Verfügbarkeit)",
+        "Alle staatlichen Steuern und Mautgebühren"
+      ],
+      "exclusions": [
+        "Internationale und Inlandsflüge",
+        "Mittagessen, Abendessen und Getränke (sofern nicht angegeben)",
+        "Denkmal-Eintrittsgelder (sofern nicht im Angebot enthalten)",
+        "Trinkgelder und persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alle nicht ausdrücklich unter 'Leistungen' genannten Services"
+      ],
+      "seo": {
+        "title": "Routen durch Rajasthan (11 Tage) | Indiara Tours",
+        "description": "Private 11-tägige Rundreise durch Rajasthan: Shekhawati, Bikaner, Jodhpur, Pushkar, Jaipur und Taj Mahal.",
+        "canonicalPath": "/packages/rutas-del-rajasthan"
+      },
+      "id": "tour-rutas-del-rajasthan",
+      "slug": "rutas-del-rajasthan",
+      "durationDays": 11,
+      "category": "northern-india",
+      "categories": [
+        "northern-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-rutas-rajasthan-card",
+          "src": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Basare und Paläste auf den Routen Rajasthans",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-rutas-rajasthan-hero",
+          "src": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Basare und Paläste auf den Routen Rajasthans",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "triangulo-dorado-templos-ganges": {
+      "title": "Goldenes Dreieck + Tempel & Ganges",
+      "subtitle": "Eine 9-tägige Reise, die das Goldene Dreieck mit den Khajuraho-Tempeln und dem heiligen Ganges verbindet",
+      "destination": "Delhi - Jaipur - Agra - Khajuraho - Varanasi - Delhi",
+      "duration": "8 Nächte / 9 Tage",
+      "region": "Zentral- & Nordindien",
+      "travelStyle": [
+        "Kultur",
+        "Spiritualität"
+      ],
+      "shortDescription": "9-tägige Rundreise mit Delhi, Jaipur, Agra, den Skulpturentempeln von Khajuraho und dem spirituellen Varanasi.",
+      "description": "Die klassische Verbindung aus kaiserlicher Kultur und indischer Spiritualität. Von den Mogul-Bauwerken Delhis und Agras über die Rajputen-Paläste Jaipurs bis zu den UNESCO-Tempeln von Khajuraho und den heiligen Ritualen am Ganges in Varanasi.",
+      "highlights": [
+        "Vollständige Erkundung von Neu- und Alt-Delhi mit Rikschafahrt in Chandni Chowk",
+        "Jaipur: Amber Fort, Hawa Mahal, Stadtpalast und Jantar Mantar",
+        "Fatehpur Sikri, die Geisterstadt aus rotem Sandstein des 16. Jahrhunderts",
+        "Taj Mahal bei Sonnenaufgang und Rotes Fort von Agra",
+        "Mittelalterliche Tempel von Khajuraho, UNESCO-Weltkulturerbe",
+        "Varanasi: Bootsfahrt im Morgengrauen und abendliche Aarti-Feuerzeremonie"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Ankunft in Delhi",
+          "description": "Traditionelle Begrüßung in Neu-Delhi. Unser Repräsentant empfängt Sie am Flughafen und bringt Sie zum Hotel. Übernachtung in Delhi."
+        },
+        {
+          "day": 2,
+          "title": "Besichtigung von Neu- und Alt-Delhi",
+          "description": "Nach dem Frühstück Stadtrundfahrt: Jama Masjid, Vorbeifahrt am Roten Fort, Rikschafahrt durch Chandni Chowk und Raj Ghat. In Neu-Delhi: India Gate, Parlamentsgebäude, Lotustempel und Qutub Minar. Übernachtung in Delhi."
+        },
+        {
+          "day": 3,
+          "title": "Delhi - Jaipur (per Pkw)",
+          "description": "Fahrt nach Jaipur in Rajasthan. Ankunft, Check-in und Nachmittag zur freien Verfügung für Erkundungen der bunten Basare. Übernachtung in Jaipur."
+        },
+        {
+          "day": 4,
+          "title": "Besichtigung der Stadt Jaipur",
+          "description": "Auffahrt zum Amber Fort per Elefant oder Jeep. Nachmittags Stadtpalast, Jantar-Mantar-Sternwarte, Fotostopp am Palast der Winde (Hawa Mahal) und Birla-Tempel. Übernachtung in Jaipur."
+        },
+        {
+          "day": 5,
+          "title": "Jaipur - Abhaneri - Agra (per Pkw)",
+          "description": "Fahrt nach Agra mit Stopp am Stufenbrunnen Chand Baori und in Fatehpur Sikri. Ankunft in Agra, Check-in und Entspannung. Übernachtung in Agra."
+        },
+        {
+          "day": 6,
+          "title": "Taj Mahal - Agra - Orchha - Khajuraho (per Zug & Pkw)",
+          "description": "Morgendlicher Besuch des Taj Mahal. Nach dem Frühstück Tour im Roten Fort von Agra. Fahrt mit dem Shatabdi Expresszug nach Jhansi, Weiterfahrt nach Orchha mit Palastbesichtigung und Weiterfahrt nach Khajuraho. Übernachtung in Khajuraho."
+        },
+        {
+          "day": 7,
+          "title": "Erotische Tempel von Khajuraho - Varanasi (per Flug)",
+          "description": "Besichtigung der östlichen und westlichen Tempelgruppen von Khajuraho (UNESCO-Weltkulturerbe). Transfer zum Flughafen und Flug nach Varanasi. Abends Teilnahme an der faszinierenden Aarti-Zeremonie am Ganges. Übernachtung in Varanasi."
+        },
+        {
+          "day": 8,
+          "title": "Besichtigung von Varanasi",
+          "description": "Frühmorgens Bootsfahrt auf dem heiligen Ganges. Spaziergang durch die historischen Altstadtgassen, Besuch des Kashi-Vishwanath-Tempels und Ausflug nach Sarnath, wo Buddha seine Lehre verkündete. Übernachtung in Varanasi."
+        },
+        {
+          "day": 9,
+          "title": "Varanasi - Delhi (per Flug)",
+          "description": "Nach dem Frühstück Transfer zum Flughafen Varanasi und Flug nach Delhi für Ihren internationalen Anschlussflug."
+        }
+      ],
+      "inclusions": [
+        "Unterbringung gemäß gewählter Kategorie (3*/4*/5*)",
+        "Tägliches Frühstück im Hotel",
+        "Transfers und Besichtigungen im klimatisierten Privatfahrzeug",
+        "Lokale lizenzierte Reiseleiter laut Programm",
+        "Rikschafahrt durch Chandni Chowk (Alt-Delhi)",
+        "Kamel-Safari bei Sonnenuntergang in Jaisalmer (nach Verfügbarkeit)",
+        "Alle staatlichen Steuern und Mautgebühren"
+      ],
+      "exclusions": [
+        "Internationale und Inlandsflüge",
+        "Mittagessen, Abendessen und Getränke (sofern nicht angegeben)",
+        "Denkmal-Eintrittsgelder (sofern nicht im Angebot enthalten)",
+        "Trinkgelder und persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alle nicht ausdrücklich unter 'Leistungen' genannten Services"
+      ],
+      "seo": {
+        "title": "Goldenes Dreieck + Tempel & Ganges (9 Tage) | Indiara Tours",
+        "description": "Private 9-tägige Rundreise durch Delhi, Jaipur, Agra, Khajuraho und Varanasi. Kultur, Denkmäler und Spiritualität.",
+        "canonicalPath": "/packages/triangulo-dorado-templos-ganges"
+      },
+      "id": "tour-triangulo-dorado-templos-ganges",
+      "slug": "triangulo-dorado-templos-ganges",
+      "durationDays": 9,
+      "category": "central-north-india",
+      "categories": [
+        "central-north-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-tg-templos-card",
+          "src": "https://images.unsplash.com/photo-1603262110263-fb0112e7cc33?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "alt": "Goldenes Dreieck, Tempel von Khajuraho und der Ganges",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-tg-templos-hero",
+          "src": "https://images.unsplash.com/photo-1603262110263-fb0112e7cc33?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "alt": "Goldenes Dreieck, Tempel von Khajuraho und der Ganges",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "gt-udaipur-varanasi": {
+      "title": "GT Tour mit Udaipur & Varanasi",
+      "subtitle": "11 Tage Goldenes Dreieck erweitert um das romantische Udaipur und das mystische Varanasi am Ganges",
+      "destination": "Delhi - Agra - Jaipur - Pushkar - Udaipur - Varanasi - Delhi",
+      "duration": "10 Nächte / 11 Tage",
+      "region": "Zentral- & Nordindien",
+      "travelStyle": [
+        "Kultur",
+        "Spiritualität"
+      ],
+      "shortDescription": "11-tägige Reise durch Delhi, Agra, Jaipur, Pushkar, Udaipur und Varanasi mit privatem Chauffeur und Inlandsflügen.",
+      "description": "Eine facettenreiche 11-tägige Rundreise, die das Goldene Dreieck mit dem Venedig des Ostens (Udaipur) und der ältesten lebenden Stadt der Welt (Varanasi) verbindet. Taj Mahal, Rajputen-Paläste und rituelle Waschungen am Ganges.",
+      "highlights": [
+        "Taj Mahal bei Sonnenaufgang, Weltwunder der Architektur",
+        "Amber Fort in Jaipur mit Elefantenritt",
+        "Pushkar: Brahma-Tempel und heiliger Pushkar-See",
+        "Udaipur: Stadtpalast, Pichola-See und Kristallgalerie",
+        "Bootsfahrt auf dem Ganges bei Tagesanbruch in Varanasi",
+        "Besichtigung von Neu- und Alt-Delhi vor dem Rückflug"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Ankunft in Delhi - Agra (200 km, 4h Fahrt)",
+          "description": "Empfang am Flughafen Delhi und direkte Weiterfahrt nach Agra. Check-in im Hotel und Übernachtung in Agra."
+        },
+        {
+          "day": 2,
+          "title": "Agra - Jaipur (240 km, 4-5h Fahrt)",
+          "description": "Sonnenaufgang am Taj Mahal. Nach dem Frühstück Besuch des Roten Forts von Agra. Fahrt nach Jaipur mit Halt am Stufenbrunnen Abhaneri. Übernachtung in Jaipur."
+        },
+        {
+          "day": 3,
+          "title": "Jaipur, 'Die Rosarote Stadt'",
+          "description": "Besichtigung von Jaipur: Aufstieg zum Amber Fort per Elefant, Jal Mahal, Stadtpalast, Sternwarte Jantar Mantar und Hawa Mahal. Abends Birla-Tempel. Übernachtung in Jaipur."
+        },
+        {
+          "day": 4,
+          "title": "Jaipur - Pushkar (140 km, 3-4h Fahrt)",
+          "description": "Fahrt in die heilige Stadt Pushkar. Check-in und Besuch des Brahma-Tempels und der Ghats am Pushkar-See. Übernachtung in Pushkar."
+        },
+        {
+          "day": 5,
+          "title": "Pushkar - Udaipur (300 km, 5-6h Fahrt)",
+          "description": "Fahrt nach Udaipur. Check-in und nachmittags malerische Bootsfahrt auf dem Pichola-See. Übernachtung in Udaipur."
+        },
+        {
+          "day": 6,
+          "title": "Udaipur",
+          "description": "Besichtigung von Udaipur: Stadtpalast, Jagdish-Tempel, Saheliyon Ki Bari und Kristallgalerie. Nachmittag zur freien Verfügung. Übernachtung in Udaipur."
+        },
+        {
+          "day": 7,
+          "title": "Udaipur - Varanasi (per Flug)",
+          "description": "Transfer zum Flughafen Udaipur und Flug nach Varanasi (über Delhi). Check-in und abends Aarti-Zeremonie am Flussufer. Übernachtung in Varanasi."
+        },
+        {
+          "day": 8,
+          "title": "Varanasi",
+          "description": "Bootsfahrt bei Sonnenaufgang auf dem Ganges entlang der Ghats. Nachmittags Ausflug zur buddhistischen Gedenkstätte Sarnath. Übernachtung in Varanasi."
+        },
+        {
+          "day": 9,
+          "title": "Varanasi - Delhi (per Flug)",
+          "description": "Flug von Varanasi zurück nach Delhi. Check-in und Nachmittag zur freien Verfügung. Übernachtung in Delhi."
+        },
+        {
+          "day": 10,
+          "title": "Delhi",
+          "description": "Ganztägige Besichtigung von Delhi: Jama Masjid, Chandni Chowk, Raj Ghat, India Gate, Lotustempel und Qutub Minar. Übernachtung in Delhi."
+        },
+        {
+          "day": 11,
+          "title": "Delhi (Abreise)",
+          "description": "Nach dem Frühstück Transfer zum internationalen Flughafen Delhi für Ihren Rückflug."
+        }
+      ],
+      "inclusions": [
+        "Unterbringung gemäß gewählter Kategorie (3*/4*/5*)",
+        "Tägliches Frühstück im Hotel",
+        "Transfers und Besichtigungen im klimatisierten Privatfahrzeug",
+        "Lokale lizenzierte Reiseleiter laut Programm",
+        "Rikschafahrt durch Chandni Chowk (Alt-Delhi)",
+        "Kamel-Safari bei Sonnenuntergang in Jaisalmer (nach Verfügbarkeit)",
+        "Alle staatlichen Steuern und Mautgebühren"
+      ],
+      "exclusions": [
+        "Internationale und Inlandsflüge",
+        "Mittagessen, Abendessen und Getränke (sofern nicht angegeben)",
+        "Denkmal-Eintrittsgelder (sofern nicht im Angebot enthalten)",
+        "Trinkgelder und persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alle nicht ausdrücklich unter 'Leistungen' genannten Services"
+      ],
+      "seo": {
+        "title": "GT Tour mit Udaipur & Varanasi (11 Tage) | Indiara Tours",
+        "description": "11-tägige Rundreise durch Goldenes Dreieck, Udaipur und Varanasi mit Privatwagen und Inlandsflügen.",
+        "canonicalPath": "/packages/gt-udaipur-varanasi"
+      },
+      "id": "tour-gt-udaipur-varanasi",
+      "slug": "gt-udaipur-varanasi",
+      "durationDays": 11,
+      "category": "central-north-india",
+      "categories": [
+        "central-north-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-gt-udaipur-card",
+          "src": "https://images.unsplash.com/photo-1575994532957-773da2f83eb1?q=80&w=1971&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "alt": "Stadtpalast von Udaipur gespiegelt im Pichola-See",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-gt-udaipur-hero",
+          "src": "https://images.unsplash.com/photo-1575994532957-773da2f83eb1?q=80&w=1971&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "alt": "Stadtpalast von Udaipur gespiegelt im Pichola-See",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "norte-india-haridwar-rishikesh": {
+      "title": "Nordindien mit Haridwar & Rishikesh",
+      "subtitle": "13 Tage Kultur & Wellness: Yoga im Himalaya, Ranthambore-Tiger, Taj Mahal und heilige Ganges-Ghats",
+      "destination": "Delhi - Haridwar - Rishikesh - Agra - Ranthambore - Jaipur - Delhi",
+      "duration": "12 Nächte / 13 Tage",
+      "region": "Nordindien",
+      "travelStyle": [
+        "Kultur",
+        "Wellness",
+        "Natur"
+      ],
+      "shortDescription": "13-tägige Rundreise mit Delhi, Haridwar, Rishikesh, Vrindavan, Agra, Ranthambore-Nationalpark und Jaipur.",
+      "description": "Eine außergewöhnliche Reiseroute, die Spiritualität, Natur und kaiserliche Geschichte vereint. Von Yoga-Ashrams und Aarti-Zeremonien in Rishikesh und Haridwar zu Tigersafaris in Ranthambore, dem Taj Mahal und den Palästen Rajasthans.",
+      "highlights": [
+        "Abendliche Aarti-Zeremonie an den Ghats von Haridwar",
+        "Yoga- und Meditationssitzung in einem Ashrams in Rishikesh",
+        "Taj Mahal und Fort von Agra, architektonische Juwelen der Mogulzeit",
+        "Jeep-Tigersafari im Ranthambore-Nationalpark",
+        "Amber Fort in Jaipur mit Elefantenritt",
+        "Hawa Mahal, Stadtpalast und Jantar Mantar in Jaipur",
+        "Vollständige Tour durch Alt- und Neu-Delhi mit Rikschafahrt"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Delhi (Ankunft per Flug)",
+          "description": "Ankunft am Flughafen Delhi. Empfang durch unseren Repräsentanten und Transfer zum Hotel. Übernachtung in Delhi."
+        },
+        {
+          "day": 2,
+          "title": "Delhi",
+          "description": "Ganztägige Stadtrundfahrt in Delhi: Jama Masjid, Chandni Chowk, Raj Ghat, India Gate, Präsidentenpalast, Gurudwara Bangla Sahib und Qutub Minar. Übernachtung in Delhi."
+        },
+        {
+          "day": 3,
+          "title": "Delhi - Haridwar - Rishikesh",
+          "description": "Fahrt in die heilige Stadt Haridwar am Ganges. Besuch von Har Ki Pauri und Erleben der feierlichen Aarti-Zeremonie. Weiterfahrt nach Rishikesh. Übernachtung in Rishikesh."
+        },
+        {
+          "day": 4,
+          "title": "Rishikesh",
+          "description": "Erkundung der Yoga-Hauptstadt Rishikesh: Hängebrücken Lakshman Jhula und Ram Jhula, Yoga- und Meditationspraxis im Ashram sowie Abend-Aarti im Parmarth Niketan. Übernachtung in Rishikesh."
+        },
+        {
+          "day": 5,
+          "title": "Rishikesh - Haridwar - Delhi",
+          "description": "Rückfahrt nach Delhi. Check-in im Hotel und Nachmittag zur freien Verfügung. Übernachtung in Delhi."
+        },
+        {
+          "day": 6,
+          "title": "Delhi - Vrindavan - Agra",
+          "description": "Fahrt nach Agra mit Halt in der heiligen Stadt Vrindavan, berühmt für ihre Krishna-Heiligtümer. Ankunft in Agra, Check-in und Besuch des Baby Taj. Übernachtung in Agra."
+        },
+        {
+          "day": 7,
+          "title": "Agra",
+          "description": "Sonnenaufgang am Taj Mahal. Nach dem Frühstück Besichtigung des Roten Forts von Agra und nachmittags Mehtab-Bagh-Garten mit Blick auf den Taj Mahal. Übernachtung in Agra."
+        },
+        {
+          "day": 8,
+          "title": "Agra - Fatehpur Sikri - Ranthambore",
+          "description": "Fahrt zum Ranthambore-Nationalpark mit Stopp in Fatehpur Sikri. Check-in in der Dschungel-Lodge und Entspannung. Übernachtung in Ranthambore."
+        },
+        {
+          "day": 9,
+          "title": "Ranthambore",
+          "description": "Morgens und nachmittags Jeep-Safaris im Ranthambore-Nationalpark zur Beobachtung königlicher Bengaltiger, Leoparden und seltener Vogelarten. Übernachtung in Ranthambore."
+        },
+        {
+          "day": 10,
+          "title": "Ranthambore - Jaipur",
+          "description": "Fahrt in die rosarote Stadt Jaipur. Check-in und Nachmittag zur freien Verfügung in den farbenfrohen Kunsthandwerksmärkten. Übernachtung in Jaipur."
+        },
+        {
+          "day": 11,
+          "title": "Jaipur",
+          "description": "Stadtbesichtigung in Jaipur: Amber Fort, Jal Mahal, Stadtpalast, Jantar-Mantar-Sternwarte und Palast der Winde (Hawa Mahal). Übernachtung in Jaipur."
+        },
+        {
+          "day": 12,
+          "title": "Jaipur - Delhi",
+          "description": "Nach dem Frühstück Rückfahrt nach Delhi. Check-in und Zeit für letzte Einkäufe. Übernachtung in Delhi."
+        },
+        {
+          "day": 13,
+          "title": "Delhi (Abreise)",
+          "description": "Transfer zum internationalen Flughafen Delhi für Ihren Rückflug."
+        }
+      ],
+      "inclusions": [
+        "Unterbringung gemäß gewählter Kategorie (3*/4*/5*)",
+        "Tägliches Frühstück im Hotel",
+        "Transfers und Besichtigungen im klimatisierten Privatfahrzeug",
+        "Lokale lizenzierte Reiseleiter laut Programm",
+        "Rikschafahrt durch Chandni Chowk (Alt-Delhi)",
+        "Kamel-Safari bei Sonnenuntergang in Jaisalmer (nach Verfügbarkeit)",
+        "Alle staatlichen Steuern und Mautgebühren"
+      ],
+      "exclusions": [
+        "Internationale und Inlandsflüge",
+        "Mittagessen, Abendessen und Getränke (sofern nicht angegeben)",
+        "Denkmal-Eintrittsgelder (sofern nicht im Angebot enthalten)",
+        "Trinkgelder und persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alle nicht ausdrücklich unter 'Leistungen' genannten Services"
+      ],
+      "seo": {
+        "title": "Nordindien mit Haridwar & Rishikesh (13 Tage) | Indiara Tours",
+        "description": "13-tägige Rundreise durch Rishikesh, Haridwar, Agra, Ranthambore und Jaipur. Kultur, Natur und Spiritualität.",
+        "canonicalPath": "/packages/norte-india-haridwar-rishikesh"
+      },
+      "id": "tour-norte-india-haridwar-rishikesh",
+      "slug": "norte-india-haridwar-rishikesh",
+      "durationDays": 13,
+      "category": "central-north-india",
+      "categories": [
+        "central-north-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-haridwar-rishikesh-card",
+          "src": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Rishikesh und der Ganges am Fuße des Himalayas",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-haridwar-rishikesh-hero",
+          "src": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Rishikesh und der Ganges am Fuße des Himalayas",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "viaje-sur-de-la-india": {
+      "title": "Südindien Rundreise",
+      "subtitle": "Eine 15-tägige Rundreise zu den Chola-Tempeln, Kerala-Backwaters, Teehügeln und Palästen von Mysuru",
+      "destination": "Chennai - Kanchipuram - Mahabalipuram - Pondicherry - Thanjavur - Trichy - Madurai - Thekkady - Alappuzha - Kochi - Ooty - Mysuru - Bengaluru",
+      "duration": "14 Nächte / 15 Tage",
+      "region": "Südindien",
+      "travelStyle": [
+        "Kultur",
+        "Natur"
+      ],
+      "shortDescription": "15-tägige Rundreise durch Tamil Nadu, Kerala und Karnataka: Chennai, Madurai, Thekkady, Alleppey, Kochi, Ooty und Mysuru.",
+      "description": "Eine außergewöhnliche Reise durch das tropische Südindien. Erleben Sie dravidische Tempelarchitektur in Tamil Nadu, Gewürzplantagen in Thekkady, eine private Hausbootfahrt in den Backwaters von Kerala, die kühlen Teeplantagen von Ooty und den glanzvollen Palast von Mysuru.",
+      "highlights": [
+        "Kapaleeshwarar-Tempel in Chennai und Seidenweberei in Kanchipuram",
+        "Dravidische Tempel von Kanchipuram und UNESCO-Reliefs in Mahabalipuram",
+        "Französisches Kolonialflair in Pondicherry und Aurobindo-Ashram",
+        "Brihadeeswara-Tempel in Thanjavur, UNESCO-Weltkulturerbe",
+        "Meenakshi-Tempel in Madurai, ein Wunder Südindiens",
+        "Gewürzplantagentour und Bootssafari in Thekkady",
+        "Übernachtung auf einem privaten Hausboot in den Backwaters von Alleppey",
+        "Glanzvoller Maharadscha-Palast von Mysore"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Ankunft in Chennai",
+          "description": "Willkommen in Tamil Nadu! Empfang am Flughafen Chennai und Transfer zum Hotel. Check-in und Zeit zum Entspannen. Übernachtung in Chennai."
+        },
+        {
+          "day": 2,
+          "title": "Chennai - Kanchipuram - Mahabalipuram (4h Fahrt)",
+          "description": "Besuch des Kapaleeshwarar-Tempels in Chennai. Fahrt nach Kanchipuram, der Stadt der tausend Tempel, berühmt für handgewebte Seidensaris. Weiterfahrt nach Mahabalipuram an der Küste. Übernachtung in Mahabalipuram."
+        },
+        {
+          "day": 3,
+          "title": "Mahabalipuram",
+          "description": "Besichtigung der UNESCO-Felsmonumente des 7. Jahrhunderts: Küstentempel, das Felsrelief Arjunas Buße und die Fünf Rathas. Nachmittag zur freien Verfügung am Strand. Übernachtung in Mahabalipuram."
+        },
+        {
+          "day": 4,
+          "title": "Mahabalipuram - Pondicherry (2h Fahrt)",
+          "description": "Fahrt nach Pondicherry, der ehemaligen französischen Kolonie. Besuch des Sri Aurobindo Ashrams, der Zukunftsstadt Auroville und Spaziergang durch die Alleen des französischen Viertels. Übernachtung in Pondicherry."
+        },
+        {
+          "day": 5,
+          "title": "Pondicherry - Gangaikonda Cholapuram - Darasuram - Thanjavur (4.5h)",
+          "description": "Fahrt nach Thanjavur im Zentrum des Chola-Reiches mit Besichtigung der UNESCO-Chola-Tempel in Gangaikonda Cholapuram und Darasuram. Übernachtung in Thanjavur."
+        },
+        {
+          "day": 6,
+          "title": "Thanjavur",
+          "description": "Besichtigung des monumentalen Brihadeeswara-Tempels (Großer Tempel) aus dem 11. Jahrhundert, Meisterwerk dravidischer Baukunst, und des Königspalastes mit Bronzegalerie. Übernachtung in Thanjavur."
+        },
+        {
+          "day": 7,
+          "title": "Thanjavur - Trichy - Madurai (4h Fahrt)",
+          "description": "Fahrt nach Madurai über Tiruchirappalli (Trichy) mit Felsenfestung und Ranganathaswamy-Tempel in Srirangam. Weiterfahrt nach Madurai und abendliche Tempelzeremonie. Übernachtung in Madurai."
+        },
+        {
+          "day": 8,
+          "title": "Madurai - Thekkady (3.5h Fahrt)",
+          "description": "Besichtigung des berühmten Meenakshi-Tempels und des Nayakkar-Palastes. Nachmittags Fahrt in die kühlen Ghats nach Thekkady (Periyar) und Besuch einer Gewürzplantage. Übernachtung in Thekkady."
+        },
+        {
+          "day": 9,
+          "title": "Thekkady - Alappuzha (4h Fahrt)",
+          "description": "Morgens Bootssafari auf dem Periyar-See. Fahrt nach Alleppey und Einschiffung auf Ihr privates traditionelles Hausboot (Kettuvallam). Fahrt durch idyllische Palmkanäle. Mahlzeiten und Übernachtung an Bord."
+        },
+        {
+          "day": 10,
+          "title": "Alappuzha - Kochi (1.5h Fahrt)",
+          "description": "Ausschiffung nach dem Frühstück und Fahrt nach Fort Kochi. Besichtigung der chinesischen Fischernetze, der St.-Franziskus-Kirche, der Synagoge und des Holländischen Palastes. Abends Kathakali-Tanztheater. Übernachtung in Kochi."
+        },
+        {
+          "day": 11,
+          "title": "Kochi - Ooty (7h Fahrt)",
+          "description": "Landschaftlich reizvolle Fahrt in die Nilgiri-Berge nach Ooty, der 'Königin der Bergstationen'. Check-in und Erfrischung im kühlen Bergklima. Übernachtung in Ooty."
+        },
+        {
+          "day": 12,
+          "title": "Ooty",
+          "description": "Erkundung von Ooty: Botanischer Garten, Ooty-See und Aussichtspunkt Doddabetta Peak. Fahrt mit der historischen UNESCO-Nilgiri-Schmalspurbahn nach Coonoor. Übernachtung in Ooty."
+        },
+        {
+          "day": 13,
+          "title": "Ooty - Mysuru (3h Fahrt)",
+          "description": "Fahrt durch die Nationalparks Bandipur und Mudumalai nach Mysuru (Mysore). Besuch des Chamundeshwari-Tempels und der Brindavan-Gärten. Übernachtung in Mysuru."
+        },
+        {
+          "day": 14,
+          "title": "Mysuru - Srirangapatna - Bengaluru (4h Fahrt)",
+          "description": "Besichtigung des prunkvollen Palastes von Mysore und des Devaraja-Marktes. Fahrt nach Bengaluru mit Stopp an Tipu Sultans Inselfestung Srirangapatna. Übernachtung in Bengaluru."
+        },
+        {
+          "day": 15,
+          "title": "Abreise ab Bengaluru",
+          "description": "Transfer zum Flughafen Bengaluru für Ihren Rückflug nach Hause."
+        }
+      ],
+      "inclusions": [
+        "Unterbringung gemäß gewählter Kategorie (3*/4*/5*)",
+        "Tägliches Frühstück im Hotel",
+        "Transfers und Besichtigungen im klimatisierten Privatfahrzeug",
+        "Lokale lizenzierte Reiseleiter laut Programm",
+        "Rikschafahrt durch Chandni Chowk (Alt-Delhi)",
+        "Kamel-Safari bei Sonnenuntergang in Jaisalmer (nach Verfügbarkeit)",
+        "Alle staatlichen Steuern und Mautgebühren"
+      ],
+      "exclusions": [
+        "Internationale und Inlandsflüge",
+        "Mittagessen, Abendessen und Getränke (sofern nicht angegeben)",
+        "Denkmal-Eintrittsgelder (sofern nicht im Angebot enthalten)",
+        "Trinkgelder und persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alle nicht ausdrücklich unter 'Leistungen' genannten Services"
+      ],
+      "seo": {
+        "title": "Südindien Rundreise (15 Tage) | Indiara Tours",
+        "description": "Umfassende 15-tägige Rundreise durch Tamil Nadu, Kerala und Karnataka mit privatem Fahrzeug und Chauffeur.",
+        "canonicalPath": "/packages/viaje-sur-de-la-india"
+      },
+      "id": "tour-viaje-sur-de-la-india",
+      "slug": "viaje-sur-de-la-india",
+      "durationDays": 15,
+      "category": "south-india",
+      "categories": [
+        "south-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-sur-india-card",
+          "src": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Meenakshi-Tempel in Madurai bei Sonnenaufgang",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-sur-india-hero",
+          "src": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Meenakshi-Tempel in Madurai bei Sonnenaufgang",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "viaje-de-kerala": {
+      "title": "Kerala Reise",
+      "subtitle": "6 Tage Natur und Entspannung zwischen den Teeplantagen von Munnar und den Backwaters von Alappuzha",
+      "destination": "Cochin - Munnar - Alleppey - Cochin",
+      "duration": "5 Nächte / 6 Tage",
+      "region": "Südindien",
+      "travelStyle": [
+        "Natur",
+        "Erholung"
+      ],
+      "shortDescription": "6-tägige tropische Auszeit durch Cochin, Munnar und Alleppey mit privater Hausbootkreuzfahrt und Teegärten.",
+      "description": "Ein erholsamer 6-tägiger Privatausflug in 'God's Own Country'. Entdecken Sie das historische Fort Kochi, die endlos grünen Teefelder von Munnar, die Tierwelt des Eravikulam-Nationalparks und eine private Hausbootkreuzfahrt auf den ruhigen Backwaters von Alleppey.",
+      "highlights": [
+        "Fort Kochi mit historischem europäischem Kolonialcharme",
+        "Teeplantagen von Munnar und Eravikulam-Nationalpark",
+        "Attukal-Wasserfälle und Aussichtspunkte am Anamudi Peak",
+        "Übernachtung auf dem privaten Hausboot in den Backwaters von Alleppey",
+        "Authentische traditionelle Kerala-Küche frisch an Bord zubereitet"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Ankunft in Cochin",
+          "description": "Empfang am Flughafen Cochin mit traditioneller Begrüßung und Transfer zum Hotel. Check-in und Übernachtung in Cochin."
+        },
+        {
+          "day": 2,
+          "title": "Cochin nach Munnar (per Pkw)",
+          "description": "Nach dem Frühstück Besichtigung von Fort Kochi. Fahrt in die Berge nach Munnar, umgeben von Teefeldern. Check-in und nachmittags Bootsfahrt auf dem See. Übernachtung in Munnar."
+        },
+        {
+          "day": 3,
+          "title": "Munnar - Anamudi - Munnar",
+          "description": "Frühstück im Hotel. Ausflug in die Teeplantagen, den Eravikulam-Nationalpark, Aussichtspunkte des Anamudi-Gipfels, Mattupetty und die Attukal-Wasserfälle. Nachmittag zur freien Verfügung. Übernachtung in Munnar."
+        },
+        {
+          "day": 4,
+          "title": "Munnar",
+          "description": "Frühstück im Hotel. Freier Tag zum Entspannen, für Naturspaziergänge oder zum Genießen der friedvollen Bergnatur. Übernachtung in Munnar."
+        },
+        {
+          "day": 5,
+          "title": "Munnar nach Alleppey",
+          "description": "Fahrt nach Alleppey, dem Venedig des Ostens. Einschiffung auf Ihr privates Hausboot für eine unvergessliche Fahrt durch die Backwater-Kanäle. Mahlzeiten und Übernachtung an Bord."
+        },
+        {
+          "day": 6,
+          "title": "Alleppey - Cochin - Abreise",
+          "description": "Frühstück auf dem Hausboot. Rechtzeitiger Transfer zum Flughafen Cochin für Ihren Rückflug."
+        }
+      ],
+      "inclusions": [
+        "Unterbringung gemäß gewählter Kategorie (3*/4*/5*)",
+        "Tägliches Frühstück im Hotel",
+        "Transfers und Besichtigungen im klimatisierten Privatfahrzeug",
+        "Lokale lizenzierte Reiseleiter laut Programm",
+        "Rikschafahrt durch Chandni Chowk (Alt-Delhi)",
+        "Kamel-Safari bei Sonnenuntergang in Jaisalmer (nach Verfügbarkeit)",
+        "Alle staatlichen Steuern und Mautgebühren"
+      ],
+      "exclusions": [
+        "Internationale und Inlandsflüge",
+        "Mittagessen, Abendessen und Getränke (sofern nicht angegeben)",
+        "Denkmal-Eintrittsgelder (sofern nicht im Angebot enthalten)",
+        "Trinkgelder und persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alle nicht ausdrücklich unter 'Leistungen' genannten Services"
+      ],
+      "seo": {
+        "title": "Kerala Reise (6 Tage) | Indiara Tours",
+        "description": "Private 6-tägige Auszeit in Kerala: Fort Kochi, Munnar-Teehügel und Alleppey-Hausboot.",
+        "canonicalPath": "/packages/viaje-de-kerala"
+      },
+      "id": "tour-viaje-de-kerala",
+      "slug": "viaje-de-kerala",
+      "durationDays": 6,
+      "category": "south-india",
+      "categories": [
+        "south-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-kerala-card",
+          "src": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Backwaters von Kerala mit Palmen bei Sonnenuntergang",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-kerala-hero",
+          "src": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Backwaters von Kerala mit Palmen bei Sonnenuntergang",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "sur-de-la-india-goa": {
+      "title": "Südindien mit Goa",
+      "subtitle": "11 Tage Südtempel, Kerala-Backwaters und die goldenen Strände von Goa",
+      "destination": "Chennai - Kanchipuram - Madurai - Periyar - Kumarakom - Cochin - Goa - Delhi",
+      "duration": "10 Nächte / 11 Tage",
+      "region": "Besondere Reisen",
+      "travelStyle": [
+        "Kultur",
+        "Erholung",
+        "Strände"
+      ],
+      "shortDescription": "11-tägige Route mit Chennai, Kanchipuram, Madurai, Periyar, Kumarakom, Cochin und den tropischen Stränden Goas.",
+      "description": "Ein facettenreiches Reiseerlebnis, das dravidische Tempel in Tamil Nadu mit Keralas üppiger Natur und Backwaters verbindet und mit entspannten Tagen an den Stränden Goas ausklingt, bevor die Reise in Delhi abschließt.",
+      "highlights": [
+        "Antike dravidische Tempel in Kanchipuram",
+        "Meenakshi-Tempel in Madurai mit der Halle der tausend Säulen",
+        "Bootssafari im Periyar-Nationalpark",
+        "Kumarakom-Backwaters und historische jüdische Synagoge in Cochin",
+        "Goldene Sandstrände und Erholungstag in Goa",
+        "Besichtigung von Neu- und Alt-Delhi vor dem Heimflug",
+        "Privatchauffeur und bequeme Inlandsflüge"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Ankunft in Chennai",
+          "description": "Willkommen in Chennai. Unser Repräsentant empfängt Sie am Flughafen und bringt Sie zu Ihrem Hotel. Übernachtung in Chennai."
+        },
+        {
+          "day": 2,
+          "title": "Chennai - Kanchipuram - Chennai",
+          "description": "Tagesausflug nach Kanchipuram mit Besichtigung der Tempel Ekambareswarar und Kailasanathar sowie Einblick in die Seidenweberei. Rückfahrt nach Chennai. Übernachtung."
+        },
+        {
+          "day": 3,
+          "title": "Chennai - Madurai (per Flug)",
+          "description": "Flug nach Madurai. Check-in und Besuch des Thirumalai-Nayakkar-Palastes. Abends Besuch der Tempelzeremonie am Meenakshi-Tempel. Übernachtung in Madurai."
+        },
+        {
+          "day": 4,
+          "title": "Madurai",
+          "description": "Besichtigung der Tempelstadt Madurai: der berühmte Meenakshi-Amman-Tempel mit seinen reich verzierten Gopurams und das Gandhi-Museum. Übernachtung in Madurai."
+        },
+        {
+          "day": 5,
+          "title": "Madurai - Periyar (150 km, 4h Fahrt)",
+          "description": "Fahrt nach Thekkady (Periyar). Check-in und nachmittags Bootssafari auf dem Periyar-See zur Wildtierbeobachtung. Besuch einer Gewürzplantage. Übernachtung in Periyar."
+        },
+        {
+          "day": 6,
+          "title": "Periyar - Kumarakom (215 km, 4-5h Fahrt)",
+          "description": "Fahrt nach Kumarakom am Ufer des Vembanad-Sees. Check-in im Backwater-Resort und Entspannung an den Kanälen Keralas. Übernachtung in Kumarakom."
+        },
+        {
+          "day": 7,
+          "title": "Kumarakom - Cochin (50 km, 1h Fahrt)",
+          "description": "Fahrt nach Fort Kochi: Chinesische Fischernetze, Franziskuskirche, jüdische Synagoge und Mattancherry-Palast. Abends Kathakali-Tanzvorführung. Übernachtung in Cochin."
+        },
+        {
+          "day": 8,
+          "title": "Cochin - Goa (per Flug)",
+          "description": "Flug nach Goa. Transfer zum Strandresort an der Küste des Arabischen Meeres. Entspannung am Meer. Übernachtung in Goa."
+        },
+        {
+          "day": 9,
+          "title": "Goa - Tag zur freien Verfügung",
+          "description": "Ganzer Tag zur freien Entspannung an Goas Stränden, Besichtigung alter portugiesischer Kirchen in Alt-Goa oder Verkostung lokaler Spezialitäten. Übernachtung in Goa."
+        },
+        {
+          "day": 10,
+          "title": "Goa - Delhi (per Flug)",
+          "description": "Flug von Goa nach Delhi. Ankunft und Transfer zum Hotel. Übernachtung in Delhi."
+        },
+        {
+          "day": 11,
+          "title": "Delhi - Besichtigung und Abreise",
+          "description": "Besichtigung ausgewählter Höhepunkte Delhis: Qutub Minar, India Gate und Blick auf das Parlament. Abends Transfer zum internationalen Flughafen Delhi für Ihren Rückflug."
+        }
+      ],
+      "inclusions": [
+        "Unterbringung gemäß gewählter Kategorie (3*/4*/5*)",
+        "Tägliches Frühstück im Hotel",
+        "Transfers und Besichtigungen im klimatisierten Privatfahrzeug",
+        "Lokale lizenzierte Reiseleiter laut Programm",
+        "Rikschafahrt durch Chandni Chowk (Alt-Delhi)",
+        "Kamel-Safari bei Sonnenuntergang in Jaisalmer (nach Verfügbarkeit)",
+        "Alle staatlichen Steuern und Mautgebühren"
+      ],
+      "exclusions": [
+        "Internationale und Inlandsflüge",
+        "Mittagessen, Abendessen und Getränke (sofern nicht angegeben)",
+        "Denkmal-Eintrittsgelder (sofern nicht im Angebot enthalten)",
+        "Trinkgelder und persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alle nicht ausdrücklich unter 'Leistungen' genannten Services"
+      ],
+      "seo": {
+        "title": "Südindien mit Goa (11 Tage) | Indiara Tours",
+        "description": "Private 11-tägige Rundreise mit Tamil Nadu Tempeln, Kerala Backwaters und Goa Stränden.",
+        "canonicalPath": "/packages/sur-de-la-india-goa"
+      },
+      "id": "tour-sur-de-la-india-goa",
+      "slug": "sur-de-la-india-goa",
+      "durationDays": 11,
+      "category": "south-india",
+      "categories": [
+        "south-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-sur-goa-card",
+          "src": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Strand von Goa bei Sonnenuntergang",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-sur-goa-hero",
+          "src": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Strand von Goa bei Sonnenuntergang",
+          "aspectRatio": "16/9"
+        }
+      }
+    }
+  }
+}

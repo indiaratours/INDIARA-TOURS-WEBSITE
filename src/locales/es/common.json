@@ -1,0 +1,101 @@
+{
+  "nav": {
+    "brand_title": "Indiara",
+    "brand_accent": "Tours",
+    "brand_sub": "Viajes Exclusivos",
+    "brand_aria": "Indiara Tours - Ir a la página principal",
+    "home": "Inicio",
+    "packages": "Paquetes",
+    "gallery": "Galería",
+    "testimonials": "Testimonios",
+    "about": "Sobre Nosotros",
+    "contact": "Contacto",
+    "cta": "Diseña tu Viaje",
+    "logo_alt": "Logo oficial de Indiara Tours"
+  },
+  "footer": {
+    "brand_desc": "Especialistas en viajes privados y exclusivos por la India en español, inglés, francés y alemán. Diseñamos itinerarios personalizados con guías locales, transportes premium y asistencia 24/7.",
+    "badge_text": "Turismo Seguro y Autorizado",
+    "col_explore": "Explora",
+    "col_legal": "Legal y Transparencia",
+    "col_contact": "Contacto",
+    "cookies_config": "Configuración de Cookies",
+    "rights": "Todos los derechos reservados.",
+    "disclaimer": "Indiara Tours opera itinerarios y experiencias privadas de viaje bajo estrictos estándares de calidad y seguridad turística en el subcontinente indio.",
+    "email_hint": "Consultas y cotizaciones a medida",
+    "phone_hint": "Atención en español, inglés, francés y alemán",
+    "location_hint": "Atención personalizada para viajeros internacionales"
+  },
+  "whatsapp": {
+    "aria_label": "Hablar por WhatsApp con Indiara Tours (Abre en nueva pestaña)",
+    "tooltip": "¿Dudas sobre tu viaje? Escríbenos por WhatsApp",
+    "container_aria": "Contacto directo por WhatsApp",
+    "prefilled_message": "Hola Indiara Tours, deseo recibir información sobre sus viajes y paquetes por la India."
+  },
+  "cookie": {
+    "title": "Valoramos tu Privacidad",
+    "desc": "Utilizamos cookies propias y de terceros para optimizar tu experiencia de navegación, analizar el tráfico del sitio y personalizar el contenido según tus preferencias de viaje.",
+    "policy_link": "Política de Cookies",
+    "accept_all": "Aceptar Todas",
+    "reject_all": "Rechazar Opcionales",
+    "configure": "Configurar Preferencias",
+    "modal_title": "Preferencias de Privacidad y Cookies",
+    "modal_desc": "Puedes elegir qué tipos de cookies autorizas en indiaratours.com. Las cookies necesarias no pueden desactivarse ya que garantizan el funcionamiento básico de la web.",
+    "save_btn": "Guardar Preferencias",
+    "necessary_title": "Cookies Técnicas Necesarias",
+    "necessary_badge": "Siempre Activas",
+    "necessary_desc": "Imprescindibles para la navegación, seguridad básica, balanceo de carga y selección de idioma. No recopilan datos personales identificables.",
+    "analytics_title": "Cookies de Análisis y Rendimiento",
+    "analytics_desc": "Nos ayudan a comprender de forma anónima cómo interactúan los viajeros con la web para optimizar tiempos de carga, itinerarios populares y navegación.",
+    "marketing_title": "Cookies de Personalización",
+    "marketing_desc": "Permiten mostrar recomendaciones de destinos y paquetes de viaje adaptados a tus intereses previos de consulta.",
+    "optional_badge": "Opcional",
+    "close_aria": "Cerrar panel de preferencias de cookies (Escape)",
+    "analytics_toggle_aria": "Permitir cookies analíticas",
+    "marketing_toggle_aria": "Permitir cookies de personalización"
+  },
+  "btn": {
+    "explore_trips": "Explorar Viajes",
+    "design_trip": "Diseña tu Viaje",
+    "view_itinerary": "Ver Itinerario Completo",
+    "inquire_now": "Solicitar Información",
+    "back_to_tours": "Ver Paquetes de Viaje",
+    "back_home": "Volver al Inicio",
+    "learn_more": "Saber Más",
+    "start_planning": "Empieza a Planificar",
+    "plan_trip": "Planifica Tu Viaje",
+    "send_message": "Enviar Consulta",
+    "sending": "Enviando...",
+    "direct_whatsapp": "Escribir por WhatsApp",
+    "direct_email": "Enviar por Correo"
+  },
+  "fallback_banner": {
+    "badge": "Idioma en Preparación",
+    "notice_en": "The English version is currently being prepared. Showing Spanish original content in the meantime.",
+    "notice_de": "Die deutsche Version wird derzeit vorbereitet. In der Zwischenzeit wird der spanische Originalinhalt angezeigt.",
+    "notice_fr": "La version française est en cours de préparation. Affichage du contenu original espagnol en attendant.",
+    "view_es": "Ver versión en Español"
+  },
+  "languages": {
+    "es": "Español",
+    "en": "English",
+    "fr": "Français",
+    "de": "Deutsch",
+    "select_aria": "Seleccionar idioma",
+    "current_aria": "Idioma seleccionado: {{name}}. Cambiar idioma"
+  },
+  "legal": {
+    "privacy_title": "Política de Privacidad",
+    "terms_title": "Términos y Condiciones",
+    "cookie_title": "Política de Cookies",
+    "cancellation_title": "Cancelaciones y Reembolsos",
+    "booking_title": "Condiciones de Reserva",
+    "legal_notice_title": "Aviso Legal"
+  },
+  "socials": {
+    "follow_us": "Síguenos"
+  },
+  "brand": {
+    "multiLanguageTours": "Viajes disponibles en varios idiomas"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "Contact et Assistance | Réservez Votre Voyage en Inde | Indiara Tours",
+    "description": "Contactez les spécialistes d'Indiara Tours. Nous concevons votre voyage privé sur mesure en Inde en espagnol, anglais, français ou allemand avec réponse sous 24 heures."
+  },
+  "hero": {
+    "eyebrow": "SERVICE PERSONNALISÉ",
+    "title": "Nous Sommes Là Pour Vous Aider à Concevoir Votre Voyage",
+    "description": "Contactez notre équipe internationale pour toute question ou pour demander une proposition sur mesure en espagnol, anglais, français ou allemand."
+  },
+  "cards": {
+    "whatsapp_title": "WhatsApp Direct",
+    "whatsapp_desc": "Réponse rapide pour vos questions immédiates, conseils d'itinéraires et assistance pendant le voyage.",
+    "whatsapp_action": "Écrivez-nous sur WhatsApp",
+    "email_title": "Courrier Électronique",
+    "email_desc": "Envoyez-nous vos souhaits et nous vous répondrons avec une proposition formelle détaillée.",
+    "email_action": "Envoyer un Email",
+    "phone_title": "Assistance Téléphonique",
+    "phone_desc": "Appelez-nous pendant nos heures d'ouverture ou planifiez un appel avec un conseiller.",
+    "phone_action": "Appeler Maintenant",
+    "hours_title": "Heures d'Ouverture",
+    "hours_desc": "Du lundi au samedi : 09h00 - 20h00 (Heure de l'Inde / IST). Assistance 24/7 pour les voyageurs sur place.",
+    "hours_val": "9h00 - 20h00 IST"
+  },
+  "form_section": {
+    "eyebrow": "FORMULAIRE DE CONTACT",
+    "title": "Envoyez-nous un Message",
+    "subtitle": "Remplissez les champs ci-dessous et un conseiller spécialisé vous répondra dans les plus brefs délais."
+  },
+  "cta": {
+    "eyebrow": "BESOIN D'INSPIRATION ?",
+    "title": "Découvrez nos itinéraires les plus demandés.",
+    "description": "Explorez notre sélection de circuits privés conçus pour vous faire découvrir le meilleur de chaque région.",
+    "btn_packages": "Explorer le Catalogue"
+  },
+  "info_cards": {
+    "email_label": "Courriel Direct",
+    "email_title": "Écrivez-nous Directement",
+    "email_desc": "Nous répondons à toutes les demandes d'information et devis personnalisés en moins de 24 heures.",
+    "email_aria": "Envoyer un courriel à {{email}}",
+    "whatsapp_label": "Assistance Immédiate",
+    "whatsapp_title": "WhatsApp & Téléphone",
+    "whatsapp_desc": "Échangez en temps réel avec un conseiller spécialiste pour concevoir votre parcours.",
+    "whatsapp_aria": "Ouvrir une discussion WhatsApp avec Indiara Tours",
+    "hours_label": "Disponibilité",
+    "hours_title": "Heures de Conseil",
+    "hours_desc": "Du lundi au dimanche : 09h00 - 20h00 IST.",
+    "hours_badge": "Support conciergerie actif 24h/24 et 7j/7 pour les voyageurs en Inde",
+    "presence_label": "Présence & Opérations",
+    "presence_title": "Khajuraho, MP",
+    "presence_desc": "Accompagnement dédié pour voyageurs internationaux. Coordination directe sur le terrain.",
+    "presence_meta": "Service en espagnol, anglais, français et allemand"
+  }
+}

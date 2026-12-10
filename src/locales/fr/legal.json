@@ -1,0 +1,323 @@
+{
+  "layout": {
+    "breadcrumbs_home": "Accueil",
+    "last_updated": "Dernière mise à jour : Novembre 2026",
+    "advisory_badge": "Cadre Juridique & Conformité",
+    "advisory_text": "Ce document régit les conditions d'utilisation, de réservation et de confidentialité applicables aux services d'Indiara Tours.",
+    "back_to_home": "Retour à la Page d'Accueil",
+    "contact_legal_cta": "Des questions sur nos conditions juridiques ? Contactez-nous directement"
+  },
+  "privacy": {
+    "title": "Politique de Confidentialité",
+    "subtitle": "Informations transparentes sur la collecte, le traitement et la protection de vos données personnelles conformément au RGPD.",
+    "seo_title": "Politique de Confidentialité | Indiara Tours",
+    "seo_desc": "Découvrez comment Indiara Tours protège et traite vos données personnelles conformément aux réglementations internationales et européennes.",
+    "articles": [
+      {
+        "number": "01.",
+        "title": "Responsable du Traitement",
+        "paragraphs": [
+          "Le présent document régit le traitement des données personnelles effectué par l'intermédiaire du site <strong>indiaratours.com</strong>.",
+          "<strong>Nom commercial :</strong> Indiara Tours<br /><strong>Finalité :</strong> Organisation et prestation de services touristiques et circuits privés en République de l'Inde.<br /><strong>Courriel de contact et confidentialité :</strong> indiaratours@gmail.com<br /><strong>Siège opérationnel sur place :</strong> Khajuraho, Madhya Pradesh, Inde.",
+          "Indiara Tours s'engage à traiter les données des utilisateurs conformément au <strong>Règlement Général sur la Protection des Données (RGPD UE 2016/679)</strong> et aux meilleures pratiques internationales de confidentialité."
+        ]
+      },
+      {
+        "number": "02.",
+        "title": "Données Personnelles Collectées",
+        "paragraphs": [
+          "Indiara Tours ne sollicite que les données indispensables pour répondre aux demandes, élaborer des devis et traiter les réservations :",
+          "Nous ne collectons en aucun cas de données sensibles, sauf indication médicale ou de mobilité expressément fournie par le voyageur pour adapter les prestations."
+        ],
+        "list": [
+          "<strong>Données d'identification et de contact :</strong> Prénom, nom, adresse courriel, numéro de téléphone et pays de résidence.",
+          "<strong>Données relatives au voyage :</strong> Dates souhaitées, nombre de participants, centres d'intérêt et destinations demandées.",
+          "<strong>Données de réservation formelle :</strong> Informations de passeport requises pour l'émission des billets de train, vols intérieurs ou entrées officielles."
+        ]
+      },
+      {
+        "number": "03.",
+        "title": "Finalités et Bases Juridiques du Traitement",
+        "paragraphs": [
+          "Les données personnelles recueillies sont traitées pour les finalités suivantes :",
+          "Indiara Tours n'effectue aucun profilage commercial automatisé."
+        ],
+        "list": [
+          "<strong>Gestion des demandes et devis :</strong> Répondre aux questions et concevoir des propositions personnalisées. <em>Base légale : Mesures précontractuelles (Art. 6.1.b RGPD).</em>",
+          "<strong>Exécution du contrat de voyage :</strong> Coordination des guides, réservations d'hôtels et transports. <em>Base légale : Exécution d'un contrat (Art. 6.1.b RGPD).</em>",
+          "<strong>Obligations légales et fiscales :</strong> Facturation et tenue des registres légaux. <em>Base légale : Obligation légale (Art. 6.1.c RGPD).</em>"
+        ]
+      },
+      {
+        "number": "04.",
+        "title": "Durée de Conservation des Données",
+        "paragraphs": [
+          "Les données des demandes d'information sont conservées le temps nécessaire au traitement de la demande ou jusqu'à demande de suppression.",
+          "En cas de réservation confirmée, les données sont conservées pendant toute la durée contractuelle puis archivées conformément aux délais légaux applicables (généralement 5 ans minimum)."
+        ]
+      },
+      {
+        "number": "05.",
+        "title": "Destinataires et Transferts Internationaux",
+        "paragraphs": [
+          "Pour la bonne exécution des prestations en Inde, certaines données (nom, numéro de passeport, dates) doivent être transmises aux partenaires locaux (guides, chauffeurs, hôtels).",
+          "Ces prestations ayant lieu en République de l'Inde (pays tiers hors UE), ce transfert est expressément justifié par la nécessité de l'exécution du contrat conclu dans l'intérêt du voyageur (Art. 49.1.b et 49.1.c du RGPD). Vos données ne sont jamais vendues à des tiers."
+        ]
+      },
+      {
+        "number": "06.",
+        "title": "Droits des Utilisateurs (RGPD)",
+        "paragraphs": [
+          "Vous disposez à tout moment et sans frais des droits suivants :",
+          "Pour exercer ces droits, adressez votre demande accompagnée d'un justificatif d'identité à : <strong>indiaratours@gmail.com</strong>.",
+          "Vous avez également le droit d'introduire une réclamation auprès de l'autorité de protection des données compétente."
+        ],
+        "list": [
+          "<strong>Accès :</strong> Droit d'obtenir confirmation du traitement de vos données.",
+          "<strong>Rectification :</strong> Correction des données inexactes.",
+          "<strong>Effacement :</strong> Suppression de vos données personnelles.",
+          "<strong>Limitation :</strong> Suspension temporaire du traitement.",
+          "<strong>Portabilité :</strong> Réception de vos données sous format électronique usuel.",
+          "<strong>Opposition :</strong> Opposition au traitement pour des motifs légitimes."
+        ]
+      },
+      {
+        "number": "07.",
+        "title": "Mesures de Sécurité",
+        "paragraphs": [
+          "Indiara Tours met en œuvre des mesures techniques et organisationnelles appropriées pour garantir une sécurité optimale contre l'altération, la perte ou l'accès non autorisé. Toutes les communications sur le site sont chiffrées via le protocole SSL/TLS HTTPS."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Conditions Générales",
+    "subtitle": "Conditions générales de vente et directives d'utilisation des prestations d'Indiara Tours.",
+    "seo_title": "Conditions Générales | Indiara Tours",
+    "seo_desc": "Conditions contractuelles pour la réservation de circuits privés et de services touristiques avec Indiara Tours.",
+    "articles": [
+      {
+        "number": "01.",
+        "title": "Objet et Champ d'Application",
+        "paragraphs": [
+          "Les présentes Conditions Générales régissent la réservation de circuits touristiques privés et prestations sur mesure organisés par <strong>Indiara Tours</strong> via le site <strong>indiaratours.com</strong>.",
+          "Toute demande de devis ou confirmation de réservation implique l'adhésion pleine et entière à ces conditions pour l'ensemble des voyageurs participants."
+        ]
+      },
+      {
+        "number": "02.",
+        "title": "Identification de l'Organisateur",
+        "paragraphs": [
+          "<strong>Nom commercial :</strong> Indiara Tours<br /><strong>Activité :</strong> Organisation de circuits privés et voyages sur mesure en Inde.<br /><strong>Siège opérationnel :</strong> Khajuraho, Madhya Pradesh, Inde.<br /><strong>Contact :</strong> indiaratours@gmail.com | +91 9630382854."
+        ]
+      },
+      {
+        "number": "03.",
+        "title": "Prestations Touristiques et Devis Personnalisés",
+        "paragraphs": [
+          "Tous les circuits sont entièrement privés. Les devis précisent de manière détaillée les prestations incluses (véhicule climatisé avec chauffeur, guides, hébergements) et les exclusions (vols internationaux, visas, dépenses personnelles).",
+          "Les devis sont valables 15 jours calendaires à compter de leur émission."
+        ]
+      },
+      {
+        "number": "04.",
+        "title": "Modalités de Réservation et Paiement",
+        "paragraphs": [
+          "Un acompte de 25% est exigé pour valider la réservation et sécuriser les hébergements.",
+          "Le solde de 75% est payable à l'arrivée en Inde ou selon les modalités convenues.",
+          "Les règlements s'effectuent par virement bancaire international sécurisé."
+        ]
+      },
+      {
+        "number": "05.",
+        "title": "Modifications d'Itinéraire et Force Majeure",
+        "paragraphs": [
+          "Indiara Tours se réserve le droit d'adapter l'ordre des visites en cas de contraintes météorologiques ou de sécurité, tout en maintenant un niveau de prestation équivalent.",
+          "Aucune responsabilité n'est encourue en cas d'événements de force majeure."
+        ]
+      },
+      {
+        "number": "06.",
+        "title": "Formalités, Visas et Santé",
+        "paragraphs": [
+          "Chaque voyageur doit être muni d'un passeport valide au moins 6 mois après la date de retour et détenir un visa touristique en règle (e-Visa pour l'Inde).",
+          "Il est recommandé de consulter les centres médicaux spécialisés pour les conseils sanitaires."
+        ]
+      },
+      {
+        "number": "07.",
+        "title": "Propriété Intellectuelle",
+        "paragraphs": [
+          "L'ensemble des contenus, textes et images du site indiaratours.com sont protégés. Toute reproduction sans accord écrit est interdite."
+        ]
+      },
+      {
+        "number": "08.",
+        "title": "Droit Applicable et Litiges",
+        "paragraphs": [
+          "Tout différend sera traité en priorité par voie de médiation amiable, conformément aux usages professionnels."
+        ]
+      }
+    ]
+  },
+  "cookie": {
+    "title": "Politique de Cookies",
+    "subtitle": "Détails sur les cookies utilisés, leurs finalités et la façon dont vous pouvez gérer ou révoquer vos préférences.",
+    "seo_title": "Politique de Cookies | Indiara Tours",
+    "seo_desc": "Informations détaillées sur les cookies utilisés sur indiaratours.com et la configuration de vos préférences de navigation.",
+    "articles": [
+      {
+        "number": "01.",
+        "title": "Qu'est-ce qu'un Cookie ?",
+        "paragraphs": [
+          "Un cookie est un petit fichier texte déposé sur votre appareil lors de votre visite. Il permet de mémoriser vos préférences de navigation, comme la langue choisie."
+        ]
+      },
+      {
+        "number": "02.",
+        "title": "Types de Cookies Utilisés",
+        "paragraphs": [
+          "Sur <strong>indiaratours.com</strong>, nous utilisons des cookies techniques essentiels et de préférences :",
+          "Nous n'utilisons aucun traceur publicitaire invasif et ne transmettons aucune donnée à des régies commerciales."
+        ],
+        "list": [
+          "<strong>Cookies Techniques Nécessaires :</strong> Indispensables au bon fonctionnement, à la sécurité et au choix de la langue.",
+          "<strong>Cookies d'Analyse Anonyme :</strong> Aident à mesurer l'audience de manière globale pour améliorer l'expérience utilisateur.",
+          "<strong>Cookies de Préférences :</strong> Mémorisent vos choix de confidentialité et de navigation."
+        ]
+      },
+      {
+        "number": "03.",
+        "title": "Engagement de Confidentialité",
+        "paragraphs": [
+          "Nous veillons au respect rigoureux de votre vie privée. Les cookies ne collectent aucune information nominative sans consentement."
+        ]
+      },
+      {
+        "number": "04.",
+        "title": "Gestion des Cookies dans votre Navigateur",
+        "paragraphs": [
+          "Vous pouvez configurer votre navigateur à tout moment pour refuser ou supprimer les cookies dans Chrome, Firefox, Safari ou Edge."
+        ]
+      },
+      {
+        "number": "05.",
+        "title": "Mise à Jour de la Politique",
+        "paragraphs": [
+          "Indiara Tours peut mettre à jour cette politique en fonction des évolutions légales ou techniques. Nous vous invitons à la consulter régulièrement."
+        ]
+      }
+    ]
+  },
+  "cancellation": {
+    "title": "Annulations et Remboursements",
+    "subtitle": "Politiques claires concernant les modifications de voyage, les annulations anticipées et les barèmes de remboursement applicables.",
+    "seo_title": "Annulations et Remboursements | Indiara Tours",
+    "seo_desc": "Délais, conditions et politiques de remboursement applicables en cas d'annulation d'itinéraires chez Indiara Tours.",
+    "articles": [
+      {
+        "number": "01.",
+        "title": "Droit de Rétractation et Annulation",
+        "paragraphs": [
+          "Le voyageur peut annuler son voyage à tout moment avant le départ par notification écrite adressée à indiaratours@gmail.com.",
+          "La date de réception fait foi pour l'application des barèmes de frais."
+        ]
+      },
+      {
+        "number": "02.",
+        "title": "Frais d'Annulation Applicables",
+        "paragraphs": [
+          "Sauf conditions particulières stipulées sur le devis, les barèmes suivants s'appliquent sur le montant total du séjour :",
+          "Les remboursements sont effectués dans un délai de 14 jours ouvrés suivant la confirmation d'annulation."
+        ],
+        "list": [
+          "<strong>Plus de 30 jours avant l'arrivée :</strong> Retenue des seuls frais réels non récupérables (max. 15% du total).",
+          "<strong>Entre 29 et 15 jours avant l'arrivée :</strong> 30% du montant total du voyage.",
+          "<strong>Entre 14 et 7 jours avant l'arrivée :</strong> 50% du montant total du voyage.",
+          "<strong>Moins de 7 jours avant l'arrivée ou non-présentation :</strong> 100% du montant total du voyage."
+        ]
+      },
+      {
+        "number": "03.",
+        "title": "Prestations Non Remboursables",
+        "paragraphs": [
+          "Certaines prestations émises nominativement (billets de train IRCTC, vols intérieurs à tarifs promotionnels, entrées officielles de monuments) ne peuvent faire l'objet d'aucun remboursement."
+        ]
+      },
+      {
+        "number": "04.",
+        "title": "Souscription d'une Assurance Voyage",
+        "paragraphs": [
+          "Indiara Tours recommande vivement la souscription d'une assurance voyage multirisque couvrant les frais d'annulation, l'assistance médicale et le rapatriement."
+        ]
+      }
+    ]
+  },
+  "booking": {
+    "title": "Conditions de Réservation",
+    "subtitle": "Étapes pour confirmer votre voyage privé, acomptes requis, échéances de paiement et émission des vouchers.",
+    "seo_title": "Conditions de Réservation | Indiara Tours",
+    "seo_desc": "Procédure de confirmation d'itinéraires, acomptes et conditions générales pour voyager avec Indiara Tours.",
+    "articles": [
+      {
+        "number": "01.",
+        "title": "Formalisation et Confirmation de Réservation",
+        "paragraphs": [
+          "La réservation est initiée sur la base de la proposition personnalisée validée. La confirmation officielle intervient après encaissement de l'acompte et émission du voucher de voyage."
+        ]
+      },
+      {
+        "number": "02.",
+        "title": "Transmission des Informations et Documents",
+        "paragraphs": [
+          "Le voyageur référent transmet les copies lisibles des passeports des participants ainsi que les plans de vol pour l'accueil aux aéroports."
+        ]
+      },
+      {
+        "number": "03.",
+        "title": "Hébergements et Horaires d'Arrivée/Départ",
+        "paragraphs": [
+          "Les hôtels réservés correspondent aux catégories convenues (standards, supérieures ou demeures patrimoniales). Les horaires habituels d'enregistrement s'appliquent."
+        ]
+      },
+      {
+        "number": "04.",
+        "title": "Suivi Opérationnel en Cours de Circuit",
+        "paragraphs": [
+          "Indiara Tours assure une assistance 24h/24 et 7j/7 tout au long du séjour grâce à ses équipes locales et chauffeurs privés qualifiés."
+        ]
+      }
+    ]
+  },
+  "legal_notice": {
+    "title": "Mentions Légales",
+    "subtitle": "Informations sur l'éditeur du site, régime de responsabilité et propriété intellectuelle.",
+    "seo_title": "Mentions Légales | Indiara Tours",
+    "seo_desc": "Mentions légales et informations institutionnelles du site indiaratours.com conformément à la législation en vigueur.",
+    "articles": [
+      {
+        "number": "01.",
+        "title": "Mentions Légales et Identification de l'Éditeur",
+        "paragraphs": [
+          "Conformément aux obligations de transparence des services de la société de l'information :",
+          "<strong>Nom commercial :</strong> Indiara Tours<br /><strong>Activité :</strong> Agence réceptive de voyages privés en République de l'Inde.<br /><strong>Siège opérationnel :</strong> Khajuraho, Madhya Pradesh, Inde.<br /><strong>Contact :</strong> indiaratours@gmail.com<br /><strong>Site officiel :</strong> https://indiaratours.com"
+        ]
+      },
+      {
+        "number": "02.",
+        "title": "Conditions d'Utilisation et Responsabilité",
+        "paragraphs": [
+          "L'accès au site indiaratours.com implique l'acceptation de ces mentions légales. Indiara Tours met tout en œuvre pour diffuser des informations précises et vérifiées sur ses itinéraires.",
+          "Nous déclinons toute responsabilité en cas d'interruption temporaire du réseau indépendant de notre contrôle."
+        ]
+      },
+      {
+        "number": "03.",
+        "title": "Liens vers des Sites Tiers",
+        "paragraphs": [
+          "Le site peut contenir des liens vers des sites officiels externes (compagnies aériennes, services consulaires). Indiara Tours n'exerce aucun contrôle sur leurs contenus."
+        ]
+      }
+    ]
+  }
+}

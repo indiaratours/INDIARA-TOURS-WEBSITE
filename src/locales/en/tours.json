@@ -1,0 +1,1214 @@
+{
+  "ui": {
+    "breadcrumbs_home": "Home",
+    "breadcrumbs_packages": "Tour Packages",
+    "overview": "Overview",
+    "itinerary": "Day-by-Day Itinerary",
+    "inclusions_exclusions": "Inclusions & Exclusions",
+    "inclusions_title": "Included Services",
+    "exclusions_title": "Not Included",
+    "highlights_title": "Tour Highlights",
+    "duration": "Duration",
+    "travel_style": "Travel Style",
+    "private_guide": "Private Local Guide",
+    "private_transport": "Private Chauffeur-Driven Vehicle",
+    "inquire_btn": "Request Custom Proposal",
+    "inquire_section_title": "Inquire About This Itinerary",
+    "day": "Day",
+    "expand_all": "Expand all",
+    "collapse_all": "Collapse all",
+    "related_tours_title": "Other Recommended Itineraries",
+    "related_tours_subtitle": "Discover more private routes designed to explore India at your own pace.",
+    "not_found_title": "Itinerary Not Found",
+    "not_found_desc": "The tour package you are looking for does not exist or has been retired.",
+    "back_to_packages": "Back to Tour Packages",
+    "featured": "Featured Itinerary",
+    "destination": "Main Destination",
+    "modalidad": "Travel Modality",
+    "overview_heading": "An authentic journey designed to discover India with elegance and depth.",
+    "highlights_pill": "UNFORGETTABLE MOMENTS",
+    "highlights_subtitle": "Exclusive milestones and handpicked experiences curated for this private itinerary.",
+    "itinerary_eyebrow": "DAY BY DAY",
+    "itinerary_subtitle": "Day-by-day planning featuring seamless private transfers, curated cultural visits, and leisure time.",
+    "morning": "Morning:",
+    "afternoon": "Afternoon:",
+    "evening": "Evening:",
+    "meals_label": "Meal Plan:",
+    "inclusions_heading": "What is included in this tour",
+    "exclusions_heading": "What is not included in this tour",
+    "pricing_badge": "TRANSPARENT PRICING",
+    "pricing_title": "Price on Request",
+    "pricing_lead": "As an exclusive tailor-made private journey, the final investment is tailored to your travel dates, party size, and preferences.",
+    "pricing_feature1": "No hidden costs: transparent breakdown of all included services.",
+    "pricing_feature2": "Private air-conditioned vehicle with dedicated professional chauffeur throughout.",
+    "pricing_feature3": "24/7 dedicated traveler support throughout your journey in India.",
+    "pricing_btn": "Request a Free Custom Quote",
+    "pricing_guarantee": "Personalized travel advice with zero booking obligation",
+    "related_tours_pill": "MORE INSPIRATION",
+    "final_cta_pill": "TAILOR-MADE EXPERIENCES",
+    "final_cta_title": "Ready to Discover India?",
+    "final_cta_desc": "Share your vision with us and our travel specialists will craft a bespoke, private itinerary just for you.",
+    "breadcrumbs_aria": "Breadcrumbs"
+  },
+  "items": {
+    "gran-norte-de-la-india": {
+      "title": "Grand North of India",
+      "subtitle": "An 18-day grand journey through palaces, desert citadels, forts, and sacred Varanasi",
+      "destination": "Delhi - Mandawa - Bikaner - Jaisalmer - Jodhpur - Udaipur - Jaipur - Agra - Gwalior - Orchha - Khajuraho - Varanasi",
+      "duration": "17 nights / 18 days",
+      "region": "North India",
+      "travelStyle": [
+        "Culture",
+        "History",
+        "Adventure"
+      ],
+      "shortDescription": "Comprehensive 18-day itinerary covering the monumental treasures of the north: Shekhawati havelis, Thar dunes, Udaipur palaces, Gwalior and Orchha fortresses, Khajuraho, and Varanasi.",
+      "description": "The Grand North of India represents one of the most comprehensive and fascinating journeys across the Asian subcontinent. Over 18 days of private travel with a dedicated driver and local guides, you will experience the historic avenues of Delhi, the frescoed havelis of Mandawa, the golden desert forts of Bikaner and Jaisalmer, the palatial romance of Udaipur and Jaipur, the immortal Taj Mahal in Agra, the imposing medieval citadels of Gwalior and Orchha, the sculptured temples of Khajuraho, and the sacred ceremonies along the Ganges in Varanasi.",
+      "highlights": [
+        "Guided visit to the Taj Mahal and the Agra Red Fort",
+        "Sunset camel safari across the Thar Desert dunes in Jaisalmer",
+        "Sacred Aarti religious ceremony and dawn boat ride along the River Ganges in Varanasi",
+        "Exploration of frescoed havelis in Mandawa, Gwalior Fort, and Khajuraho temples"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Delhi (Flight Arrival)",
+          "description": "Receive a warm welcome at Delhi airport by our representative, who will transfer you to your hotel. You will receive tour details and documentation. Rest at the hotel or enjoy a leisurely walk around the area. Overnight in Delhi."
+        },
+        {
+          "day": 2,
+          "title": "Delhi",
+          "description": "After breakfast, enjoy a full day exploring Delhi. Visit historic Old Delhi, including Jama Masjid (India's largest mosque), the Red Fort (photos and rickshaw ride through Chandni Chowk), Raj Ghat (Mahatma Gandhi memorial), Rashtrapati Bhavan, India Gate, Gurudwara Bangla Sahib Sikh Temple, the Lotus Temple, and Qutub Minar. Overnight in Delhi."
+        },
+        {
+          "day": 3,
+          "title": "Delhi - Mandawa",
+          "description": "After breakfast, depart for Mandawa in the Shekhawati region, renowned for its colorful painted frescoes. In the afternoon, explore historic havelis adorned with unique murals. Overnight in Mandawa."
+        },
+        {
+          "day": 4,
+          "title": "Mandawa - Bikaner",
+          "description": "After breakfast, journey to Bikaner. Check in to your hotel and, after lunch, visit the majestic Junagarh Fort and camel breeding farm. In the afternoon, explore the old walled city. Overnight in Bikaner."
+        },
+        {
+          "day": 5,
+          "title": "Bikaner - Jaisalmer",
+          "description": "After breakfast, drive to Jaisalmer, visiting the famous Karni Mata Temple in Deshnok en route. Stop for lunch in Pokhran (with optional self-guided visit to Pokhran Fort). Arrive and check in at Jaisalmer. Overnight in Jaisalmer."
+        },
+        {
+          "day": 6,
+          "title": "Jaisalmer",
+          "description": "After breakfast, visit Gadisar Lake, Sonar Fort (Golden Fort), Salim Singh Ki Haveli, Patwon Ki Haveli, and intricately carved Jain temples. In the afternoon, experience a sunset camel safari across the Thar Desert dunes. Return and overnight in Jaisalmer."
+        },
+        {
+          "day": 7,
+          "title": "Jaisalmer - Jodhpur",
+          "description": "In the morning, travel to Jodhpur, the Blue City. Check in and visit Mehrangarh Fort, the Maharaja's Palace, temples, and gardens. Then explore Jaswant Thada, Umaid Bhawan Palace and its museum, and the Clock Tower spice markets. Overnight in Jodhpur."
+        },
+        {
+          "day": 8,
+          "title": "Jodhpur - Udaipur",
+          "description": "After breakfast, depart for Udaipur, stopping en route to visit the spectacular Jain marble temple complex at Ranakpur. Arrive in Udaipur, known as the 'City of Lakes'. Relax and attend an evening traditional cultural dance performance. Overnight in Udaipur."
+        },
+        {
+          "day": 9,
+          "title": "Udaipur",
+          "description": "After breakfast, explore Udaipur: visit Jagdish Temple, the City Palace and museum, and Saheliyon Ki Bari (courtyard of maidens) with marble fountains and elephants. In the afternoon, enjoy a scenic boat cruise on Lake Pichola. Overnight in Udaipur."
+        },
+        {
+          "day": 10,
+          "title": "Udaipur - Jaipur",
+          "description": "In the morning, travel to Jaipur, stopping en route to visit historic Chittorgarh Fort, the Victory Tower (Vijay Stambh), and Padmini Palace. Arrive and overnight in Jaipur."
+        },
+        {
+          "day": 11,
+          "title": "Jaipur",
+          "description": "After breakfast, explore the Pink City. Ascend to Amber Fort (elephant/jeep ride), photograph Jal Mahal (Water Palace), and explore Hawa Mahal (Palace of Winds), the City Palace, and Jantar Mantar astronomical observatory. Overnight in Jaipur."
+        },
+        {
+          "day": 12,
+          "title": "Jaipur - Agra",
+          "description": "After breakfast, travel to Agra, visiting Fatehpur Sikri, the ghost city of red sandstone built by Emperor Akbar, en route. Arrive and check in at Agra. Overnight in Agra."
+        },
+        {
+          "day": 13,
+          "title": "Agra",
+          "description": "After breakfast, visit the Taj Mahal, eternal monument of love, followed by Agra Fort with panoramic views of the Taj from its octagonal tower, and the exquisite Tomb of Itimad-ud-Daulah (Baby Taj). Overnight in Agra."
+        },
+        {
+          "day": 14,
+          "title": "Agra - Gwalior",
+          "description": "After breakfast, take the train to Gwalior. Check in to the hotel and visit Gwalior Fort, Man Mandir Palace, Gujari Mahal, Sas-Bahu Temples, and the Archaeological Museum. Overnight in Gwalior."
+        },
+        {
+          "day": 15,
+          "title": "Gwalior - Orchha",
+          "description": "After breakfast, travel to Orchha. Check in and visit Orchha Fort, Jahangir Mahal, Raj Mahal, and Ram Raja Temple along the Betwa River. Overnight in Orchha."
+        },
+        {
+          "day": 16,
+          "title": "Orchha - Khajuraho",
+          "description": "After breakfast, depart for Khajuraho. Visit the famous Chandela dynasty temples, renowned worldwide for their intricate Kamasutra carvings and medieval sculptures. Overnight in Khajuraho."
+        },
+        {
+          "day": 17,
+          "title": "Khajuraho - Varanasi",
+          "description": "After breakfast, transfer to Khajuraho airport for your flight to Varanasi. Relax until late afternoon and attend the captivating Ganga Aarti prayer ceremony on the sacred ghats of the River Ganges. Overnight in Varanasi."
+        },
+        {
+          "day": 18,
+          "title": "Varanasi",
+          "description": "Begin at dawn with an evocative boat ride along the Ganges, observing pilgrims performing morning ablutions along the ghats. Visit Banaras Hindu University, Bharat Mata Temple, and in the afternoon Sarnath, where Buddha delivered his first sermon. Transfer to the airport for your onward flight."
+        }
+      ],
+      "inclusions": [
+        "Accommodation according to selected category (3*/4*/5*)",
+        "Daily breakfast at the hotel",
+        "Transfers and sightseeing in an air-conditioned vehicle",
+        "Local licensed guides according to the program",
+        "Rickshaw ride in Chandni Chowk",
+        "Sunset camel safari in Jaisalmer (subject to availability)",
+        "All applicable taxes and tolls"
+      ],
+      "exclusions": [
+        "International and domestic flights",
+        "Lunches, dinners, and beverages (unless specified)",
+        "Monument entrance fees (unless included)",
+        "Gratuities and personal expenses",
+        "Travel insurance",
+        "Any service not mentioned in 'Includes'"
+      ],
+      "seo": {
+        "title": "Grand North of India (18 Days) | Indiara Tours",
+        "description": "Private 18-day tour through Delhi, Rajasthan, Gwalior, Orchha, Khajuraho, and Varanasi with dedicated private guide.",
+        "canonicalPath": "/packages/gran-norte-de-la-india"
+      },
+      "id": "tour-gran-norte-de-la-india",
+      "slug": "gran-norte-de-la-india",
+      "durationDays": 18,
+      "category": "northern-india",
+      "categories": [
+        "northern-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-gran-norte-card",
+          "src": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Monumental Grand North India",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-gran-norte-hero",
+          "src": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Monumental Grand North India",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "rajasthan-clasico": {
+      "title": "Classic Rajasthan",
+      "subtitle": "The mythical essence of royal palaces, impregnable fortresses, and golden sand dunes",
+      "destination": "Delhi - Mandawa - Bikaner - Jaisalmer - Jodhpur - Ranakpur - Udaipur - Jaipur - Agra - Delhi",
+      "duration": "14 nights / 15 days",
+      "region": "North India",
+      "travelStyle": [
+        "Culture",
+        "Fortresses",
+        "Desert"
+      ],
+      "shortDescription": "15-day private journey through Delhi, Mandawa, Bikaner, Jaisalmer, Jodhpur, Udaipur, Jaipur, and Agra. The quintessential royal circuit of northern India.",
+      "description": "Immerse yourself in royal Rajasthan on a 15-day private journey crafted to discover the grand monumental legacy of the maharajas. Explore the living desert culture of Jaisalmer, the blue streets of Jodhpur, the romantic lakes of Udaipur, the Pink City of Jaipur, and the sublime white marble of the Taj Mahal in Agra, with private transport and licensed local guides.",
+      "highlights": [
+        "Complete visit to Old and New Delhi with Chandni Chowk rickshaw ride",
+        "Special dinner under the stars at Raisar Camp in Bikaner",
+        "Magical sunset at Sam Sand Dunes in the Thar Desert of Jaisalmer",
+        "Amber Fort in Jaipur and sunrise visit to the Taj Mahal"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Delhi Arrival",
+          "description": "Upon arrival in Delhi, our representative will meet you at the airport holding a sign with your name and transfer you to the hotel in a private car. Complete check-in and review your trip details. Overnight at the hotel in Delhi."
+        },
+        {
+          "day": 2,
+          "title": "Visit New and Old Delhi",
+          "description": "After breakfast, explore Old Delhi with a visit to Raj Ghat (Mahatma Gandhi memorial), pass by the Red Fort during an exciting rickshaw ride, and visit Jama Masjid, one of Asia's largest mosques. Stroll through the lively bazaars of Old Delhi. In New Delhi, view the President's House (Rashtrapati Bhavan), India Gate, Gurudwara Bangla Sahib Sikh Temple, the Lotus Temple, and the Qutub Minar complex. Overnight in Delhi."
+        },
+        {
+          "day": 3,
+          "title": "Delhi - Mandawa",
+          "description": "Depart by road for Mandawa, founded in 1755, famous for its lavishly painted havelis depicting Rajasthani life and folklore. In the afternoon, stroll through the town and visit prominent havelis with decorated facades. Overnight in Mandawa."
+        },
+        {
+          "day": 4,
+          "title": "Mandawa - Bikaner",
+          "description": "Drive to Bikaner, an ancient fortified desert city. Check in at the hotel and in the afternoon visit Junagarh Fort, an imposing fortress containing ornate palaces and courtyards, as well as the Camel Breeding Farm. At nightfall, enjoy a special dinner at Raisar Camp. Overnight in Bikaner."
+        },
+        {
+          "day": 5,
+          "title": "Bikaner - Jaisalmer",
+          "description": "Drive towards Jaisalmer, the Golden City rising from the Thar Desert. En route, visit the Karni Mata Temple (Rat Temple) in Deshnok. Arrive in Jaisalmer, check in at the hotel, and spend the evening at leisure exploring the vibrant local streets. Overnight in Jaisalmer."
+        },
+        {
+          "day": 6,
+          "title": "Jaisalmer Sightseeing",
+          "description": "Full day dedicated to Jaisalmer. Visit the Golden Fort (Sonar Qila), Salim Singh Ki Haveli, Patwon Ki Haveli, and medieval Jain temples. In the afternoon, travel to the Sam Sand Dunes to experience an unforgettable camel ride as the sun sets over the golden sands. Overnight in Jaisalmer."
+        },
+        {
+          "day": 7,
+          "title": "Jaisalmer - Jodhpur",
+          "description": "Drive to Jodhpur, the Blue City of Rajasthan. Check in and visit Mehrangarh Fort, perched atop a sheer cliff, Jaswant Thada marble cenotaph, and stroll through the old town and the bustling Sardar Market around the Clock Tower. Overnight in Jodhpur."
+        },
+        {
+          "day": 8,
+          "title": "Jodhpur - Ranakpur - Udaipur",
+          "description": "Depart for Udaipur, stopping in Ranakpur to marvel at the 15th-century Chaumukha Jain Temple, supported by 1,444 uniquely carved marble pillars. Lunch in Ranakpur and continue to romantic Udaipur, nestled beside Lake Pichola. Check in and overnight in Udaipur."
+        },
+        {
+          "day": 9,
+          "title": "Udaipur Sightseeing",
+          "description": "Explore the romantic City of Lakes. Visit the magnificent City Palace complex, Jagdish Temple, and Saheliyon Ki Bari ornamental gardens. In the afternoon, enjoy a tranquil sunset boat cruise on Lake Pichola, taking in panoramic views of the Lake Palace and Jag Mandir. Overnight in Udaipur."
+        },
+        {
+          "day": 10,
+          "title": "Udaipur - Jaipur",
+          "description": "Drive to Jaipur, the famed Pink City of Rajasthan. Check in to the hotel and spend the afternoon discovering the colorful markets of the walled city or relaxing at the hotel. Overnight in Jaipur."
+        },
+        {
+          "day": 11,
+          "title": "Jaipur / Amber / Jaipur",
+          "description": "Ascend to the hilltop Amber Fort by decorated elephant or jeep. Tour the Sheesh Mahal (Mirror Palace) and royal courtyards. In the afternoon, photograph Jal Mahal, tour the City Palace museum, visit the Jantar Mantar astronomical observatory, and admire the facade of Hawa Mahal (Palace of Winds). Overnight in Jaipur."
+        },
+        {
+          "day": 12,
+          "title": "Jaipur - Abhaneri - Fatehpur Sikri - Agra",
+          "description": "Depart for Agra, stopping to admire the ancient Chand Baori stepwell in Abhaneri and the red sandstone ghost city of Fatehpur Sikri, built by Emperor Akbar in the 16th century. Arrive in Agra, check in, and relax. Overnight in Agra."
+        },
+        {
+          "day": 13,
+          "title": "Agra Sightseeing",
+          "description": "At sunrise, visit the breathtaking Taj Mahal, one of the Seven Wonders of the World, built by Emperor Shah Jahan. Return to the hotel for breakfast, then visit the massive Agra Fort and the delicate Tomb of Itimad-ud-Daulah. Overnight in Agra."
+        },
+        {
+          "day": 14,
+          "title": "Agra - Delhi",
+          "description": "After breakfast, return to Delhi by road. Check in to your hotel and enjoy free time for last-minute shopping at Delhi's artisan markets or relaxing before your departure. Overnight in Delhi."
+        },
+        {
+          "day": 15,
+          "title": "Departure - Return Flight",
+          "description": "Transfer to Delhi International Airport in good time for your return flight home, taking with you unforgettable memories of your journey through India."
+        }
+      ],
+      "inclusions": [
+        "Accommodation according to selected category (3*/4*/5*)",
+        "Daily breakfast at the hotel",
+        "Transfers and sightseeing in an air-conditioned vehicle",
+        "Local licensed guides according to the program",
+        "Rickshaw ride in Chandni Chowk",
+        "Sunset camel safari in Jaisalmer (subject to availability)",
+        "All applicable taxes and tolls"
+      ],
+      "exclusions": [
+        "International and domestic flights",
+        "Lunches, dinners, and beverages (unless specified)",
+        "Monument entrance fees (unless included)",
+        "Gratuities and personal expenses",
+        "Travel insurance",
+        "Any service not mentioned in 'Includes'"
+      ],
+      "seo": {
+        "title": "Classic Rajasthan (15 Days) | Indiara Tours",
+        "description": "Classic 15-day private tour through Rajasthan, Delhi, and Agra. Discover forts, palaces, and the Thar Desert.",
+        "canonicalPath": "/packages/rajasthan-clasico"
+      },
+      "id": "tour-rajasthan-clasico",
+      "slug": "rajasthan-clasico",
+      "durationDays": 15,
+      "category": "northern-india",
+      "categories": [
+        "northern-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-rajasthan-clasico-card",
+          "src": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Fortresses and desert of Classic Rajasthan",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-rajasthan-clasico-hero",
+          "src": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Fortresses and desert of Classic Rajasthan",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "rutas-del-rajasthan": {
+      "title": "Routes of Rajasthan",
+      "subtitle": "Painted havelis, desert fortresses, sacred lakes, and vibrant bazaars",
+      "destination": "Delhi - Shekhawati - Bikaner - Jodhpur - Pushkar - Jaipur - Agra - Mathura - Delhi",
+      "duration": "10 nights / 11 days",
+      "region": "North India",
+      "travelStyle": [
+        "Culture",
+        "Forts",
+        "Bazaars"
+      ],
+      "shortDescription": "11-day route connecting Delhi, Shekhawati, Bikaner, Jodhpur, Pushkar, Jaipur, and Agra with private vehicle and dedicated guide.",
+      "description": "An intensive 11-day private journey designed for travelers wishing to capture the essence of Rajasthan in a balanced itinerary. Discover the open-air gallery of Shekhawati, Junagarh Fort in Bikaner, Mehrangarh in Jodhpur, the sacred ghats of Pushkar, the pink monuments of Jaipur, and the immortal wonder of the Taj Mahal.",
+      "highlights": [
+        "Visit to Akshardham Temple in Delhi with water show",
+        "Exploration of Mehrangarh Fort and the Blue City of Jodhpur",
+        "Sacred walk along the ghats and Brahma Temple in Pushkar",
+        "Guided visit to the Taj Mahal and Krishna Janmabhoomi Temple in Mathura"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Delhi",
+          "description": "Arrival in Delhi, India's vibrant capital rich in culture, architecture, and human diversity. Transfer to the hotel for lunch. In the afternoon, visit the grand Akshardham Temple (closed Mondays), showcasing millennia of Hindu art, spirituality, and architecture. Dinner and overnight in Delhi."
+        },
+        {
+          "day": 2,
+          "title": "Delhi",
+          "description": "After breakfast, explore Old Delhi: visit Raj Ghat, Jama Masjid, and view the Red Fort. Enjoy lunch at a local restaurant. In New Delhi, tour Qutub Minar, India Gate, Rashtrapati Bhavan, and Gurudwara Bangla Sahib Sikh Temple. Dinner and overnight in Delhi."
+        },
+        {
+          "day": 3,
+          "title": "Delhi - Shekhawati",
+          "description": "Breakfast and early departure for Shekhawati. Lunch en route. Check in to the hotel on arrival. In the afternoon, visit painted havelis displaying murals ranging from religious legends to folk traditions. Walk through local bazaars before dinner. Overnight in Shekhawati."
+        },
+        {
+          "day": 4,
+          "title": "Shekhawati - Bikaner",
+          "description": "After breakfast, drive to Bikaner, the desert outpost founded in 1488. Lunch on arrival and check-in. Visit Junagarh Fort, built by Raja Rai Singh, with palatial halls in red sandstone and marble, and the National Research Centre on Camels. Dinner and overnight in Bikaner."
+        },
+        {
+          "day": 5,
+          "title": "Bikaner - Jodhpur",
+          "description": "Depart for Jodhpur, the Sun City. Check in and visit Mehrangarh Fort, rising 125 meters above the city with panoramic views of cobalt-blue houses, Jaswant Thada, and the Clock Tower spice markets. Dinner and overnight in Jodhpur."
+        },
+        {
+          "day": 6,
+          "title": "Jodhpur - Pushkar",
+          "description": "Drive to holy Pushkar, nestled around its sacred lake and hills. Check in and visit the rare 14th-century Brahma Temple and the 52 bathing ghats where pilgrims perform sacred rituals. Stroll through the colorful pilgrimage bazaars. Dinner and overnight in Pushkar."
+        },
+        {
+          "day": 7,
+          "title": "Pushkar - Jaipur",
+          "description": "After breakfast, travel to Jaipur, the Pink City. Check in to your hotel. In the afternoon, explore local artisan bazaars famous for block prints, gems, and blue pottery. Dinner and overnight in Jaipur."
+        },
+        {
+          "day": 8,
+          "title": "Jaipur / Amber / Jaipur",
+          "description": "Morning visit to Amber Fort with ascent by elephant or jeep. Tour the Sheesh Mahal and royal courtyards. In the afternoon, explore the City Palace, Jantar Mantar observatory, and photograph Hawa Mahal and Jal Mahal. Dinner and overnight in Jaipur."
+        },
+        {
+          "day": 9,
+          "title": "Jaipur - Fatehpur Sikri - Agra",
+          "description": "Depart for Agra, stopping to tour Fatehpur Sikri, the deserted Mughal capital with Buland Darwaza and Jama Masjid. Arrive in Agra, check in, and visit the massive Agra Fort overlooking the Yamuna River. Dinner and overnight in Agra."
+        },
+        {
+          "day": 10,
+          "title": "Agra",
+          "description": "At sunrise, visit the legendary Taj Mahal, the peerless white marble masterpiece built by Shah Jahan in memory of Mumtaz Mahal. Return for breakfast. Afternoon visit to the Tomb of Itimad-ud-Daulah (Baby Taj) and Mehtab Bagh gardens across the river. Dinner and overnight in Agra."
+        },
+        {
+          "day": 11,
+          "title": "Agra - Mathura - Delhi",
+          "description": "After breakfast, return to Delhi, visiting the sacred city of Mathura en route, the birthplace of Lord Krishna, and the Sri Krishna Janmabhoomi temple complex. Continue to Delhi and transfer to the airport or hotel for your journey's conclusion."
+        }
+      ],
+      "inclusions": [
+        "Accommodation according to selected category (3*/4*/5*)",
+        "Daily breakfast at the hotel",
+        "Transfers and sightseeing in an air-conditioned vehicle",
+        "Local licensed guides according to the program",
+        "Rickshaw ride in Chandni Chowk",
+        "Sunset camel safari in Jaisalmer (subject to availability)",
+        "All applicable taxes and tolls"
+      ],
+      "exclusions": [
+        "International and domestic flights",
+        "Lunches, dinners, and beverages (unless specified)",
+        "Monument entrance fees (unless included)",
+        "Gratuities and personal expenses",
+        "Travel insurance",
+        "Any service not mentioned in 'Includes'"
+      ],
+      "seo": {
+        "title": "Routes of Rajasthan (11 Days) | Indiara Tours",
+        "description": "Private 11-day tour through Rajasthan: Shekhawati, Bikaner, Jodhpur, Pushkar, Jaipur, and the Taj Mahal.",
+        "canonicalPath": "/packages/rutas-del-rajasthan"
+      },
+      "id": "tour-rutas-del-rajasthan",
+      "slug": "rutas-del-rajasthan",
+      "durationDays": 11,
+      "category": "northern-india",
+      "categories": [
+        "northern-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-rutas-rajasthan-card",
+          "src": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Bazaars and palaces along Rajasthan Routes",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-rutas-rajasthan-hero",
+          "src": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Bazaars and palaces along Rajasthan Routes",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "triangulo-dorado-templos-ganges": {
+      "title": "Golden Triangle + Temples & Ganges",
+      "subtitle": "A 9-day journey uniting the Golden Triangle icons with Khajuraho temples and the sacred Ganges in Varanasi",
+      "destination": "Delhi - Jaipur - Agra - Khajuraho - Varanasi - Delhi",
+      "duration": "8 nights / 9 days",
+      "region": "Central-North India",
+      "travelStyle": [
+        "Culture",
+        "Spirituality"
+      ],
+      "shortDescription": "9-day tour linking Delhi, Jaipur, Agra, the carved temples of Khajuraho, and spiritual Varanasi with private transport and domestic flights.",
+      "description": "The quintessential route combining India's imperial history and spiritual heart. From the grand Mughal monuments of Delhi and Agra to the Rajput splendor of Jaipur, continuing by train and flight to the erotic temples of Khajuraho and the sacred Ganga Aarti ceremony along the Ganges in Varanasi.",
+      "highlights": [
+        "Complete exploration of New and Old Delhi with Chandni Chowk rickshaw ride",
+        "Jaipur: Amber Fort, Hawa Mahal, City Palace, and Jantar Mantar",
+        "Fatehpur Sikri, 16th-century ghost city of Emperor Akbar",
+        "Sunrise visit to the Taj Mahal and historic Agra Fort",
+        "Medieval temples of Khajuraho, UNESCO World Heritage Site",
+        "Varanasi: sunrise boat ride and evening Ganga Aarti ceremony"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival in Delhi",
+          "description": "Traditional welcome in New Delhi with 'Namaste'. Our representative will meet you at the airport and transfer you to the hotel. Rest and overnight in Delhi."
+        },
+        {
+          "day": 2,
+          "title": "New and Old Delhi Sightseeing",
+          "description": "After breakfast, explore Old Delhi: Jama Masjid, drive past the Red Fort, rickshaw ride through Chandni Chowk, and Raj Ghat. In New Delhi, view India Gate, Rashtrapati Bhavan, Parliament, the Lotus Temple, and Qutub Minar. Overnight in Delhi."
+        },
+        {
+          "day": 3,
+          "title": "Delhi - Jaipur (by Car)",
+          "description": "After breakfast, drive to Jaipur, the Pink City. Arrive, check in at the hotel, and spend the afternoon at leisure discovering the lively local bazaars. Overnight in Jaipur."
+        },
+        {
+          "day": 4,
+          "title": "Jaipur City Sightseeing",
+          "description": "Ascend to Amber Fort by elephant or jeep. In the afternoon, visit the City Palace, Jantar Mantar astronomical observatory, photograph Hawa Mahal, and visit Birla Temple. Overnight in Jaipur."
+        },
+        {
+          "day": 5,
+          "title": "Jaipur - Abhaneri - Agra (by Car)",
+          "description": "Travel to Agra, stopping at Chand Baori stepwell in Abhaneri and the abandoned Mughal capital of Fatehpur Sikri. Arrive in Agra, check in, and relax. Overnight in Agra."
+        },
+        {
+          "day": 6,
+          "title": "Taj Mahal - Agra - Orchha - Khajuraho (by Train & Car)",
+          "description": "Visit the Taj Mahal at dawn. Return for breakfast, visit Agra Fort, and board the Shatabdi Express train to Jhansi. Drive to Orchha, visit Jehangir Mahal and Ram Raja Temple, then continue by car to Khajuraho. Overnight in Khajuraho."
+        },
+        {
+          "day": 7,
+          "title": "Erotic Temples of Khajuraho - Varanasi (by Flight)",
+          "description": "Tour the Eastern and Western groups of Khajuraho temples, renowned for their intricate sculptures and UNESCO heritage status. Transfer to the airport for your flight to sacred Varanasi. Attend the mesmerizing evening Aarti ceremony on the Ganges ghats. Overnight in Varanasi."
+        },
+        {
+          "day": 8,
+          "title": "Varanasi Sightseeing",
+          "description": "Early morning boat ride along the Ganges observing pilgrims and dawn rituals. Stroll through the ancient alleyways and visit Kashi Vishwanath Temple, Banaras Hindu University, and Sarnath, where Lord Buddha gave his first sermon. Overnight in Varanasi."
+        },
+        {
+          "day": 9,
+          "title": "Varanasi - Delhi (by Flight)",
+          "description": "After breakfast, transfer to Varanasi airport for your flight to Delhi, connecting with your international flight home."
+        }
+      ],
+      "inclusions": [
+        "Accommodation according to selected category (3*/4*/5*)",
+        "Daily breakfast at the hotel",
+        "Transfers and sightseeing in an air-conditioned vehicle",
+        "Local licensed guides according to the program",
+        "Rickshaw ride in Chandni Chowk",
+        "Sunset camel safari in Jaisalmer (subject to availability)",
+        "All applicable taxes and tolls"
+      ],
+      "exclusions": [
+        "International and domestic flights",
+        "Lunches, dinners, and beverages (unless specified)",
+        "Monument entrance fees (unless included)",
+        "Gratuities and personal expenses",
+        "Travel insurance",
+        "Any service not mentioned in 'Includes'"
+      ],
+      "seo": {
+        "title": "Golden Triangle + Temples and Ganges (9 Days) | Indiara Tours",
+        "description": "Private 9-day tour through Delhi, Jaipur, Agra, Khajuraho, and Varanasi. Monuments, temples, and spirituality.",
+        "canonicalPath": "/packages/triangulo-dorado-templos-ganges"
+      },
+      "id": "tour-triangulo-dorado-templos-ganges",
+      "slug": "triangulo-dorado-templos-ganges",
+      "durationDays": 9,
+      "category": "central-north-india",
+      "categories": [
+        "central-north-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-tg-templos-card",
+          "src": "https://images.unsplash.com/photo-1603262110263-fb0112e7cc33?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "alt": "Golden Triangle, Khajuraho temples, and the Ganges",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-tg-templos-hero",
+          "src": "https://images.unsplash.com/photo-1603262110263-fb0112e7cc33?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "alt": "Golden Triangle, Khajuraho temples, and the Ganges",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "gt-udaipur-varanasi": {
+      "title": "GT Tour with Udaipur & Varanasi",
+      "subtitle": "11 days covering the expanded Golden Triangle with romantic Udaipur and mystical Varanasi on the Ganges",
+      "destination": "Delhi - Agra - Jaipur - Pushkar - Udaipur - Varanasi - Delhi",
+      "duration": "10 nights / 11 days",
+      "region": "Central-North India",
+      "travelStyle": [
+        "Culture",
+        "Spirituality"
+      ],
+      "shortDescription": "11-day journey through Delhi, Agra, Jaipur, Pushkar, Udaipur, and Varanasi. A perfect blend of heritage, romance, and spirituality.",
+      "description": "An enriching 11-day private itinerary connecting the Golden Triangle icons with the romantic palaces of Udaipur and the spiritual ceremonies of Varanasi. Experience the Taj Mahal, the pink avenues of Jaipur, Lake Pichola, and the mystical ghats of the River Ganges.",
+      "highlights": [
+        "Sunrise Taj Mahal, one of the Seven Wonders of the World",
+        "Amber Fort in Jaipur with elephant ride",
+        "Pushkar: Brahma Temple and sacred Pushkar Lake",
+        "Udaipur: City Palace, Lake Pichola, and Osler Crystal Gallery",
+        "Sunrise boat ride on the River Ganges in Varanasi",
+        "Visit to New and Old Delhi upon return"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival in Delhi - Agra (200 km, 4h by car)",
+          "description": "Upon arrival at Delhi airport, our representative will receive you and transfer you directly to Agra. Arrive, check in at the hotel, and overnight in Agra."
+        },
+        {
+          "day": 2,
+          "title": "Agra - Jaipur (240 km, 4-5h by car)",
+          "description": "At sunrise, visit the Taj Mahal. Return for breakfast and visit Agra Fort. Travel by road to Jaipur, visiting the historic stepwell at Abhaneri en route. Arrive and check in at Jaipur. Overnight in Jaipur."
+        },
+        {
+          "day": 3,
+          "title": "Jaipur, 'The Pink City'",
+          "description": "Full day in Jaipur: ascend to Amber Fort by elephant, photograph Jal Mahal, tour the City Palace and Jantar Mantar, and admire Hawa Mahal. In the evening, visit Birla Temple and Saket Mall. Overnight in Jaipur."
+        },
+        {
+          "day": 4,
+          "title": "Jaipur - Pushkar (140 km, 3-4h by car)",
+          "description": "Drive to the holy town of Pushkar. Check in and visit the iconic Brahma Temple, Pushkar Lake, and surrounding ghats. Overnight in Pushkar."
+        },
+        {
+          "day": 5,
+          "title": "Pushkar - Udaipur (300 km, 5-6h by car)",
+          "description": "Drive to romantic Udaipur. Check in to the hotel and enjoy an afternoon boat ride on scenic Lake Pichola. Overnight in Udaipur."
+        },
+        {
+          "day": 6,
+          "title": "Udaipur",
+          "description": "Explore the City of Lakes: visit the City Palace, Jagdish Temple, Saheliyon Ki Bari, and the Crystal Gallery. Evening at leisure. Overnight in Udaipur."
+        },
+        {
+          "day": 7,
+          "title": "Udaipur - Varanasi (by Flight)",
+          "description": "Transfer to Udaipur airport for your flight to Varanasi (via Delhi). Arrive in holy Varanasi, check in, and attend the evening Ganga Aarti on the riverbank. Overnight in Varanasi."
+        },
+        {
+          "day": 8,
+          "title": "Varanasi",
+          "description": "At dawn, enjoy an evocative boat ride along the Ganges, viewing the bathing and cremation ghats. In the afternoon, visit Sarnath, the revered Buddhist pilgrimage site where Lord Buddha gave his first teaching. Overnight in Varanasi."
+        },
+        {
+          "day": 9,
+          "title": "Varanasi - Delhi (by Flight)",
+          "description": "After breakfast, transfer to Varanasi airport for your flight to Delhi. Check in to your hotel and spend the afternoon at leisure. Overnight in Delhi."
+        },
+        {
+          "day": 10,
+          "title": "Delhi",
+          "description": "Full day exploring Delhi: Jama Masjid, Chandni Chowk rickshaw ride, Raj Ghat, India Gate, Rashtrapati Bhavan, Lotus Temple, and Qutub Minar. Overnight in Delhi."
+        },
+        {
+          "day": 11,
+          "title": "Delhi (Departure)",
+          "description": "After breakfast, transfer to Delhi International Airport for your return flight home."
+        }
+      ],
+      "inclusions": [
+        "Accommodation according to selected category (3*/4*/5*)",
+        "Daily breakfast at the hotel",
+        "Transfers and sightseeing in an air-conditioned vehicle",
+        "Local licensed guides according to the program",
+        "Rickshaw ride in Chandni Chowk",
+        "Sunset camel safari in Jaisalmer (subject to availability)",
+        "All applicable taxes and tolls"
+      ],
+      "exclusions": [
+        "International and domestic flights",
+        "Lunches, dinners, and beverages (unless specified)",
+        "Monument entrance fees (unless included)",
+        "Gratuities and personal expenses",
+        "Travel insurance",
+        "Any service not mentioned in 'Includes'"
+      ],
+      "seo": {
+        "title": "GT Tour with Udaipur and Varanasi (11 Days) | Indiara Tours",
+        "description": "11-day private tour covering the Golden Triangle, Udaipur, and Varanasi with private vehicle and domestic flights.",
+        "canonicalPath": "/packages/gt-udaipur-varanasi"
+      },
+      "id": "tour-gt-udaipur-varanasi",
+      "slug": "gt-udaipur-varanasi",
+      "durationDays": 11,
+      "category": "central-north-india",
+      "categories": [
+        "central-north-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-gt-udaipur-card",
+          "src": "https://images.unsplash.com/photo-1575994532957-773da2f83eb1?q=80&w=1971&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "alt": "City Palace of Udaipur reflected in Lake Pichola",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-gt-udaipur-hero",
+          "src": "https://images.unsplash.com/photo-1575994532957-773da2f83eb1?q=80&w=1971&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "alt": "City Palace of Udaipur reflected in Lake Pichola",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "norte-india-haridwar-rishikesh": {
+      "title": "North India Journey with Haridwar & Rishikesh",
+      "subtitle": "13 days of culture and wellness: Himalayan yoga, Ranthambore tigers, the Taj Mahal, and sacred Ganges ghats",
+      "destination": "Delhi - Haridwar - Rishikesh - Agra - Ranthambore - Jaipur - Delhi",
+      "duration": "12 nights / 13 days",
+      "region": "North India",
+      "travelStyle": [
+        "Culture",
+        "Wellness",
+        "Nature"
+      ],
+      "shortDescription": "13-day private circuit through Delhi, Haridwar, Rishikesh, Vrindavan, Agra, Ranthambore National Park, and Jaipur.",
+      "description": "A unique route blending spirituality, wildlife, and royal history. From yoga retreats and sacred Aarti ceremonies in Rishikesh and Haridwar at the Himalayan foothills to tiger safaris in Ranthambore, the Taj Mahal in Agra, and the palaces of Jaipur.",
+      "highlights": [
+        "Evening Aarti ceremony on the ghats of Haridwar",
+        "Yoga and meditation session at an authentic Rishikesh ashram",
+        "Taj Mahal and Agra Fort, magnificent Mughal jewels",
+        "Jeep tiger safari in Ranthambore National Park",
+        "Amber Fort in Jaipur with elephant ascent",
+        "Hawa Mahal, City Palace, and Jantar Mantar in Jaipur",
+        "Full tour of Old and New Delhi with Chandni Chowk rickshaw"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Delhi (Flight Arrival)",
+          "description": "Arrival at Delhi airport. Our representative will welcome you and transfer you to the hotel. Check in and overnight in Delhi."
+        },
+        {
+          "day": 2,
+          "title": "Delhi",
+          "description": "Full day tour of Delhi: Jama Masjid, Chandni Chowk, Raj Ghat, India Gate, President's House, Gurudwara Bangla Sahib, and Qutub Minar. Overnight in Delhi."
+        },
+        {
+          "day": 3,
+          "title": "Delhi - Haridwar - Rishikesh",
+          "description": "Drive to holy Haridwar on the banks of the Ganges. Visit Har Ki Pauri and witness the magnificent evening Ganga Aarti. Continue to Rishikesh. Overnight in Rishikesh."
+        },
+        {
+          "day": 4,
+          "title": "Rishikesh",
+          "description": "Full day in Rishikesh, the world capital of yoga. Visit Lakshman Jhula, Ram Jhula, attend an ashram yoga and meditation session, and experience the evening Aarti at Parmarth Niketan. Overnight in Rishikesh."
+        },
+        {
+          "day": 5,
+          "title": "Rishikesh - Haridwar - Delhi",
+          "description": "After breakfast, drive back to Delhi. Arrive in the afternoon, check in, and enjoy time at leisure. Overnight in Delhi."
+        },
+        {
+          "day": 6,
+          "title": "Delhi - Vrindavan - Agra",
+          "description": "Drive to Agra, visiting the sacred town of Vrindavan en route, renowned for its temples dedicated to Lord Krishna. Arrive in Agra, check in, and visit the Tomb of Itimad-ud-Daulah. Overnight in Agra."
+        },
+        {
+          "day": 7,
+          "title": "Agra",
+          "description": "At sunrise, visit the Taj Mahal. Return for breakfast and explore the vast Agra Fort. Afternoon visit to Mehtab Bagh gardens for a scenic sunset view of the Taj Mahal. Overnight in Agra."
+        },
+        {
+          "day": 8,
+          "title": "Agra - Fatehpur Sikri - Ranthambore",
+          "description": "Drive to Ranthambore National Park, stopping at Fatehpur Sikri en route. Arrive in Ranthambore, check in at the jungle lodge, and relax. Overnight in Ranthambore."
+        },
+        {
+          "day": 9,
+          "title": "Ranthambore",
+          "description": "Embark on morning and afternoon jeep safaris into Ranthambore National Park in search of Bengal tigers, leopards, sloth bears, and diverse wildlife. Overnight in Ranthambore."
+        },
+        {
+          "day": 10,
+          "title": "Ranthambore - Jaipur",
+          "description": "Drive to Jaipur, the Pink City of Rajasthan. Arrive, check in, and spend the afternoon exploring the vibrant handicraft markets. Overnight in Jaipur."
+        },
+        {
+          "day": 11,
+          "title": "Jaipur",
+          "description": "Explore Jaipur: ascend to Amber Fort, visit Jal Mahal, City Palace, Jantar Mantar observatory, and Hawa Mahal. Overnight in Jaipur."
+        },
+        {
+          "day": 12,
+          "title": "Jaipur - Delhi",
+          "description": "After breakfast, drive back to Delhi. Check in to the hotel and enjoy an evening at leisure for last-minute shopping. Overnight in Delhi."
+        },
+        {
+          "day": 13,
+          "title": "Delhi (Departure)",
+          "description": "Transfer to Delhi International Airport for your return flight home."
+        }
+      ],
+      "inclusions": [
+        "Accommodation according to selected category (3*/4*/5*)",
+        "Daily breakfast at the hotel",
+        "Transfers and sightseeing in an air-conditioned vehicle",
+        "Local licensed guides according to the program",
+        "Rickshaw ride in Chandni Chowk",
+        "Sunset camel safari in Jaisalmer (subject to availability)",
+        "All applicable taxes and tolls"
+      ],
+      "exclusions": [
+        "International and domestic flights",
+        "Lunches, dinners, and beverages (unless specified)",
+        "Monument entrance fees (unless included)",
+        "Gratuities and personal expenses",
+        "Travel insurance",
+        "Any service not mentioned in 'Includes'"
+      ],
+      "seo": {
+        "title": "North India with Haridwar & Rishikesh (13 Days) | Indiara Tours",
+        "description": "13-day private journey through Rishikesh, Haridwar, Agra, Ranthambore, and Jaipur. Culture, nature, and spirituality.",
+        "canonicalPath": "/packages/norte-india-haridwar-rishikesh"
+      },
+      "id": "tour-norte-india-haridwar-rishikesh",
+      "slug": "norte-india-haridwar-rishikesh",
+      "durationDays": 13,
+      "category": "central-north-india",
+      "categories": [
+        "central-north-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-haridwar-rishikesh-card",
+          "src": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Rishikesh and the Ganges River at the foothills of the Himalayas",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-haridwar-rishikesh-hero",
+          "src": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Rishikesh and the Ganges River at the foothills of the Himalayas",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "viaje-sur-de-la-india": {
+      "title": "South India Journey",
+      "subtitle": "A grand 15-day tour across Chola temples, Kerala backwaters, tea hills, and Mysuru palaces",
+      "destination": "Chennai - Kanchipuram - Mahabalipuram - Pondicherry - Thanjavur - Trichy - Madurai - Thekkady - Alappuzha - Kochi - Ooty - Mysuru - Bengaluru",
+      "duration": "14 nights / 15 days",
+      "region": "South India",
+      "travelStyle": [
+        "Culture",
+        "Nature"
+      ],
+      "shortDescription": "15-day private journey through Tamil Nadu, Kerala, and Karnataka: Chennai, Madurai, Thekkady, Alleppey, Kochi, Ooty, and Mysuru.",
+      "description": "An extraordinary journey through tropical South India. Discover Dravidian temple architecture in Tamil Nadu, the spice plantations of Thekkady, private houseboat cruises through the Kerala backwaters, the cool tea plantations of Ooty, and the royal palace of Mysuru.",
+      "highlights": [
+        "Kapaleeshwarar Temple in Chennai and silk weaving in Kanchipuram",
+        "Dravidian temples of Kanchipuram and UNESCO sculptures in Mahabalipuram",
+        "French colonial charm of Pondicherry and Sri Aurobindo Ashram",
+        "Brihadeeswara Temple in Thanjavur, UNESCO World Heritage Site",
+        "Meenakshi Amman Temple in Madurai, a wonder of South India",
+        "Spice plantation tour and boat safari in Thekkady",
+        "Overnight private houseboat cruise on the Alleppey backwaters",
+        "Grand Mysore Palace, built by the Wodeyar dynasty"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival in Chennai",
+          "description": "Welcome to Tamil Nadu! Upon arrival at Chennai airport, our representative will transfer you to the hotel. Complete check-in and relax. Overnight in Chennai."
+        },
+        {
+          "day": 2,
+          "title": "Chennai - Kanchipuram - Mahabalipuram (4h by car)",
+          "description": "After breakfast, visit Kapaleeshwarar Temple and Fort St. George in Chennai. Drive to Kanchipuram, the 'City of a Thousand Temples', famous for hand-woven mulberry silk sarees. Continue to coastal Mahabalipuram. Overnight in Mahabalipuram."
+        },
+        {
+          "day": 3,
+          "title": "Mahabalipuram",
+          "description": "Explore the 7th-century UNESCO World Heritage monuments of Mahabalipuram: the monolithic Shore Temple, Arjuna's Penance rock relief, and the Five Rathas carved from single boulders. Afternoon at leisure on the beach. Overnight in Mahabalipuram."
+        },
+        {
+          "day": 4,
+          "title": "Mahabalipuram - Pondicherry (2h by car)",
+          "description": "Drive along the Coromandel Coast to Pondicherry (Puducherry), the former French colonial enclave. Visit Sri Aurobindo Ashram, the experimental community of Auroville, and stroll through the French Quarter's leafy boulevards. Overnight in Pondicherry."
+        },
+        {
+          "day": 5,
+          "title": "Pondicherry - Gangaikonda Cholapuram - Darasuram - Thanjavur (4.5h)",
+          "description": "Drive towards Thanjavur, the heart of Chola culture. Stop to visit the great Chola temples at Gangaikonda Cholapuram and Airavatesvara Temple in Darasuram. Arrive in Thanjavur and check in. Overnight in Thanjavur."
+        },
+        {
+          "day": 6,
+          "title": "Thanjavur",
+          "description": "Visit the magnificent 11th-century Brihadeeswara Temple (Big Temple), a masterpiece of Chola Dravidian architecture. Tour the Thanjavur Royal Palace and its museum of bronze Chola sculptures. Overnight in Thanjavur."
+        },
+        {
+          "day": 7,
+          "title": "Thanjavur - Trichy - Madurai (4h by car)",
+          "description": "Drive to Madurai, stopping in Tiruchirappalli (Trichy) to climb the famous Rock Fort Temple and visit Sri Ranganathaswamy Temple in Srirangam. Continue to Madurai, check in, and attend the night ceremony at Meenakshi Temple. Overnight in Madurai."
+        },
+        {
+          "day": 8,
+          "title": "Madurai - Thekkady (3.5h by car)",
+          "description": "Tour the sprawling Meenakshi Amman Temple and Thirumalai Nayakkar Palace. In the afternoon, ascend the Western Ghats into the spice plantations of Thekkady (Periyar). Check in and visit an aromatic spice estate. Overnight in Thekkady."
+        },
+        {
+          "day": 9,
+          "title": "Thekkady - Alappuzha (4h by car)",
+          "description": "Morning boat cruise on Lake Periyar within the wildlife sanctuary. Drive down into the lush lowlands of Alleppey (Alappuzha). Board your private traditional houseboat (kettuvallam) and cruise through serene coconut-lined canals. All meals and overnight on board."
+        },
+        {
+          "day": 10,
+          "title": "Alappuzha - Kochi (1.5h by car)",
+          "description": "Disembark after breakfast and drive to historic Fort Kochi. Tour the iconic Chinese fishing nets, St. Francis Church, the Jewish Synagogue, and Mattancherry Palace (Dutch Palace). Evening Kathakali dance performance. Overnight in Kochi."
+        },
+        {
+          "day": 11,
+          "title": "Kochi - Ooty (7h by car)",
+          "description": "Drive up through the scenic Nilgiri Hills to Ooty (Udhagamandalam), the 'Queen of Hill Stations'. Check in at the hotel and enjoy the cool mountain climate. Overnight in Ooty."
+        },
+        {
+          "day": 12,
+          "title": "Ooty",
+          "description": "Explore Ooty: visit the Government Botanical Garden, Ooty Lake, and Doddabetta Peak. Experience a ride on the historic UNESCO-listed Nilgiri Mountain Toy Train to Coonoor. Overnight in Ooty."
+        },
+        {
+          "day": 13,
+          "title": "Ooty - Mysuru (3h by car)",
+          "description": "Drive through the Bandipur and Mudumalai forests to historic Mysuru (Mysore). Check in and visit the Chamundeshwari Temple atop Chamundi Hills. Evening visit to the illuminated Brindavan Gardens. Overnight in Mysuru."
+        },
+        {
+          "day": 14,
+          "title": "Mysuru - Srirangapatna - Bengaluru (4h by car)",
+          "description": "Tour the opulent Mysore Palace, seat of the Wodeyar maharajas, and the colorful Devaraja spice and flower market. Drive to Bengaluru, stopping at Srirangapatna, Tipu Sultan's island fortress. Arrive and check in at Bengaluru. Overnight in Bengaluru."
+        },
+        {
+          "day": 15,
+          "title": "Departure from Bengaluru",
+          "description": "Transfer to Bengaluru Kempegowda International Airport for your return flight home, concluding your grand journey through South India."
+        }
+      ],
+      "inclusions": [
+        "Accommodation according to selected category (3*/4*/5*)",
+        "Daily breakfast at the hotel",
+        "Transfers and sightseeing in an air-conditioned vehicle",
+        "Local licensed guides according to the program",
+        "Rickshaw ride in Chandni Chowk",
+        "Sunset camel safari in Jaisalmer (subject to availability)",
+        "All applicable taxes and tolls"
+      ],
+      "exclusions": [
+        "International and domestic flights",
+        "Lunches, dinners, and beverages (unless specified)",
+        "Monument entrance fees (unless included)",
+        "Gratuities and personal expenses",
+        "Travel insurance",
+        "Any service not mentioned in 'Includes'"
+      ],
+      "seo": {
+        "title": "South India Journey (15 Days) | Indiara Tours",
+        "description": "Comprehensive 15-day private tour through Tamil Nadu, Kerala, and Karnataka with private vehicle and chauffeur.",
+        "canonicalPath": "/packages/viaje-sur-de-la-india"
+      },
+      "id": "tour-viaje-sur-de-la-india",
+      "slug": "viaje-sur-de-la-india",
+      "durationDays": 15,
+      "category": "south-india",
+      "categories": [
+        "south-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-sur-india-card",
+          "src": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Meenakshi Temple in Madurai at sunrise",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-sur-india-hero",
+          "src": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Meenakshi Temple in Madurai at sunrise",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "viaje-de-kerala": {
+      "title": "Kerala Journey",
+      "subtitle": "6 days of nature and relaxation among the tea plantations of Munnar and backwaters of Alappuzha",
+      "destination": "Cochin - Munnar - Alleppey - Cochin",
+      "duration": "5 nights / 6 days",
+      "region": "South India",
+      "travelStyle": [
+        "Nature",
+        "Relaxation"
+      ],
+      "shortDescription": "6-day tropical getaway through Cochin, Munnar, and Alleppey with private houseboat cruise and tea estate tours.",
+      "description": "A rejuvenating 6-day private retreat through God's Own Country. Explore historic Fort Kochi, the rolling emerald hills of Munnar, wildlife in Eravikulam National Park, and an overnight cruise on a private houseboat through the serene backwaters of Alleppey.",
+      "highlights": [
+        "Fort Kochi with its historic European and maritime charm",
+        "Munnar tea plantations and Eravikulam National Park",
+        "Attukal waterfalls and Anamudi Peak viewpoints",
+        "Overnight houseboat cruise gliding across the Alleppey backwaters",
+        "Authentic traditional Keralan cuisine prepared on board"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival in Cochin",
+          "description": "Upon arrival at Cochin International Airport, our representative will receive you with a traditional cultural welcome and transfer you to the hotel. Check in and overnight in Cochin."
+        },
+        {
+          "day": 2,
+          "title": "Cochin to Munnar (by Car)",
+          "description": "After breakfast, visit Fort Kochi, an area rich in colonial Portuguese and Dutch charm. Drive through the hills to Munnar, famous for vast tea estates. Check in and enjoy an afternoon boat ride on the lake. Overnight in Munnar."
+        },
+        {
+          "day": 3,
+          "title": "Munnar - Anamudi - Munnar",
+          "description": "Breakfast at the hotel. Explore tea estates, Eravikulam National Park, viewpoints of Anamudi Peak, Mattupetty Dam, and Attukal waterfalls. Afternoon at leisure to explore at your own pace. Overnight in Munnar."
+        },
+        {
+          "day": 4,
+          "title": "Munnar",
+          "description": "Breakfast at the hotel. Day at leisure to relax, take nature walks, or explore Munnar's tranquil green valleys. Overnight in Munnar."
+        },
+        {
+          "day": 5,
+          "title": "Munnar to Alleppey",
+          "description": "After breakfast, drive down to Alleppey, the Venice of the East. Board your private houseboat for an unforgettable cruise through the backwater canals. All meals and overnight on board the houseboat in Alleppey."
+        },
+        {
+          "day": 6,
+          "title": "Alleppey - Cochin - Departure",
+          "description": "Breakfast on board the houseboat. According to your flight schedule, our representative will transfer you to Cochin Airport for your return flight home."
+        }
+      ],
+      "inclusions": [
+        "Accommodation according to selected category (3*/4*/5*)",
+        "Daily breakfast at the hotel",
+        "Transfers and sightseeing in an air-conditioned vehicle",
+        "Local licensed guides according to the program",
+        "Rickshaw ride in Chandni Chowk",
+        "Sunset camel safari in Jaisalmer (subject to availability)",
+        "All applicable taxes and tolls"
+      ],
+      "exclusions": [
+        "International and domestic flights",
+        "Lunches, dinners, and beverages (unless specified)",
+        "Monument entrance fees (unless included)",
+        "Gratuities and personal expenses",
+        "Travel insurance",
+        "Any service not mentioned in 'Includes'"
+      ],
+      "seo": {
+        "title": "Kerala Journey (6 Days) | Indiara Tours",
+        "description": "Private 6-day getaway to Kerala: Fort Kochi, Munnar tea hills, and Alleppey backwaters houseboat.",
+        "canonicalPath": "/packages/viaje-de-kerala"
+      },
+      "id": "tour-viaje-de-kerala",
+      "slug": "viaje-de-kerala",
+      "durationDays": 6,
+      "category": "south-india",
+      "categories": [
+        "south-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-kerala-card",
+          "src": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Kerala backwaters with palm trees at sunset",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-kerala-hero",
+          "src": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Kerala backwaters with palm trees at sunset",
+          "aspectRatio": "16/9"
+        }
+      }
+    },
+    "sur-de-la-india-goa": {
+      "title": "South India with Goa",
+      "subtitle": "11 days combining great southern temples, Kerala backwaters, and the golden beaches of Goa",
+      "destination": "Chennai - Kanchipuram - Madurai - Periyar - Kumarakom - Cochin - Goa - Delhi",
+      "duration": "10 nights / 11 days",
+      "region": "Special Tours",
+      "travelStyle": [
+        "Culture",
+        "Relaxation",
+        "Beaches"
+      ],
+      "shortDescription": "11-day route through Chennai, Kanchipuram, Madurai, Periyar, Kumarakom, Cochin, and the tropical beaches of Goa.",
+      "description": "A complete South Indian experience blending Dravidian temples in Tamil Nadu, Kerala's lush nature and backwaters, and ending with relaxing days along the golden shores of Goa, before concluding in Delhi.",
+      "highlights": [
+        "Ancient Dravidian temples of Kanchipuram",
+        "Meenakshi Amman Temple in Madurai with its Hall of Thousand Pillars",
+        "Boat safari in Periyar National Park",
+        "Kumarakom backwaters and the historic Jewish Synagogue in Cochin",
+        "Golden sand beaches and a leisure day in Goa",
+        "Sightseeing in New and Old Delhi before departure",
+        "Private chauffeur and seamless domestic flights"
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival in Chennai",
+          "description": "Welcome to Chennai. Our representative will meet you at the airport and transfer you to your hotel. Check in and overnight in Chennai."
+        },
+        {
+          "day": 2,
+          "title": "Chennai - Kanchipuram - Chennai",
+          "description": "Full day excursion to holy Kanchipuram, visiting ancient temples like Ekambareswarar and Kailasanathar, and seeing traditional silk weavers at work. Return to Chennai for overnight."
+        },
+        {
+          "day": 3,
+          "title": "Chennai - Madurai (by Flight)",
+          "description": "Transfer to Chennai airport for your flight to Madurai. Check in to your hotel and visit Thirumalai Nayakkar Mahal. In the evening, attend the nighttime Aarti ceremony at Meenakshi Temple. Overnight in Madurai."
+        },
+        {
+          "day": 4,
+          "title": "Madurai",
+          "description": "Explore the vibrant temple city of Madurai: visit the iconic Meenakshi Amman Temple with its soaring sculpted gopurams and the Gandhi Memorial Museum. Overnight in Madurai."
+        },
+        {
+          "day": 5,
+          "title": "Madurai - Periyar (150 km, 4h by car)",
+          "description": "Drive up to Thekkady (Periyar). Check in and take an afternoon wildlife boat safari on Lake Periyar within the sanctuary. Visit a fragrant spice plantation. Overnight in Periyar."
+        },
+        {
+          "day": 6,
+          "title": "Periyar - Kumarakom (215 km, 4-5h by car)",
+          "description": "Drive to Kumarakom, situated on the shores of Vembanad Lake. Check in to your backwater resort and enjoy the tranquility of Kerala's waterways. Overnight in Kumarakom."
+        },
+        {
+          "day": 7,
+          "title": "Kumarakom - Cochin (50 km, 1h by car)",
+          "description": "Drive to Fort Kochi. Tour the Chinese fishing nets, St. Francis Church, Jewish Synagogue, and Mattancherry Palace. In the evening, attend a Kathakali classical dance performance. Overnight in Cochin."
+        },
+        {
+          "day": 8,
+          "title": "Cochin - Goa (by Flight)",
+          "description": "Transfer to Cochin airport for your flight to tropical Goa. Arrive and transfer to your coastal resort. Rest and relax by the sea. Overnight in Goa."
+        },
+        {
+          "day": 9,
+          "title": "Goa - Day at Leisure",
+          "description": "Full day at leisure in Goa. Enjoy the golden sandy beaches, explore historic Portuguese churches in Old Goa, or sample fresh Goan seafood. Overnight in Goa."
+        },
+        {
+          "day": 10,
+          "title": "Goa - Delhi (by Flight)",
+          "description": "Transfer to Goa airport for your flight to Delhi. Arrive in Delhi and transfer to your hotel. Overnight in Delhi."
+        },
+        {
+          "day": 11,
+          "title": "Delhi - Sightseeing and Departure",
+          "description": "Tour key highlights of Delhi: Qutub Minar, India Gate, and view the Parliament building. In the evening, transfer to Delhi International Airport for your flight home."
+        }
+      ],
+      "inclusions": [
+        "Accommodation according to selected category (3*/4*/5*)",
+        "Daily breakfast at the hotel",
+        "Transfers and sightseeing in an air-conditioned vehicle",
+        "Local licensed guides according to the program",
+        "Rickshaw ride in Chandni Chowk",
+        "Sunset camel safari in Jaisalmer (subject to availability)",
+        "All applicable taxes and tolls"
+      ],
+      "exclusions": [
+        "International and domestic flights",
+        "Lunches, dinners, and beverages (unless specified)",
+        "Monument entrance fees (unless included)",
+        "Gratuities and personal expenses",
+        "Travel insurance",
+        "Any service not mentioned in 'Includes'"
+      ],
+      "seo": {
+        "title": "South India with Goa (11 Days) | Indiara Tours",
+        "description": "Private 11-day tour combining Tamil Nadu temples, Kerala backwaters, and Goa beaches with private flights and driver.",
+        "canonicalPath": "/packages/sur-de-la-india-goa"
+      },
+      "id": "tour-sur-de-la-india-goa",
+      "slug": "sur-de-la-india-goa",
+      "durationDays": 11,
+      "category": "south-india",
+      "categories": [
+        "south-india"
+      ],
+      "featured": false,
+      "status": "published",
+      "images": {
+        "card": {
+          "id": "img-tour-sur-goa-card",
+          "src": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Goa beach at sunset",
+          "aspectRatio": "16/10"
+        },
+        "hero": {
+          "id": "img-tour-sur-goa-hero",
+          "src": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Goa beach at sunset",
+          "aspectRatio": "16/9"
+        }
+      }
+    }
+  }
+}

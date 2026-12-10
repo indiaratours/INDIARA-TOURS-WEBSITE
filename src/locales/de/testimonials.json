@@ -1,0 +1,103 @@
+{
+  "seo": {
+    "title": "Erfahrungsberichte & Bewertungen | Indiara Tours",
+    "description": "Entdecken Sie echte Bewertungen und Erfahrungen internationaler Reisender, die Indien mit Indiara Tours erlebt haben."
+  },
+  "hero": {
+    "eyebrow": "ECHTE ERFAHRUNGEN",
+    "title": "Eindrücke unserer Reisenden",
+    "description": "Erinnerungen, Emotionen und Geschichten derer, die uns für eine unvergessliche Indienreise ihr Vertrauen geschenkt haben."
+  },
+  "stats": {
+    "rating_val": "4.9 / 5",
+    "rating_label": "Verifizierte Durchschnittsbewertung",
+    "travelers_val": "+1.200",
+    "travelers_label": "Begleitete Reisende",
+    "satisfaction_val": "99%",
+    "satisfaction_label": "Empfehlen eine Reise mit uns"
+  },
+  "sources": {
+    "google": "Google Bewertungen",
+    "tripadvisor": "Tripadvisor",
+    "direct": "Direktes Feedback",
+    "video": "Video-Testimonial"
+  },
+  "verified_badge": "Verifizierter Reisender",
+  "video_modal": {
+    "close_aria": "Video-Modal schließen",
+    "title": "Reisebericht im Video",
+    "tagline": "Persönliche Reiseerfahrungen aus erster Hand."
+  },
+  "cta": {
+    "eyebrow": "IHRE REISE BEGINNT HIER",
+    "title": "Bereit für Ihre eigene Reisegeschichte?",
+    "description": "Lassen Sie uns ein individuelles Reiseerlebnis gestalten, das alle Ihre Erwartungen übertrifft.",
+    "btn_contact": "Mit einem Berater sprechen",
+    "btn_packages": "Empfohlene Rundreisen ansehen"
+  },
+  "items": [
+    {
+      "id": "rev-01",
+      "author": "Laura Fernández & Miguel Torres",
+      "country": "Spanien (Barcelona)",
+      "tripTitle": "Klassisches Goldenes Dreieck",
+      "travelDate": "Oktober 2026",
+      "type": "text",
+      "reviewText": "Unsere Reise nach Indien war wunderbar. Von unserer Ankunft in Delhi an war alles perfekt organisiert. Unser Chauffeur war stets pünktlich und der persönliche Guide erklärte uns die Geschichte jedes Ortes mit großer Geduld. Das Taj Mahal war schlicht atemberaubend. Wir würden jederzeit wieder mit ihnen reisen.",
+      "source": "google",
+      "sourceLabel": "Google Reviews",
+      "rating": 5,
+      "videoUrl": null,
+      "videoEmbedUrl": null,
+      "videoThumbnail": null,
+      "verified": true
+    },
+    {
+      "id": "rev-02",
+      "author": "Sofía Ramírez",
+      "country": "Mexiko (CDMX)",
+      "tripTitle": "Rajasthan & Goldenes Dreieck",
+      "travelDate": "September 2026",
+      "type": "text",
+      "reviewText": "Als Frau allein nach Indien zu reisen schien zunächst eine Herausforderung, aber Indiara Tours gab mir vom ersten Moment an vollste Sicherheit. Das private Fahrzeug und die stets respektvollen, professionellen Guides machten die Reise unvergesslich. Jaipur und Udaipur sind wie aus dem Märchen.",
+      "source": "tripadvisor",
+      "sourceLabel": "Tripadvisor",
+      "rating": 4.5,
+      "videoUrl": null,
+      "videoEmbedUrl": null,
+      "videoThumbnail": null,
+      "verified": true
+    },
+    {
+      "id": "rev-03",
+      "author": "Andrés Molina & Patricia Rojas",
+      "country": "Argentinien (Buenos Aires)",
+      "tripTitle": "Varanasi & Nordindien",
+      "travelDate": "August 2026",
+      "type": "text",
+      "reviewText": "Die Reise hat all unsere Erwartungen übertroffen. Die morgendliche Bootsfahrt auf dem Ganges in Varanasi während der jahrhundertealten Rituale war zutiefst bewegend. Makellose Logistik, erstklassige Hotels und hervorragende Betreuung vor Ort.",
+      "source": "direct",
+      "sourceLabel": "Opinión Directa",
+      "rating": 5,
+      "videoUrl": null,
+      "videoEmbedUrl": null,
+      "videoThumbnail": null,
+      "verified": true
+    }
+  ],
+  "ui": {
+    "pagination_aria": "Erfahrungsberichte Seitennavigation",
+    "prev_page": "Zurück",
+    "prev_aria": "Vorherige Erfahrungsberichte-Seite",
+    "next_page": "Weiter",
+    "next_aria": "Nächste Erfahrungsberichte-Seite",
+    "page_aria": "Gehe zu Seite {{num}}",
+    "rating_aria": "Bewertung: {{rating}} von 5 Sternen",
+    "play_aria": "Video-Erfahrungsbericht von {{author}} abspielen",
+    "empty_eyebrow": "Authentizitätsversprechen",
+    "empty_title": "In Kürze: Echte Reiseerlebnisse unserer Gäste",
+    "empty_desc": "Bei Indiara Tours steht Ehrlichkeit an erster Stelle. Wir verwenden keine manipulierten Bewertungen. Dieser Bereich ist ausschließlich authentischen Erfahrungen unserer Reisenden vorbehalten.",
+    "empty_btn": "Reise Planen",
+    "empty_btn_contact": "Reiseberater kontaktieren"
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "layout": {
+    "breadcrumbs_home": "Startseite",
+    "last_updated": "Zuletzt aktualisiert: November 2026",
+    "advisory_badge": "Rechtlicher Rahmen & Compliance",
+    "advisory_text": "Dieses Dokument regelt die Nutzungs-, Buchungs- und Datenschutzbedingungen für Dienstleistungen von Indiara Tours.",
+    "back_to_home": "Zurück zur Startseite",
+    "contact_legal_cta": "Fragen zu unseren rechtlichen Bestimmungen? Kontaktieren Sie uns direkt"
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "subtitle": "Transparente Informationen über Erhebung, Verarbeitung und Schutz personenbezogener Daten gemäß DSGVO.",
+    "seo_title": "Datenschutzerklärung | Indiara Tours",
+    "seo_desc": "Erfahren Sie, wie Indiara Tours Ihre persönlichen Daten gemäß den internationalen und europäischen Datenschutzrichtlinien schützt.",
+    "articles": [
+      {
+        "number": "01.",
+        "title": "Verantwortlicher für die Datenverarbeitung",
+        "paragraphs": [
+          "Dieses Dokument regelt die Verarbeitung personenbezogener Daten auf der Website <strong>indiaratours.com</strong>.",
+          "<strong>Handelsname:</strong> Indiara Tours<br /><strong>Zweck:</strong> Organisation und Durchführung von touristischen Dienstleistungen und Privatreisen in der Republik Indien.<br /><strong>Kontakt- und Datenschutz-E-Mail:</strong> indiaratours@gmail.com<br /><strong>Betriebssitz vor Ort:</strong> Khajuraho, Madhya Pradesh, Indien.",
+          "Indiara Tours verpflichtet sich, die Daten von Nutzern und Kunden im Einklang mit der <strong>Datenschutz-Grundverordnung (DSGVO EU 2016/679)</strong> sowie internationalen Datenschutzstandards zu verarbeiten."
+        ]
+      },
+      {
+        "number": "02.",
+        "title": "Erfasste personenbezogene Daten",
+        "paragraphs": [
+          "Indiara Tours erfasst nur Daten, die für die Bearbeitung von Anfragen, Reiseplanung und Buchungsabwicklung zwingend erforderlich sind:",
+          "Besondere Kategorien personenbezogener Daten werden unter keinen Umständen erfasst, es sei denn, der Reisende teilt freiwillig gesundheitliche oder mobilitätsbezogene Anforderungen mit."
+        ],
+        "list": [
+          "<strong>Identifikations- und Kontaktdaten:</strong> Vorname, Nachname, E-Mail-Adresse, Telefonnummer und Wohnsitzland.",
+          "<strong>Reiseanfragedaten:</strong> Reisedaten, Gruppengröße, Interessenkategorien, Reiseziele und persönliche Vorlieben.",
+          "<strong>Buchungsdaten:</strong> Reisepassdaten, die für die Ausstellung von Zugtickets, Inlandsflügen oder behördlichen Eintrittskarten in Indien erforderlich sind."
+        ]
+      },
+      {
+        "number": "03.",
+        "title": "Zwecke und Rechtsgrundlagen der Verarbeitung",
+        "paragraphs": [
+          "Die über Formulare, E-Mail oder WhatsApp übermittelten Daten werden für folgende Zwecke verarbeitet:",
+          "Indiara Tours erstellt kein automatisiertes Profiling und trifft keine automatisierten Entscheidungen."
+        ],
+        "list": [
+          "<strong>Bearbeitung von Anfragen und Angebotserstellung:</strong> Beantwortung von Fragen und Ausarbeitung maßgeschneiderter Angebote. <em>Rechtsgrundlage: Vorvertragliche Maßnahmen auf Anfrage (Art. 6 Abs. 1 lit. b DSGVO).</em>",
+          "<strong>Vertragserfüllung und Reiseabwicklung:</strong> Koordination von Reiseleitern, Transportmitteln, Hotels und Genehmigungen. <em>Rechtsgrundlage: Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO).</em>",
+          "<strong>Erfüllung gesetzlicher Vorgaben:</strong> Buchhaltung und Aufbewahrungspflichten. <em>Rechtsgrundlage: Rechtliche Verpflichtung (Art. 6 Abs. 1 lit. c DSGVO).</em>"
+        ]
+      },
+      {
+        "number": "04.",
+        "title": "Speicherdauer",
+        "paragraphs": [
+          "Anfragedaten werden so lange gespeichert, wie dies für die Beantwortung erforderlich ist, oder bis der Betroffene die Löschung verlangt.",
+          "Bei verbindlichen Buchungen werden Daten für die Dauer der Geschäftsbeziehung und anschließend gemäß den gesetzlichen handels- und steuerrechtlichen Aufbewahrungsfristen (in der Regel mindestens 5 Jahre) gespeichert."
+        ]
+      },
+      {
+        "number": "05.",
+        "title": "Empfänger und internationale Datenübermittlung",
+        "paragraphs": [
+          "Zur Durchführung gebuchter Reiseleistungen in Indien müssen bestimmte Daten (wie Name, Passnummer und Reisedaten) an lokale Partner (Reiseleiter, Fahrer, Hotels) übermittelt werden.",
+          "Da die Durchführung in der Republik Indien (Drittstaat außerhalb des EWR) stattfindet, ist diese Übermittlung zur Erfüllung des Reisevertrags legitimiert (Art. 49 Abs. 1 lit. b und c DSGVO). Eine Weitergabe zu Werbezwecken Dritter findet nicht statt."
+        ]
+      },
+      {
+        "number": "06.",
+        "title": "Ihre Rechte als betroffene Person",
+        "paragraphs": [
+          "Ihnen stehen im Rahmen der DSGVO folgende Rechte unentgeltlich zu:",
+          "Zur Ausübung dieser Rechte senden Sie eine Mitteilung mit Identitätsnachweis an: <strong>indiaratours@gmail.com</strong>.",
+          "Zudem haben Sie das Recht auf Beschwerde bei einer zuständigen Datenschutz-Aufsichtsbehörde."
+        ],
+        "list": [
+          "<strong>Auskunft:</strong> Recht auf Auskunft über gespeicherte Daten.",
+          "<strong>Berichtigung:</strong> Korrektur unrichtiger oder unvollständiger Angaben.",
+          "<strong>Löschung:</strong> Löschung Ihrer Daten ('Recht auf Vergessenwerden').",
+          "<strong>Einschränkung:</strong> Einschränkung der Verarbeitung unter bestimmten Voraussetzungen.",
+          "<strong>Datenübertragbarkeit:</strong> Erhalt der Daten in einem gängigen Format.",
+          "<strong>Widerspruch:</strong> Widerspruch gegen die Datenverarbeitung."
+        ]
+      },
+      {
+        "number": "07.",
+        "title": "Sicherheitsmaßnahmen",
+        "paragraphs": [
+          "Indiara Tours setzt angemessene technische und organisatorische Maßnahmen ein, um Ihre Daten gegen Manipulation, Verlust oder unbefugten Zugriff zu schützen. Der Datenverkehr erfolgt über gesicherte SSL/TLS HTTPS-Verbindungen."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Allgemeine Geschäftsbedingungen",
+    "subtitle": "Allgemeine Buchungs- und Geschäftsbedingungen für die Nutzung der Reiseangebote von Indiara Tours.",
+    "seo_title": "Allgemeine Geschäftsbedingungen | Indiara Tours",
+    "seo_desc": "Vertragsbedingungen und Buchungsrichtlinien für private Rundreisen und touristische Dienstleistungen von Indiara Tours.",
+    "articles": [
+      {
+        "number": "01.",
+        "title": "Gegenstand und Geltungsbereich",
+        "paragraphs": [
+          "Diese Allgemeinen Geschäftsbedingungen regeln die Buchung von privaten Reiserouten, Reiseleiterdiensten und maßgeschneiderten Aktivitäten von <strong>Indiara Tours</strong> über <strong>indiaratours.com</strong>.",
+          "Mit der Angebotsanfrage oder Buchungsbestätigung erkennt der Reisende diese Bedingungen für sich und alle mitreisenden Personen vollumfänglich an."
+        ]
+      },
+      {
+        "number": "02.",
+        "title": "Angaben zum Reiseveranstalter",
+        "paragraphs": [
+          "<strong>Handelsname:</strong> Indiara Tours<br /><strong>Tätigkeit:</strong> Organisation privater Rundreisen und maßgeschneiderter Reiseerlebnisse.<br /><strong>Betriebssitz vor Ort:</strong> Khajuraho, Madhya Pradesh, Indien.<br /><strong>Kontakt:</strong> indiaratours@gmail.com | +91 9630382854."
+        ]
+      },
+      {
+        "number": "03.",
+        "title": "Reiseleistungen und individuelle Angebote",
+        "paragraphs": [
+          "Alle Rundreisen sind privat und individuell. Angebote weisen sämtliche Inklusivleistungen (Privatfahrzeug mit Fahrer, Reiseleitung, Unterkünfte) sowie Ausschlüsse (internationale Flüge, Visa, persönliche Ausgaben) transparent aus.",
+          "Angebote haben eine Gültigkeit von 15 Kalendertagen ab Ausstellungsdatum."
+        ]
+      },
+      {
+        "number": "04.",
+        "title": "Buchungsablauf und Zahlungsbedingungen",
+        "paragraphs": [
+          "Zur Bestätigung einer Reiseroute ist eine Anzahlung von 25% des Gesamtbetrags erforderlich.",
+          "Der Restbetrag von 75% ist bei Ankunft in Indien oder gemäß Vereinbarung zu begleichen.",
+          "Zahlungen erfolgen per gesicherter internationaler Banküberweisung oder autorisierten Zahlungswegen."
+        ]
+      },
+      {
+        "number": "05.",
+        "title": "Routenänderungen und Höhere Gewalt",
+        "paragraphs": [
+          "Indiara Tours behält sich das Recht vor, Besichtigungsabläufe wetterbedingt oder aus Sicherheitsgründen anzupassen, wobei die Servicequalität stets gewahrt bleibt.",
+          "Für Verzögerungen durch Höhere Gewalt (Naturkatastrophen, Flugausfälle) wird keine Haftung übernommen."
+        ]
+      },
+      {
+        "number": "06.",
+        "title": "Reisedokumente, Visa und Gesundheitshinweise",
+        "paragraphs": [
+          "Reisende sind selbst dafür verantwortlich, dass ihr Reisepass noch mindestens 6 Monate über das Rückreisedatum hinaus gültig ist und ein gültiges indisches Visum (e-Visa) vorliegt.",
+          "Es wird empfohlen, sich vorab bei Tropeninstituten über Impfungen zu informieren."
+        ]
+      },
+      {
+        "number": "07.",
+        "title": "Geistiges Eigentum",
+        "paragraphs": [
+          "Alle Texte, Bilder und Markenzeichen auf indiaratours.com sind urheberrechtlich geschützt. Eine Nutzung ohne schriftliche Genehmigung ist untersagt."
+        ]
+      },
+      {
+        "number": "08.",
+        "title": "Anwendbares Recht und Gerichtsstand",
+        "paragraphs": [
+          "Etwaige Streitigkeiten werden vorrangig im Wege einvernehmlicher Einigung und nachrangig gemäß dem geltenden Recht am Sitz des Veranstalters geregelt."
+        ]
+      }
+    ]
+  },
+  "cookie": {
+    "title": "Cookie-Richtlinie",
+    "subtitle": "Details über verwendete Cookies, deren Zweck sowie Möglichkeiten zur Verwaltung oder Deaktivierung.",
+    "seo_title": "Cookie-Richtlinie | Indiara Tours",
+    "seo_desc": "Detaillierte Informationen über die auf indiaratours.com eingesetzten Cookies und die Verwaltung Ihrer Browsereinstellungen.",
+    "articles": [
+      {
+        "number": "01.",
+        "title": "Was sind Cookies?",
+        "paragraphs": [
+          "Ein Cookie ist eine kleine Textdatei, die beim Besuch einer Website auf Ihrem Endgerät gespeichert wird. Sie ermöglicht es, Einstellungen wie Ihre Sprache für künftige Besuche zu speichern."
+        ]
+      },
+      {
+        "number": "02.",
+        "title": "Arten von Cookies bei Indiara Tours",
+        "paragraphs": [
+          "Auf <strong>indiaratours.com</strong> verwenden wir technisch notwendige Cookies sowie Präferenz-Cookies:",
+          "Wir setzen keine invasiven Werbetracker ein und verkaufen keine Nutzerdaten."
+        ],
+        "list": [
+          "<strong>Notwendige Cookies:</strong> Erforderlich für die Basisfunktionen der Website, Sicherheit und Sprachauswahl.",
+          "<strong>Anonyme Analysen:</strong> Ermöglichen ein besseres Verständnis des Nutzungsverhaltens zur Performance-Optimierung.",
+          "<strong>Präferenz-Cookies:</strong> Speichern Ihre Spracheinstellungen und Cookie-Zustimmungen."
+        ]
+      },
+      {
+        "number": "03.",
+        "title": "Datenschutz und Verzicht auf invasives Tracking",
+        "paragraphs": [
+          "Der Schutz Ihrer Daten hat oberste Priorität. Cookies erfassen keine persönlichen Identifikatoren ohne Einwilligung."
+        ]
+      },
+      {
+        "number": "04.",
+        "title": "Verwaltung und Löschung von Cookies im Browser",
+        "paragraphs": [
+          "Sie können Cookies in den Einstellungen Ihres Internetbrowsers (Chrome, Firefox, Safari, Edge) jederzeit deaktivieren oder löschen."
+        ]
+      },
+      {
+        "number": "05.",
+        "title": "Aktualisierung dieser Cookie-Richtlinie",
+        "paragraphs": [
+          "Diese Richtlinie wird bei rechtlichen oder technischen Änderungen aktualisiert. Eine regelmäßige Überprüfung wird empfohlen."
+        ]
+      }
+    ]
+  },
+  "cancellation": {
+    "title": "Stornierungen & Rückerstattungen",
+    "subtitle": "Klare Richtlinien zu Reiseänderungen, vorzeitigen Stornierungen und geltenden Rückerstattungssätzen.",
+    "seo_title": "Stornierungen & Rückerstattungen | Indiara Tours",
+    "seo_desc": "Fristen, Bedingungen und Rückerstattungsrichtlinien im Falle einer Stornierung bei Indiara Tours.",
+    "articles": [
+      {
+        "number": "01.",
+        "title": "Rücktrittsrecht und Stornierung",
+        "paragraphs": [
+          "Reisende können vor Reisebeginn jederzeit schriftlich per E-Mail an indiaratours@gmail.com von der Reise zurücktreten.",
+          "Maßgeblich für die Fristberechnung ist der Tag des Eingangs der Rücktrittserklärung."
+        ]
+      },
+      {
+        "number": "02.",
+        "title": "Stornogebühren",
+        "paragraphs": [
+          "Sofern nicht gesondert vereinbart, gelten folgende Stornostaffeln auf den Gesamtpreis:",
+          "Rückerstattungsansprüche werden innerhalb von 14 Werktagen bearbeitet."
+        ],
+        "list": [
+          "<strong>Bis 30 Tage vor Reisebeginn:</strong> Einbehalt nicht erstattungsfähiger Vorauszahlungen (max. 15% des Reisepreises).",
+          "<strong>29 bis 15 Tage vor Reisebeginn:</strong> 30% des Gesamtreisepreises.",
+          "<strong>14 bis 7 Tage vor Reisebeginn:</strong> 50% des Gesamtreisepreises.",
+          "<strong>Weniger als 7 Tage vor Reisebeginn oder Nichtantritt:</strong> 100% des Gesamtreisepreises."
+        ]
+      },
+      {
+        "number": "03.",
+        "title": "Nicht erstattungsfähige Teilleistungen",
+        "paragraphs": [
+          "Bestimmte Leistungen (namentlich gebundene Zugtickets der indischen Bahn, Inlandsflugtickets in Spartarifen sowie denkmalbehördliche Eintrittskarten) sind nach Ausstellung nicht erstattungsfähig."
+        ]
+      },
+      {
+        "number": "04.",
+        "title": "Empfehlung einer Reiserücktrittsversicherung",
+        "paragraphs": [
+          "Indiara Tours empfiehlt allen Gästen dringend den Abschluss einer umfassenden Reise- und Reiserücktrittsversicherung inklusive medizinischer Notfallversorgung."
+        ]
+      }
+    ]
+  },
+  "booking": {
+    "title": "Buchungsbedingungen",
+    "subtitle": "Schritte zur Buchungsbestätigung Ihrer Privatreise, erforderliche Anzahlungen, Zahlungsfristen und Voucher-Ausstellung.",
+    "seo_title": "Buchungsbedingungen | Indiara Tours",
+    "seo_desc": "Ablauf der Reisebestätigung, Anzahlungsmodalitäten und allgemeine Bedingungen für Reisen mit Indiara Tours.",
+    "articles": [
+      {
+        "number": "01.",
+        "title": "Buchung und Reisebestätigung",
+        "paragraphs": [
+          "Die Reisebuchung erfolgt auf Grundlage des abgestimmten Angebots. Die verbindliche Bestätigung wird nach Eingang der Anzahlung zusammen mit dem offiziellen Reisevoucher ausgestellt."
+        ]
+      },
+      {
+        "number": "02.",
+        "title": "Reisedaten und Dokumentation",
+        "paragraphs": [
+          "Der Hauptreisende übermittelt lesbare Kopien der Reisepässe aller Teilnehmer sowie Flugdetails für die Koordination der Flughafentransfers."
+        ]
+      },
+      {
+        "number": "03.",
+        "title": "Hotels und Check-In/Check-Out",
+        "paragraphs": [
+          "Die Unterkünfte entsprechen der vereinbarten Kategorie (Standard, Superior oder Heritage-Paläste). Übliche Check-in- (14:00 Uhr) und Check-out-Zeiten (11:00-12:00 Uhr) finden Anwendung."
+        ]
+      },
+      {
+        "number": "04.",
+        "title": "Betreuung während der Reise",
+        "paragraphs": [
+          "Indiara Tours gewährleistet eine kontinuierliche 24/7-Betreuung vor Ort durch Fahrer und offizielle Reiseleiter für einen reibungslosen und sicheren Reiseablauf."
+        ]
+      }
+    ]
+  },
+  "legal_notice": {
+    "title": "Impressum & Rechtliche Hinweise",
+    "subtitle": "Angaben zum Betreiber, Haftungsausschluss und Urheberrechtsbestimmungen.",
+    "seo_title": "Impressum & Rechtliche Hinweise | Indiara Tours",
+    "seo_desc": "Impressum und rechtliche Unternehmensangaben zur Website indiaratours.com gemäß geltendem Recht.",
+    "articles": [
+      {
+        "number": "01.",
+        "title": "Angaben zum Betreiber der Website",
+        "paragraphs": [
+          "In Übereinstimmung mit Transparenzvorschriften für Telemediendienste werden folgende Anbieterkennzeichnungen bereitgestellt:",
+          "<strong>Handelsname:</strong> Indiara Tours<br /><strong>Unternehmensgegenstand:</strong> Reisedienstleistungen und private Rundreisen in der Republik Indien.<br /><strong>Betriebssitz:</strong> Khajuraho, Madhya Pradesh, Indien.<br /><strong>E-Mail-Kontakt:</strong> indiaratours@gmail.com<br /><strong>Offizielle Website:</strong> https://indiaratours.com"
+        ]
+      },
+      {
+        "number": "02.",
+        "title": "Nutzungsbedingungen und Haftungsausschluss",
+        "paragraphs": [
+          "Mit dem Zugriff auf indiaratours.com erkennt der Nutzer diesen rechtlichen Hinweis an. Indiara Tours bemüht sich um ständige Aktualität und Richtigkeit sämtlicher Reisebeschreibungen.",
+          "Für unvorhersehbare Unterbrechungen externer Netzwerke wird keine Haftung übernommen."
+        ]
+      },
+      {
+        "number": "03.",
+        "title": "Verweise auf externe Webseiten",
+        "paragraphs": [
+          "Die Website kann Verlinkungen zu externen Seiten Dritter (z. B. Fluggesellschaften, Visastellen) enthalten, auf deren Inhalte und Datenschutzbestimmungen Indiara Tours keinen Einfluss hat."
+        ]
+      }
+    ]
+  }
+}

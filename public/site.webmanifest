@@ -1,0 +1,21 @@
+{
+  "name": "Indiara Tours",
+  "short_name": "Indiara Tours",
+  "description": "Viajes privados y personalizados por la India en español, inglés, francés y alemán.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF6EF",
+  "theme_color": "#FBF6EF",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

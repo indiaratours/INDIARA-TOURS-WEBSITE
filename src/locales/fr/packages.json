@@ -1,0 +1,166 @@
+{
+  "seo": {
+    "title": "Forfaits de Voyage en Inde | Circuits Privés & Exclusifs | Indiara Tours",
+    "description": "Explorez nos itinéraires privés en Inde : Rajasthan, Triangle d'Or, Varanasi, Khajuraho et Kerala. Voyages 100% sur mesure en espagnol, anglais, français et allemand."
+  },
+  "hero": {
+    "eyebrow": "CATALOGUE D'EXPÉRIENCES",
+    "title": "Itinéraires Privés en Inde",
+    "description": "Des parcours conçus pour vous immerger dans l'histoire, la culture et la diversité de chaque région avec la sérénité d'un service personnalisé."
+  },
+  "intro": {
+    "lead": "Sélectionnez une région pour explorer les circuits disponibles ou contactez-nous pour personnaliser un itinéraire selon vos préférences."
+  },
+  "filters": {
+    "all": "Tous",
+    "northern-india": "Nord de l'Inde",
+    "central-north-india": "Centre-Nord de l'Inde",
+    "south-india": "Sud de l'Inde",
+    "special-tours": "Voyages Spéciaux"
+  },
+  "results": {
+    "showing": "Affichage de",
+    "of": "sur",
+    "tours": "itinéraires",
+    "found": "{{count}} itinéraires trouvés"
+  },
+  "card": {
+    "badge_default": "Itinéraire Privé",
+    "cities": "Villes",
+    "duration": "Durée",
+    "view_details": "Voir l'Itinéraire Complet",
+    "cta_inquire": "Demander des Informations",
+    "destinations_label": "Destinations",
+    "days_suffix": "jours",
+    "price_label": "Prix",
+    "price_value": "Sur Demande",
+    "price_note": "Itinéraire privé sur mesure"
+  },
+  "empty": {
+    "title": "Aucun itinéraire trouvé",
+    "description": "Aucun forfait de voyage n'est actuellement publié dans cette catégorie. Essayez un autre filtre ou contactez-nous directement.",
+    "btn_reset": "Voir Tous les Itinéraires"
+  },
+  "cta": {
+    "eyebrow": "VOYAGES SUR MESURE",
+    "title": "Vous recherchez un itinéraire exclusif ou un circuit sur mesure ?",
+    "description": "Nous pouvons combiner des destinations, ajuster la durée, sélectionner des hébergements selon vos exigences et inclure des expériences exclusives selon vos envies.",
+    "btn_contact": "Parler à un Conseiller"
+  },
+  "categories": [
+    {
+      "id": "all",
+      "slug": "tous",
+      "label": "Tous les Circuits",
+      "description": "Collection complète de circuits privés personnalisés à travers toute l'Inde.",
+      "icon": "Compass"
+    },
+    {
+      "id": "northern-india",
+      "slug": "inde-du-nord",
+      "label": "Inde du Nord",
+      "description": "Le Triangle d'Or Delhi, Agra et Jaipur ainsi que les forteresses et palais du Rajasthan.",
+      "icon": "Crown"
+    },
+    {
+      "id": "central-north-india",
+      "slug": "centre-nord-inde",
+      "label": "Centre-Nord de l'Inde",
+      "description": "La ferveur millénaire de Bénarès le long du Gange et les temples sculptés de Khajuraho.",
+      "icon": "Sparkles"
+    },
+    {
+      "id": "south-india",
+      "slug": "inde-du-sud",
+      "label": "Inde du Sud",
+      "description": "Les paisibles backwaters du Kerala, plantations de thé d'altitude et rivages de la côte de Malabar.",
+      "icon": "Palmtree"
+    },
+    {
+      "id": "special-tours",
+      "slug": "voyages-speciaux",
+      "label": "Voyages d'Exception",
+      "description": "Grandes traversées thématiques, immersions spirituelles et périples aristocratiques exclusifs.",
+      "icon": "Sparkles"
+    }
+  ],
+  "pagination": {
+    "aria": "Pagination des résultats",
+    "prev": "Précédent",
+    "prev_aria": "Page précédente",
+    "next": "Suivant",
+    "next_aria": "Page suivante",
+    "page_aria": "Aller à la page {{num}}"
+  },
+  "special_tours": [
+    {
+      "id": "special-holi-tour",
+      "type": "special",
+      "category": "special-tours",
+      "title": "Circuit spécial Holi",
+      "tagline": "Fête des Couleurs",
+      "badge": "Expérience Spéciale",
+      "description": "Participez aux réjouissances authentiques de Holi dans un cadre privé, sécurisé et chaleureux. Savourez les musiques traditionnelles, les pigments naturels biologiques et l'hospitalité locale aux côtés de guides spécialistes.",
+      "highlights": [
+        "Cadre privé et sécurisé",
+        "Poudres végétales biologiques",
+        "Musique folklorique et délices festifs"
+      ],
+      "whatsapp_message": "Bonjour Indiara Tours, je souhaite recevoir des informations sur l'expérience Circuit spécial Holi.",
+      "buttons": {
+        "whatsapp": "Consulter par WhatsApp",
+        "contact": "Personnaliser le Voyage"
+      },
+      "image": {
+        "src": "https://images.unsplash.com/photo-1617184003107-0df15fea4903?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "alt": "Célébration festive de la fête des couleurs Holi en Inde"
+      }
+    },
+    {
+      "id": "join-indian-wedding",
+      "type": "special",
+      "category": "special-tours",
+      "title": "Participez à un Mariage Indien",
+      "tagline": "Immersion Culturelle & Tradition",
+      "badge": "Immersion Culturelle",
+      "description": "Participez comme invité privilégié à une véritable cérémonie de mariage en Inde. Découvrez les rituels sacrés, la finesse du henné Mehendi, les soirées dansantes du Sangeet, les tenues d'apparat et les somptueux banquets.",
+      "highlights": [
+        "Accueil chaleureux et respectueux",
+        "Tenues festives traditionnelles",
+        "Musiques vivantes, danses & grand banquet"
+      ],
+      "whatsapp_message": "Bonjour Indiara Tours, je souhaite recevoir des informations sur l'expérience Participez à un Mariage Indien.",
+      "buttons": {
+        "whatsapp": "Consulter par WhatsApp",
+        "contact": "Personnaliser le Voyage"
+      },
+      "image": {
+        "src": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1000&q=80",
+        "alt": "Cérémonie nuptiale traditionnelle en Inde avec parures cérémonielles"
+      }
+    },
+    {
+      "id": "customize-your-india-tour",
+      "type": "special",
+      "category": "special-tours",
+      "title": "Personnalisez votre voyage en Inde",
+      "tagline": "Itinéraire 100% Sur Mesure",
+      "badge": "100% Sur Mesure",
+      "description": "Créez un itinéraire sur mesure adapté à vos envies, vos dates et vos passions. Choisissez vos destinations favorites, vos hôtels de charme ou de luxe et vos expériences privées avec chauffeur dédié et guides locaux.",
+      "highlights": [
+        "Itinéraire entièrement sur mesure",
+        "Chauffeur privé & véhicule tout confort",
+        "Flexibilité absolue des dates et du rythme"
+      ],
+      "whatsapp_message": "Bonjour Indiara Tours, je souhaite concevoir un voyage sur mesure personnalisé en Inde.",
+      "buttons": {
+        "whatsapp": "Créer par WhatsApp",
+        "contact": "Personnaliser le Voyage"
+      },
+      "image": {
+        "src": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
+        "alt": "Voyages sur mesure exclusifs et expériences personnalisées en Inde"
+      }
+    }
+  ]
+}

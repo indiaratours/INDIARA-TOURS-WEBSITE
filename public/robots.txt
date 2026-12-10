@@ -1,0 +1,9 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Disallow private API endpoints
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://indiaratours.com/sitemap.xml

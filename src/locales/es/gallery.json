@@ -1,0 +1,218 @@
+{
+  "seo": {
+    "title": "Galería de Fotos de la India | Viajes & Paisajes | Indiara Tours",
+    "description": "Explora nuestra galería visual de la India: monumentos emblemáticos, templos sagrados de Varanasi, palacios de Rajasthan y paisajes tropicales de Kerala."
+  },
+  "hero": {
+    "eyebrow": "INSPIRACIÓN VISUAL",
+    "title": "Un Viaje a Través de los Sentidos",
+    "description": "Descubre la autenticidad, la arquitectura milenaria y los paisajes únicos de la India a través de nuestra cuidada selección fotográfica."
+  },
+  "lightbox": {
+    "close_aria": "Cerrar visor de imagen",
+    "prev_aria": "Imagen anterior",
+    "next_aria": "Siguiente imagen",
+    "counter": "Imagen {{current}} de {{total}}"
+  },
+  "cta": {
+    "eyebrow": "¿TE INSPIRA ESTA MIRADA?",
+    "title": "Vive estas postales en primera persona.",
+    "description": "Cada fotografía representa un lugar y un instante real que podrás experimentar en nuestros viajes privados.",
+    "btn_contact": "Empieza a Planificar",
+    "btn_packages": "Explorar Paquetes de viaje"
+  },
+  "items": [
+    {
+      "id": "gal-01",
+      "title": "Grupo en el Mausoleo de Humayun",
+      "location": "Nueva Delhi",
+      "src": "/images/Gallery-Img/Gallery1.webp",
+      "description": "Viajeros reunidos en los jardines de arenisca roja frente al majestuoso Mausoleo de Humayun bajo un cielo despejado.",
+      "alt": "Grupo de viajeros posando sonrientes frente al Mausoleo de Humayun en Nueva Delhi",
+      "featured": true
+    },
+    {
+      "id": "gal-02",
+      "title": "Atardecer Dorado junto al Agua",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery2.webp",
+      "description": "Puesta de sol cálida reflejada sobre aguas tranquilas, enmarcada por siluetas de palmeras y colinas al fondo.",
+      "alt": "Sol dorado descendiendo sobre un lago tranquilo con siluetas de palmeras y montañas al atardecer",
+      "featured": false
+    },
+    {
+      "id": "gal-03",
+      "title": "Encuentro ante el Templo Esculpido",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery3.webp",
+      "description": "Nuestros viajeros sentados y reunidos en la escalinata de piedra ante la entrada ricamente tallada de un templo histórico.",
+      "alt": "Grupo de viajeros posando en las escaleras de un antiguo templo de piedra arenisca tallada",
+      "featured": true
+    },
+    {
+      "id": "gal-04",
+      "title": "Humayun a Través de la Celosía",
+      "location": "Nueva Delhi",
+      "src": "/images/Gallery-Img/Gallery4.webp",
+      "description": "Perspectiva geométrica de la arquitectura mogol del Mausoleo de Humayun enmarcada por una abertura octogonal de piedra.",
+      "alt": "Vista del Mausoleo de Humayun en Nueva Delhi enmarcada a través de una celosía octogonal",
+      "featured": false
+    },
+    {
+      "id": "gal-05",
+      "title": "Celebración del Festival de Holi",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery5.webp",
+      "description": "Viajeros vestidos con kurtas blancas cubiertas de polvos de colores disfrutando de la alegría del festival de Holi al aire libre.",
+      "alt": "Grupo de viajeros con vestimenta blanca llena de colores celebrando el festival de Holi bajo carpas festivas",
+      "featured": true
+    },
+    {
+      "id": "gal-06",
+      "title": "Sonrisa y Polvos de Colores",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery6.webp",
+      "description": "Retrato espontáneo durante Holi con una viajera sonriente mostrando polvo naranja gulal hacia la cámara.",
+      "alt": "Viajera sonriente con gafas de sol y rostro cubierto de polvos rosas y verdes sosteniendo polvo naranja en Holi",
+      "featured": false
+    },
+    {
+      "id": "gal-07",
+      "title": "Vistas al Fuerte Amber con Músicos",
+      "location": "Jaipur, Rajasthan",
+      "src": "/images/Gallery-Img/Gallery7.webp",
+      "description": "Foto de grupo junto a músicos tradicionales en una terraza panorámica con el imponente Fuerte Amber y las colinas detrás.",
+      "alt": "Grupo de viajeros posando con músicos locales frente al Fuerte Amber en Jaipur, Rajasthan",
+      "featured": true
+    },
+    {
+      "id": "gal-08",
+      "title": "Tradición Ecuestre en Camello",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery8.webp",
+      "description": "Jinete con turbante colorido y atuendo blanco tradicional montando un camello engalanado frente a una fachada terracota.",
+      "alt": "Hombre con turbante tradicional y traje blanco montando un camello decorado ante un edificio terracota",
+      "featured": false
+    },
+    {
+      "id": "gal-09",
+      "title": "Recuerdo Grupal de Holi",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery9.webp",
+      "description": "Todo el grupo reunido sobre el césped tras compartir una mañana inolvidable de música, color y celebración en la India.",
+      "alt": "Grupo de viajeros sonrientes con kurtas manchadas de colores posando sobre el césped durante Holi",
+      "featured": false
+    },
+    {
+      "id": "gal-10",
+      "title": "Casas Flotantes entre Palmeras",
+      "location": "Kerala",
+      "src": "/images/Gallery-Img/Gallery10.webp",
+      "description": "Composición visual de embarcaciones tradicionales de madera navegando por los tranquilos canales tropicales de Kerala.",
+      "alt": "Mosaico de casas flotantes tradicionales navegando entre palmeras por los backwaters de Kerala",
+      "featured": true
+    },
+    {
+      "id": "gal-11",
+      "title": "Ante la Torre del Qutub Minar",
+      "location": "Nueva Delhi",
+      "src": "/images/Gallery-Img/Gallery11.webp",
+      "description": "Grupo de viajeros en el patio empedrado del complejo histórico presidido por el minarete de arenisca del Qutub Minar.",
+      "alt": "Grupo de viajeros posando en el patio histórico frente al Qutub Minar en Nueva Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-12",
+      "title": "Alegría en Ruta con Guirnaldas",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery12.webp",
+      "description": "Tres viajeros compartiendo risas a bordo del autocar con guirnaldas de flores de cempasúchil y toques de color festivo.",
+      "alt": "Tres viajeros sonrientes dentro de un autobús turístico con guirnaldas de flores naranjas y colores de Holi",
+      "featured": false
+    },
+    {
+      "id": "gal-13",
+      "title": "Visita al Gurudwara Bangla Sahib",
+      "location": "Nueva Delhi",
+      "src": "/images/Gallery-Img/Gallery13.webp",
+      "description": "Viajeros con pañuelos naranjas en la cabeza junto al estanque sagrado del templo sij Gurudwara Bangla Sahib.",
+      "alt": "Tres viajeros con pañuelos naranjas frente al estanque sagrado del Gurudwara Bangla Sahib en Nueva Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-14",
+      "title": "Explorando el Complejo Qutub",
+      "location": "Nueva Delhi",
+      "src": "/images/Gallery-Img/Gallery14.webp",
+      "description": "Tres viajeros posando bajo el sol de la mañana con la silueta monumental del Qutub Minar elevándose detrás.",
+      "alt": "Tres viajeros sonriendo en el patio de piedra del complejo Qutub Minar en Nueva Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-15",
+      "title": "Encuentro Divertido en Galta Ji",
+      "location": "Jaipur, Rajasthan",
+      "src": "/images/Gallery-Img/Gallery15.webp",
+      "description": "Momento espontáneo y sonriente cuando un pequeño mono se sube al hombro de una viajera en el templo de Galta Ji.",
+      "alt": "Viajera sonriendo mientras le toman una foto con un mono en el hombro en Galta Ji, Jaipur",
+      "featured": true
+    },
+    {
+      "id": "gal-16",
+      "title": "Bienvenida con Guirnaldas de Flores",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery16.webp",
+      "description": "Dos viajeros recibidos con tradicionales guirnaldas de flores amarillas y naranjas al comenzar su aventura por la India.",
+      "alt": "Dos viajeros sonrientes saludando con guirnaldas de flores amarillas y naranjas de bienvenida",
+      "featured": false
+    },
+    {
+      "id": "gal-17",
+      "title": "Columnatas de Piedra en Qutub Minar",
+      "location": "Nueva Delhi",
+      "src": "/images/Gallery-Img/Gallery17.webp",
+      "description": "Pareja de viajeros frente a las antiguas columnatas talladas y la torre histórica del complejo Qutub Minar.",
+      "alt": "Pareja de viajeros posando delante de las columnatas antiguas y el Qutub Minar en Nueva Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-18",
+      "title": "Relieves Ancestrales en el Santuario",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery18.webp",
+      "description": "Pareja posando ante el umbral esculpido de un santuario antiguo repleto de relieves en piedra arenisca.",
+      "alt": "Pareja frente a la entrada de un antiguo templo de piedra con esculturas y relieves detallados",
+      "featured": false
+    },
+    {
+      "id": "gal-19",
+      "title": "Salida Grupal con Guirnaldas",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery19.webp",
+      "description": "Todo el grupo listo para iniciar una jornada festiva frente al hotel, luciendo guirnaldas de flores de bienvenida.",
+      "alt": "Grupo de viajeros con guirnaldas de flores naranjas posando juntos en la entrada de un hotel",
+      "featured": false
+    },
+    {
+      "id": "gal-20",
+      "title": "Mañana Brumosa en Jama Masjid",
+      "location": "Nueva Delhi",
+      "src": "/images/Gallery-Img/Gallery20.webp",
+      "description": "Cuatro viajeros recorriendo el amplio patio de arenisca roja de la gran mezquita Jama Masjid envuelta en bruma matinal.",
+      "alt": "Cuatro viajeros en el patio de la mezquita Jama Masjid en Nueva Delhi en una mañana con neblina",
+      "featured": true
+    }
+  ],
+  "ui": {
+    "view_photo": "Ver fotografía",
+    "zoom_aria": "Ampliar imagen: {{title}} ({{location}})",
+    "pagination_aria": "Paginación de la galería",
+    "prev_page": "Anterior",
+    "prev_aria": "Página anterior",
+    "next_page": "Siguiente",
+    "next_aria": "Página siguiente",
+    "page_aria": "Ir a la página {{num}}",
+    "lightbox_aria": "Visor ampliado de fotografía",
+    "grid_aria": "Fotografías de la galería"
+  }
+}

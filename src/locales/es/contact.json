@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "Contacto y Asistencia | Reserva tu Viaje a la India | Indiara Tours",
+    "description": "Contacta con los especialistas de Indiara Tours. Diseñamos tu viaje privado a medida por la India en español, inglés, francés o alemán con respuesta en menos de 24 horas."
+  },
+  "hero": {
+    "eyebrow": "ATENCIÓN PERSONALIZADA",
+    "title": "Estamos Aquí Para Ayudarte a Diseñar Tu Viaje",
+    "description": "Ponte en contacto con nuestro equipo internacional para resolver cualquier duda o solicitar una propuesta detallada en español, inglés, francés o alemán."
+  },
+  "cards": {
+    "whatsapp_title": "WhatsApp Directo",
+    "whatsapp_desc": "Respuesta rápida para consultas inmediatas, dudas de itinerarios y asistencia en ruta.",
+    "whatsapp_action": "Escríbenos por WhatsApp",
+    "email_title": "Correo Electrónico",
+    "email_desc": "Envíanos tus preferencias y te responderemos con una propuesta formal detallada.",
+    "email_action": "Enviar Correo",
+    "phone_title": "Atención Telefónica",
+    "phone_desc": "Llámanos en horario de atención o solicita una llamada programada con un asesor.",
+    "phone_action": "Llamar Ahora",
+    "hours_title": "Horario de Atención",
+    "hours_desc": "Lunes a Sábado: 09:00 - 20:00 (Hora India / IST). Asistencia 24/7 para viajeros en destino.",
+    "hours_val": "9:00 - 20:00 IST"
+  },
+  "form_section": {
+    "eyebrow": "FORMULARIO DE CONTACTO",
+    "title": "Envíanos un Mensaje",
+    "subtitle": "Rellena los campos a continuación y un asesor especializado te responderá a la brevedad."
+  },
+  "cta": {
+    "eyebrow": "¿BUSCAS INSPIRACIÓN?",
+    "title": "Descubre nuestros itinerarios más solicitados.",
+    "description": "Explora nuestra selección de paquetes privados diseñados para mostrarte lo mejor de cada región.",
+    "btn_packages": "Explorar Catálogo de Viajes"
+  },
+  "info_cards": {
+    "email_label": "Correo Electrónico",
+    "email_title": "Escríbenos Directamente",
+    "email_desc": "Respondemos a todas las solicitudes de información y presupuestos detallados en menos de 24 horas.",
+    "email_aria": "Enviar correo a {{email}}",
+    "whatsapp_label": "Atención Rápida",
+    "whatsapp_title": "WhatsApp y Teléfono",
+    "whatsapp_desc": "Conversa con un asesor de viaje en tiempo real para resolver dudas sobre itinerarios o requisitos de viaje.",
+    "whatsapp_aria": "Abrir conversación de WhatsApp con Indiara Tours",
+    "hours_label": "Disponibilidad",
+    "hours_title": "Horario de Consultas",
+    "hours_desc": "Lunes a Domingo: 09:00 - 20:00 hrs.",
+    "hours_badge": "Soporte 24/7 activo para viajeros en ruta por la India",
+    "presence_label": "Presencia & Operaciones",
+    "presence_title": "Khajuraho, MP",
+    "presence_desc": "Atención personalizada para viajeros internacionales. Coordinación directa entre Europa y el subcontinente indio.",
+    "presence_meta": "Atención en español, inglés, francés y alemán"
+  }
+}

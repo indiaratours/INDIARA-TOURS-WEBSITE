@@ -1,0 +1,257 @@
+/* ==========================================================================
+   INDIARA BRAND COMPONENTS STYLES (Brand Manual 2026)
+   Etiqueta, MarcoArco, Rhombus, CierreMarca, FilaHorario, TarjetaRuta
+   ========================================================================== */
+
+/* 1. Rhombus Ornament */
+.indiara-rhombus {
+  display: inline-block;
+  flex-shrink: 0;
+  color: var(--color-oro);
+}
+
+.section-dark .indiara-rhombus {
+  color: var(--color-oro-claro);
+}
+
+/* 2. Etiqueta (Section Label) */
+.etiqueta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-medium);
+  font-size: clamp(0.75rem, 1.35vw, 1.125rem);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--color-oro-texto);
+  margin-bottom: var(--space-3);
+}
+
+.section-dark .etiqueta {
+  color: var(--color-oro-claro);
+}
+
+.etiqueta--centered {
+  justify-content: center;
+  text-align: center;
+}
+
+.etiqueta--left {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.etiqueta__line {
+  height: 1px;
+  width: clamp(24px, 4vw, 48px);
+  background-color: var(--color-oro);
+  flex-shrink: 0;
+}
+
+.section-dark .etiqueta__line {
+  background-color: var(--color-oro-claro);
+}
+
+/* 3. MarcoArco (Arch Photo Frame) */
+.marco-arco {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-arco);
+  background-color: var(--color-arena);
+  box-shadow: var(--shadow-media);
+  aspect-ratio: 4 / 5;
+}
+
+.section-dark .marco-arco {
+  box-shadow: none;
+  background-color: var(--color-vino);
+}
+
+.marco-arco__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.marco-arco__placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+  text-align: center;
+  background-color: var(--color-arena);
+  color: var(--color-vino-suave);
+  border: 1px dashed var(--color-lino);
+  border-radius: inherit;
+  font-family: var(--font-body);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--letter-spacing-widest);
+  text-transform: uppercase;
+}
+
+.section-dark .marco-arco__placeholder {
+  background-color: var(--color-vino);
+  color: var(--color-oro-claro);
+  border-color: var(--color-oro-claro);
+}
+
+/* 4. CierreMarca (Brand Closing Footer Strip) */
+.cierre-marca {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-lino);
+  font-family: var(--font-body);
+  font-size: var(--font-size-sm);
+}
+
+.cierre-marca--dark,
+.section-dark .cierre-marca {
+  border-top-color: var(--color-vino-linea);
+}
+
+.cierre-marca__left {
+  color: var(--color-vino-suave);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.cierre-marca--dark .cierre-marca__left,
+.section-dark .cierre-marca__left {
+  color: var(--color-crema-calida);
+}
+
+.cierre-marca__right {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-vino);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--letter-spacing-widest);
+  text-transform: uppercase;
+}
+
+.cierre-marca--dark .cierre-marca__right,
+.section-dark .cierre-marca__right {
+  color: var(--color-oro-claro);
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: none;
+}
+
+.cierre-marca__logo {
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* 5. FilaHorario (Itinerary Row) */
+.fila-horario {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: var(--space-4);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--color-lino);
+  align-items: baseline;
+}
+
+.section-dark .fila-horario {
+  border-bottom-color: var(--color-vino-linea);
+}
+
+.fila-horario:last-child {
+  border-bottom: none;
+}
+
+.fila-horario__time {
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-sm);
+  color: var(--color-oro-texto);
+}
+
+.section-dark .fila-horario__time {
+  color: var(--color-oro-claro);
+}
+
+.fila-horario__activity {
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-base);
+  color: var(--color-vino);
+  line-height: var(--line-height-normal);
+}
+
+.section-dark .fila-horario__activity {
+  color: var(--color-crema-calida);
+}
+
+/* 6. TarjetaRuta (Dark-Wine Route Row Card) */
+.tarjeta-ruta {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  gap: var(--space-4);
+  align-items: center;
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--color-vino-linea);
+}
+
+.tarjeta-ruta:last-child {
+  border-bottom: none;
+}
+
+.tarjeta-ruta__number {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-2xl);
+  color: var(--color-oro-claro);
+  line-height: 1;
+}
+
+.tarjeta-ruta__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.tarjeta-ruta__name {
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-base);
+  color: var(--color-crema-calida);
+}
+
+.tarjeta-ruta__cities {
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-sm);
+  color: var(--color-malva);
+}
+
+.tarjeta-ruta__duration {
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-xs);
+  letter-spacing: var(--letter-spacing-wider);
+  text-transform: uppercase;
+  color: var(--color-oro-claro);
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .tarjeta-ruta {
+    grid-template-columns: 44px 1fr;
+  }
+
+  .tarjeta-ruta__duration {
+    grid-column: 2;
+  }
+}

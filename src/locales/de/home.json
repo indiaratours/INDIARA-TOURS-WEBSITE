@@ -1,0 +1,192 @@
+{
+  "seo": {
+    "title": "Indiara Tours | Exklusive & Maßgeschneiderte Privatreisen in Indien",
+    "description": "Entdecken Sie die Magie Indiens mit Indiara Tours: exklusive Privatreisen und maßgeschneiderte Routen auf Spanisch, Englisch, Französisch und Deutsch."
+  },
+  "hero": {
+    "eyebrow": "INDIEN MIT NEUEN AUGEN ENTDECKEN",
+    "title_prefix": "Indien, eine Erfahrung weit",
+    "title_accent": "über die Reise hinaus.",
+    "description": "Erleben Sie die Vielfalt Indiens durch authentische Erlebnisse, sorgfältig ausgearbeitete Routen und maßgeschneiderte Privatreisen.",
+    "btn_explore": "Reisen entdecken",
+    "btn_design": "Reise gestalten",
+    "destinations": [
+      "Paläste in Rajasthan",
+      "Spiritualität in Varanasi",
+      "Das ewige Taj Mahal",
+      "Backwaters von Kerala"
+    ]
+  },
+  "intro": {
+    "eyebrow": "MEHR ALS EIN REISEZIEL",
+    "heading_prefix": "Indien besucht man nicht nur.",
+    "heading_accent": "Man erlebt es.",
+    "p1": "Eine Reise nach Indien bedeutet, in ein unendliches Universum faszinierender Kontraste einzutauchen, in dem Jahrhunderte königlicher Geschichte und lebendige Spiritualität an jeder Ecke spürbar sind – von den majestätischen Festungen Rajasthans bis zur Stille am heiligen Fluss Ganges.",
+    "p2": "Bei Indiara Tours verstehen wir, dass jeder Reisende eine ganz eigene Verbindung sucht. Wir gestalten private Reiserouten, die Ihr persönliches Tempo respektieren und echte kulturelle Begegnungen ermöglichen – für ein unvergessliches Reiseerlebnis mit Ruhe und Vertrauen.",
+    "btn_about": "Unsere Philosophie",
+    "visual_badge": "Maßgeschneiderte Reisen",
+    "visual_title": "Ein tiefgründiger und respektvoller Blick in die Seele Indiens.",
+    "visual_tag1": "Lebendiges Erbe",
+    "visual_tag2": "Einzigartige Erlebnisse"
+  },
+  "why_us": {
+    "eyebrow": "DER UNTERSCHIED VON INDIARA TOURS",
+    "title": "Jede Reise erzählt ihre eigene Geschichte.",
+    "features": [
+      {
+        "title": "Individuelle Reisen",
+        "description": "Routen, die genau auf Ihre Interessen, Ihr Reisetempo und Ihre Wünsche abgestimmt sind."
+      },
+      {
+        "title": "Authentische Erlebnisse",
+        "description": "Kultur, jahrhundertealte Traditionen und das lokale Leben abseits der üblichen Pfade entdecken."
+      },
+      {
+        "title": "Persönliche Betreuung",
+        "description": "Enge Begleitung und transparente Kommunikation während der gesamten Reiseplanung."
+      },
+      {
+        "title": "Sorgfältig geplante Routen",
+        "description": "Durchdachte Reiseverläufe, um jede Destination entspannt und ohne Hektik zu genießen."
+      }
+    ]
+  },
+  "featured": {
+    "eyebrow": "INDIEN ENTDECKEN",
+    "title": "Reisen, die Emotionen wecken.",
+    "description": "Eine erlesene Auswahl privater Rundreisen, um die monumentale Vielfalt, Kultur und Landschaften Indiens zu erleben.",
+    "btn_all": "Alle Reisepakete ansehen"
+  },
+  "destinations": {
+    "eyebrow": "EIN LAND, TAUSEND GESCHICHTEN",
+    "title": "Eine Reise durch die Farben Indiens.",
+    "description": "Jede Region verzaubert mit einer eigenen Atmosphäre – von Wüstenfestungen über heilige Ghats bis hin zu Bergketten.",
+    "items": [
+      {
+        "id": "dest-rajasthan",
+        "name": "Rajasthan",
+        "region": "Norte de la India",
+        "description": "Tierras de maharajás, fortalezas imponentes y desiertos dorados bajo cielos estrellados.",
+        "image": {
+          "id": "img-dest-rajasthan",
+          "src": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=800&q=80",
+          "alt": "Fachada esculpida en arenisca rosa del Palacio de los Vientos (Hawa Mahal) en Jaipur",
+          "aspectRatio": "3/4",
+          "region": "North India"
+        }
+      },
+      {
+        "id": "dest-kerala",
+        "name": "Kerala",
+        "region": "Sur de la India",
+        "description": "Remansos de paz en los backwaters, colinas de té y exuberante vegetación tropical.",
+        "image": {
+          "id": "img-dest-kerala",
+          "src": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80",
+          "alt": "Barco tradicional navegando por los remansos verdes y palmerales de Alleppey en Kerala",
+          "aspectRatio": "3/4",
+          "region": "South India"
+        }
+      },
+      {
+        "id": "dest-ladakh",
+        "name": "Ladakh",
+        "region": "Himalaya Indio",
+        "description": "Monasterios tibetanos encaramados entre las cumbres más altas del Himalaya.",
+        "image": {
+          "id": "img-dest-ladakh",
+          "src": "https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=800&q=80",
+          "alt": "Cordillera nevada del Himalaya y aguas turquesas del lago en Ladakh",
+          "aspectRatio": "3/4",
+          "region": "Himalayas"
+        }
+      },
+      {
+        "id": "dest-varanasi",
+        "name": "Varanasi",
+        "region": "Uttar Pradesh",
+        "description": "La ciudad sagrada a orillas del Ganges, donde el tiempo y la espiritualidad se funden.",
+        "image": {
+          "id": "img-dest-varanasi",
+          "src": "https://images.unsplash.com/photo-1627894483216-2138af692e32?q=80&w=687?auto=format&fit=crop&w=800&q=80",
+          "alt": "Ghats sagrados y barcas de madera a orillas del río Ganges en Varanasi al alba",
+          "aspectRatio": "3/4",
+          "region": "North India"
+        }
+      },
+      {
+        "id": "dest-delhi",
+        "name": "Delhi",
+        "region": "Capital Nacional",
+        "description": "La encrucijada entre la antigua ciudad mogol amurallada y la moderna capital de avenidas monumentales.",
+        "image": {
+          "id": "img-hero-home",
+          "src": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1920&q=80",
+          "alt": "Vista majestuosa del Taj Mahal en Agra al amanecer reflejado en los jardines",
+          "aspectRatio": "16/9",
+          "category": "monuments"
+        }
+      },
+      {
+        "id": "dest-agra",
+        "name": "Agra",
+        "region": "Uttar Pradesh",
+        "description": "Hogar del insigne Taj Mahal y del Fuerte de Agra, emblemas cumbre de la dinastía mogol.",
+        "image": {
+          "id": "img-tour-golden-triangle-card",
+          "src": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1000&q=80",
+          "alt": "Perspectiva del Taj Mahal reflejado en estanques ceremoniales en Agra",
+          "aspectRatio": "16/10"
+        }
+      }
+    ]
+  },
+  "editorial": {
+    "eyebrow": "EINTAUCHEN & ENTDECKEN",
+    "heading_prefix": "Lassen Sie sich verzaubern von der",
+    "heading_accent": "Magie Indiens.",
+    "description": "Von historischen Maharadscha-Palästen bis hin zu tropischen Naturlandschaften birgt jeder Winkel ein faszinierendes Geheimnis.",
+    "btn_contact": "Jetzt planen"
+  },
+  "testimonials_preview": {
+    "eyebrow": "STIMMEN UNSERER REISENDEN",
+    "title": "Erlebnisse, die in Erinnerung bleiben.",
+    "description": "Echte Bewertungen und Videoberichte von Reisenden, die Indien mit Indiara Tours erkundet haben.",
+    "rating_badge": "Gästebewertungen",
+    "btn_all": "Mehr Bewertungen lesen"
+  },
+  "faq": {
+    "eyebrow": "HÄUFIG GESTELLTE FRAGEN",
+    "title": "Wir beantworten Ihre Fragen vor der Reise.",
+    "description": "Klare Antworten auf die wichtigsten Fragen rund um Planung, Buchung und Ablauf Ihrer privaten Indienreise.",
+    "items": [
+      {
+        "question": "Wie organisiere ich eine maßgeschneiderte Indienreise?",
+        "answer": "Kontaktieren Sie unser Team über die Kontaktseite und nennen Sie uns Ihre Reisewünsche, Wunschziele und Personenanzahl. Daraufhin erstellen wir ein individuelles Angebot, das auf Ihr Tempo und Ihre Interessen abgestimmt ist."
+      },
+      {
+        "question": "Kann ich Reiseroute und Termine individuell anpassen?",
+        "answer": "Selbstverständlich. Jede Reiseroute lässt sich flexibel an Ihren Reisezeitraum, Ihr gewünschtes Reisetempo und Ihre Schwerpunkte anpassen – ob Kulturdenkmäler, Tempel, Natur oder Wellness."
+      },
+      {
+        "question": "Wie fordere ich detaillierte Reiseinformationen an?",
+        "answer": "Sie können Informationen direkt über jedes Reisepaket oder über das Kontaktformular anfragen. Wir senden Ihnen alle notwendigen Details zeitnah zu."
+      },
+      {
+        "question": "Sind alle Reisen privat?",
+        "answer": "Ja, wir organisieren unsere Rundreisen zu 100% als Privatreisen für Paare, Familien oder Freunde mit eigenem klimatisierten Fahrzeug, privatem Fahrer und lokalen Guides."
+      },
+      {
+        "question": "Wie lange im Voraus sollte ich planen?",
+        "answer": "Wir empfehlen eine Vorlaufzeit von zwei bis vier Monaten, insbesondere für Reisen in der Hauptsaison (Oktober bis März), um Wunschunterkünfte und Transporte reibungslos zu koordinieren."
+      }
+    ]
+  },
+  "final_cta": {
+    "heading_prefix": "Ihr nächstes großes Abenteuer",
+    "heading_accent": "beginnt in Indien.",
+    "description": "Erzählen Sie uns von Ihren Reiseträumen und lassen Sie uns gemeinsam Ihre Traumreise gestalten.",
+    "btn_contact": "Reise planen",
+    "btn_packages": "Reisepakete erkunden"
+  }
+}

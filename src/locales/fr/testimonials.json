@@ -1,0 +1,103 @@
+{
+  "seo": {
+    "title": "Témoignages et Avis de Voyageurs | Indiara Tours",
+    "description": "Découvrez les avis authentiques et expériences réelles de voyageurs internationaux ayant parcouru l'Inde avec Indiara Tours."
+  },
+  "hero": {
+    "eyebrow": "EXPÉRIENCES RÉELLES",
+    "title": "L'Empreinte de Nos Voyageurs",
+    "description": "Histoires, sensations et souvenirs de ceux qui nous ont fait confiance pour vivre un voyage transformateur en Inde."
+  },
+  "stats": {
+    "rating_val": "4.9 / 5",
+    "rating_label": "Note moyenne vérifiée",
+    "travelers_val": "+1 200",
+    "travelers_label": "Voyageurs accompagnés",
+    "satisfaction_val": "99%",
+    "satisfaction_label": "Recommandent de voyager avec nous"
+  },
+  "sources": {
+    "google": "Avis Google",
+    "tripadvisor": "Tripadvisor",
+    "direct": "Avis Direct",
+    "video": "Témoignage Vidéo"
+  },
+  "verified_badge": "Voyageur vérifié",
+  "video_modal": {
+    "close_aria": "Fermer la modal vidéo",
+    "title": "Témoignage Vidéo de Voyageurs",
+    "tagline": "Des expériences partagées à la première personne."
+  },
+  "cta": {
+    "eyebrow": "VOTRE HISTOIRE COMMENCE ICI",
+    "title": "Prêt à écrire votre propre récit de voyage ?",
+    "description": "Permettez-nous de concevoir une expérience sur mesure qui dépassera toutes vos attentes.",
+    "btn_contact": "Parler à un Conseiller",
+    "btn_packages": "Voir les Circuits Recommandés"
+  },
+  "items": [
+    {
+      "id": "rev-01",
+      "author": "Laura Fernández & Miguel Torres",
+      "country": "Espagne (Barcelone)",
+      "tripTitle": "Triangle d'Or Classique",
+      "travelDate": "Octobre 2026",
+      "type": "text",
+      "reviewText": "Notre voyage en Inde a été extraordinaire. Dès notre arrivée à Delhi, tout a été impeccablement organisé. Notre chauffeur privé était toujours ponctuel et notre guide a partagé l'histoire de chaque monument avec une grande passion. Le Taj Mahal était tout simplement grandiose. Nous repartirions les yeux fermés.",
+      "source": "google",
+      "sourceLabel": "Google Reviews",
+      "rating": 5,
+      "videoUrl": null,
+      "videoEmbedUrl": null,
+      "videoThumbnail": null,
+      "verified": true
+    },
+    {
+      "id": "rev-02",
+      "author": "Sofía Ramírez",
+      "country": "Mexique (CDMX)",
+      "tripTitle": "Rajasthan & Triangle d'Or",
+      "travelDate": "Septembre 2026",
+      "type": "text",
+      "reviewText": "Voyager seule en Inde pouvait sembler intimidant, mais Indiara Tours a su me rassurer dès la première seconde. Le véhicule privé climatisé m'a offert une sérénité totale, et les guides locaux étaient d'un professionnalisme et d'une attention remarquables. Jaipur et Udaipur sont de purs contes de fées.",
+      "source": "tripadvisor",
+      "sourceLabel": "Tripadvisor",
+      "rating": 4.5,
+      "videoUrl": null,
+      "videoEmbedUrl": null,
+      "videoThumbnail": null,
+      "verified": true
+    },
+    {
+      "id": "rev-03",
+      "author": "Andrés Molina & Patricia Rojas",
+      "country": "Argentine (Buenos Aires)",
+      "tripTitle": "Varanasi & Inde du Nord",
+      "travelDate": "Août 2026",
+      "type": "text",
+      "reviewText": "Le voyage a dépassé toutes nos espérances. Naviguer sur le Gange sacré à l'aube à Varanasi tout en observant les rituels ancestraux a été un moment d'une intensité rare. Une logistique sans faille, d'excellents hôtels et une présence constante de l'équipe.",
+      "source": "direct",
+      "sourceLabel": "Opinión Directa",
+      "rating": 5,
+      "videoUrl": null,
+      "videoEmbedUrl": null,
+      "videoThumbnail": null,
+      "verified": true
+    }
+  ],
+  "ui": {
+    "pagination_aria": "Pagination des témoignages",
+    "prev_page": "Précédent",
+    "prev_aria": "Page précédente des témoignages",
+    "next_page": "Suivant",
+    "next_aria": "Page suivante des témoignages",
+    "page_aria": "Aller à la page {{num}}",
+    "rating_aria": "Évaluation : {{rating}} sur 5 étoiles",
+    "play_aria": "Lire le témoignage vidéo de {{author}}",
+    "empty_eyebrow": "Engagement d'Authenticité",
+    "empty_title": "Bientôt : Les Récits Authentiques de Nos Voyageurs",
+    "empty_desc": "Chez Indiara Tours, la transparence est une valeur absolue. Nous ne publions aucun faux avis. Cette rubrique accueille exclusivement les retours sincères de nos voyageurs.",
+    "empty_btn": "Planifiez Votre Voyage",
+    "empty_btn_contact": "Contacter un Conseiller"
+  }
+}

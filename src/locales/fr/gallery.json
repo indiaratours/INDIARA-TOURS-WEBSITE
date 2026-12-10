@@ -1,0 +1,218 @@
+{
+  "seo": {
+    "title": "Galerie Photos de l'Inde | Voyages & Paysages | Indiara Tours",
+    "description": "Explorez notre galerie visuelle de l'Inde : monuments emblématiques, temples sacrés de Varanasi, palais du Rajasthan et paysages tropicaux du Kerala."
+  },
+  "hero": {
+    "eyebrow": "INSPIRATION VISUELLE",
+    "title": "Un Voyage à Travers les Sens",
+    "description": "Découvrez l'authenticité, l'architecture millénaire et les paysages uniques de l'Inde à travers notre sélection photographique soignée."
+  },
+  "lightbox": {
+    "close_aria": "Fermer le visualiseur",
+    "prev_aria": "Image précédente",
+    "next_aria": "Image suivante",
+    "counter": "Image {{current}} sur {{total}}"
+  },
+  "cta": {
+    "eyebrow": "INSPIRÉ PAR CES IMAGES ?",
+    "title": "Vivez ces cartes postales en personne.",
+    "description": "Chaque photographie représente un lieu et un instant authentiques que vous pourrez vivre lors de nos voyages privés.",
+    "btn_contact": "Commencer à Planifier",
+    "btn_packages": "Explorer les Forfaits de Voyage"
+  },
+  "items": [
+    {
+      "id": "gal-01",
+      "title": "Groupe au Tombeau de Humayun",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery1.webp",
+      "description": "Voyageurs réunis dans les jardins de grès rouge devant le majestueux Tombeau de Humayun sous un ciel dégagé.",
+      "alt": "Groupe de voyageurs souriants devant le Tombeau de Humayun à New Delhi",
+      "featured": true
+    },
+    {
+      "id": "gal-02",
+      "title": "Coucher de Soleil Doré sur l’Eau",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery2.webp",
+      "description": "Doux coucher de soleil reflété sur des eaux calmes, encadré par des silhouettes de palmiers et de collines.",
+      "alt": "Soleil doré se couchant sur un lac paisible avec des silhouettes de palmiers et de montagnes",
+      "featured": false
+    },
+    {
+      "id": "gal-03",
+      "title": "Rencontre devant le Temple Sculpté",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery3.webp",
+      "description": "Nos voyageurs réunis sur les marches de pierre devant l’entrée finement sculptée d’un temple historique.",
+      "alt": "Groupe de voyageurs posant sur les marches d’un ancien temple en grès sculpté",
+      "featured": true
+    },
+    {
+      "id": "gal-04",
+      "title": "Humayun à Travers la Pierre",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery4.webp",
+      "description": "Perspective géométrique de l’architecture moghole du Tombeau de Humayun encadrée par une ouverture octogonale.",
+      "alt": "Vue du Tombeau de Humayun à New Delhi encadrée par une fenêtre octogonale en pierre",
+      "featured": false
+    },
+    {
+      "id": "gal-05",
+      "title": "Célébration du Festival de Holi",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery5.webp",
+      "description": "Voyageurs vêtus de kurtas blanches couvertes de poudres colorées profitant de la joie de Holi en plein air.",
+      "alt": "Groupe de voyageurs en tenue blanche couverte de couleurs célébrant le festival de Holi en plein air",
+      "featured": true
+    },
+    {
+      "id": "gal-06",
+      "title": "Sourire et Poudres Colorées",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery6.webp",
+      "description": "Portrait spontané pendant Holi d’une voyageuse souriante présentant de la poudre orange vers l’objectif.",
+      "alt": "Voyageuse souriante avec lunettes de soleil et poudre rose et verte présentant du gulal orange à Holi",
+      "featured": false
+    },
+    {
+      "id": "gal-07",
+      "title": "Vue sur le Fort d’Amber et Musiciens",
+      "location": "Jaipur, Rajasthan",
+      "src": "/images/Gallery-Img/Gallery7.webp",
+      "description": "Photo de groupe avec des musiciens traditionnels sur une terrasse panoramique face au Fort d’Amber et aux collines.",
+      "alt": "Groupe de voyageurs posant avec des musiciens locaux devant le Fort d’Amber à Jaipur, Rajasthan",
+      "featured": true
+    },
+    {
+      "id": "gal-08",
+      "title": "Cavalier sur Chameau Paré",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery8.webp",
+      "description": "Cavalier coiffé d’un turban coloré et vêtu de blanc sur un chameau décoré devant une façade terre cuite.",
+      "alt": "Homme en turban coloré et tenue blanche traditionnelle montant un chameau décoré devant une façade rouge",
+      "featured": false
+    },
+    {
+      "id": "gal-09",
+      "title": "Souvenir Collectif de Holi",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery9.webp",
+      "description": "Tout le groupe réuni sur la pelouse après une matinée inoubliable de musique, de couleurs et de fête en Inde.",
+      "alt": "Groupe de voyageurs souriants en kurtas blanches colorées posant sur la pelouse pendant Holi",
+      "featured": false
+    },
+    {
+      "id": "gal-10",
+      "title": "Maisons Flottantes sous les Palmiers",
+      "location": "Kerala",
+      "src": "/images/Gallery-Img/Gallery10.webp",
+      "description": "Mosaïque visuelle de bateaux traditionnels en bois naviguant sur les paisibles canaux tropicaux du Kerala.",
+      "alt": "Mosaïque de bateaux-maisons traditionnels naviguant entre les palmiers sur les backwaters du Kerala",
+      "featured": true
+    },
+    {
+      "id": "gal-11",
+      "title": "Au Pied du Qutub Minar",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery11.webp",
+      "description": "Groupe de voyageurs dans la cour pavée du complexe historique dominé par le minaret de grès du Qutub Minar.",
+      "alt": "Groupe de voyageurs posant dans la cour de pierre devant le Qutub Minar à New Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-12",
+      "title": "Joie en Route avec Guirlandes",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery12.webp",
+      "description": "Trois voyageurs partageant des rires à bord du car avec des colliers de fleurs d’œillets d’Inde et des touches de Holi.",
+      "alt": "Trois voyageurs souriants dans un autocar avec des guirlandes de fleurs orange et des couleurs de Holi",
+      "featured": false
+    },
+    {
+      "id": "gal-13",
+      "title": "Visite au Gurudwara Bangla Sahib",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery13.webp",
+      "description": "Voyageurs portant un foulard orange au bord du bassin sacré du temple sikh Gurudwara Bangla Sahib.",
+      "alt": "Trois voyageurs coiffés de foulards orange devant le bassin sacré du Gurudwara Bangla Sahib à New Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-14",
+      "title": "Découverte du Complexe Qutub",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery14.webp",
+      "description": "Trois voyageurs posant sous le soleil du matin avec la silhouette monumentale du Qutub Minar en arrière-plan.",
+      "alt": "Trois voyageurs souriants dans la cour de pierre du complexe du Qutub Minar à New Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-15",
+      "title": "Instant Complice à Galta Ji",
+      "location": "Jaipur, Rajasthan",
+      "src": "/images/Gallery-Img/Gallery15.webp",
+      "description": "Moment spontané et souriant lorsqu’un petit singe se perche sur l’épaule d’une voyageuse au temple de Galta Ji.",
+      "alt": "Voyageuse souriante prise en photo avec un singe sur l’épaule à Galta Ji, Jaipur",
+      "featured": true
+    },
+    {
+      "id": "gal-16",
+      "title": "Accueil Chaleureux en Fleurs",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery16.webp",
+      "description": "Deux voyageurs accueillis avec des colliers traditionnels de fleurs jaunes et orange au début de leur séjour.",
+      "alt": "Deux voyageurs souriants saluant avec des guirlandes de fleurs jaunes et orange de bienvenue",
+      "featured": false
+    },
+    {
+      "id": "gal-17",
+      "title": "Colonnades de Pierre au Qutub Minar",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery17.webp",
+      "description": "Couple de voyageurs devant les anciennes colonnades sculptées et le minaret historique du Qutub Minar.",
+      "alt": "Couple souriant devant les colonnades anciennes et le Qutub Minar à New Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-18",
+      "title": "Reliefs Anciens du Sanctuaire",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery18.webp",
+      "description": "Couple posant devant le seuil sculpté d’un ancien sanctuaire en grès orné de bas-reliefs.",
+      "alt": "Couple devant l’entrée sculptée d’un ancien temple en grès orné de reliefs détaillés",
+      "featured": false
+    },
+    {
+      "id": "gal-19",
+      "title": "Départ Festif en Groupe",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery19.webp",
+      "description": "Tout le groupe réuni devant l’hôtel avec des guirlandes de fleurs de bienvenue avant une journée festive.",
+      "alt": "Groupe de voyageurs portant des guirlandes de fleurs orange devant l’entrée d’un hôtel",
+      "featured": false
+    },
+    {
+      "id": "gal-20",
+      "title": "Matin Brumeux à Jama Masjid",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery20.webp",
+      "description": "Quatre voyageurs dans la vaste cour de grès rouge de la grande mosquée Jama Masjid sous la brume matinale.",
+      "alt": "Quatre voyageurs dans la cour de la mosquée Jama Masjid à New Delhi par un matin brumeux",
+      "featured": true
+    }
+  ],
+  "ui": {
+    "view_photo": "Voir la photo",
+    "zoom_aria": "Agrandir la photo : {{title}} ({{location}})",
+    "pagination_aria": "Pagination de la galerie",
+    "prev_page": "Précédent",
+    "prev_aria": "Page précédente",
+    "next_page": "Suivant",
+    "next_aria": "Page suivante",
+    "page_aria": "Aller à la page {{num}}",
+    "lightbox_aria": "Visionneuse photo plein écran",
+    "grid_aria": "Collection de photographies de la galerie"
+  }
+}

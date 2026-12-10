@@ -1,0 +1,166 @@
+{
+  "seo": {
+    "title": "India Tour Packages | Private & Exclusive Itineraries | Indiara Tours",
+    "description": "Explore our private itineraries across India: Rajasthan, Golden Triangle, Varanasi, Khajuraho temples, and Kerala. 100% tailor-made journeys in Spanish, English, French, and German."
+  },
+  "hero": {
+    "eyebrow": "CATALOG OF EXPERIENCES",
+    "title": "Private Itineraries Across India",
+    "description": "Carefully crafted routes designed to immerse you in history, culture, and regional diversity with the comfort of a private personalized service."
+  },
+  "intro": {
+    "lead": "Select a region to explore our available private tours or get in touch to customize any itinerary to your preferences."
+  },
+  "filters": {
+    "all": "All",
+    "northern-india": "North India",
+    "central-north-india": "Central-North India",
+    "south-india": "South India",
+    "special-tours": "Special Journeys"
+  },
+  "results": {
+    "showing": "Showing",
+    "of": "of",
+    "tours": "itineraries",
+    "found": "{{count}} itineraries found"
+  },
+  "card": {
+    "badge_default": "Private Tour",
+    "cities": "Cities",
+    "duration": "Duration",
+    "view_details": "View Full Itinerary",
+    "cta_inquire": "Request Information",
+    "destinations_label": "Destinations",
+    "days_suffix": "days",
+    "price_label": "Price",
+    "price_value": "On Request",
+    "price_note": "Tailor-made private itinerary"
+  },
+  "empty": {
+    "title": "No itineraries found",
+    "description": "There are no tour packages currently listed in this category. Try selecting another filter or contact us directly.",
+    "btn_reset": "View All Itineraries"
+  },
+  "cta": {
+    "eyebrow": "TAILOR-MADE JOURNEYS",
+    "title": "Looking for an exclusive route designed just for you?",
+    "description": "We can blend destinations, adjust tour duration, curate accommodations to your taste, and arrange exclusive activities tailored to your travel style.",
+    "btn_contact": "Speak with an Advisor"
+  },
+  "categories": [
+    {
+      "id": "all",
+      "slug": "all",
+      "label": "All Tours",
+      "description": "Complete collection of private, customized tour itineraries across India.",
+      "icon": "Compass"
+    },
+    {
+      "id": "northern-india",
+      "slug": "northern-india",
+      "label": "Northern India",
+      "description": "The Golden Triangle of Delhi, Agra, and Jaipur, plus majestic desert palaces in Rajasthan.",
+      "icon": "Crown"
+    },
+    {
+      "id": "central-north-india",
+      "slug": "central-north-india",
+      "label": "Central-North India",
+      "description": "Ancient devotion in Varanasi on the holy Ganges River and the UNESCO temples of Khajuraho.",
+      "icon": "Sparkles"
+    },
+    {
+      "id": "south-india",
+      "slug": "south-india",
+      "label": "South India",
+      "description": "The tropical backwaters of Kerala, lush tea plantations, and the historic Malabar coast.",
+      "icon": "Palmtree"
+    },
+    {
+      "id": "special-tours",
+      "slug": "special-tours",
+      "label": "Special Journeys",
+      "description": "Thematic grand expeditions, spiritual immersions, and exclusive aristocratic routes.",
+      "icon": "Sparkles"
+    }
+  ],
+  "pagination": {
+    "aria": "Results pagination",
+    "prev": "Previous",
+    "prev_aria": "Previous page",
+    "next": "Next",
+    "next_aria": "Next page",
+    "page_aria": "Go to page {{num}}"
+  },
+  "special_tours": [
+    {
+      "id": "special-holi-tour",
+      "type": "special",
+      "category": "special-tours",
+      "title": "Special Holi Tour",
+      "tagline": "Festival of Colors",
+      "badge": "Special Experience",
+      "description": "Immerse yourself in authentic Holi festivities in a private, safe, and culturally welcoming environment. Enjoy traditional folk music, organic botanical colors, and warm hospitality alongside expert local guides.",
+      "highlights": [
+        "Private and secure setting",
+        "100% natural organic colors",
+        "Traditional music & festive delicacies"
+      ],
+      "whatsapp_message": "Hello Indiara Tours, I would like to inquire about the Special Holi Tour experience.",
+      "buttons": {
+        "whatsapp": "Inquire via WhatsApp",
+        "contact": "Customize Journey"
+      },
+      "image": {
+        "src": "https://images.unsplash.com/photo-1617184003107-0df15fea4903?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "alt": "Festive celebration of Holi festival of colors in India"
+      }
+    },
+    {
+      "id": "join-indian-wedding",
+      "type": "special",
+      "category": "special-tours",
+      "title": "Join Indian Wedding",
+      "tagline": "Cultural Immersion & Tradition",
+      "badge": "Cultural Immersion",
+      "description": "Be welcomed into an authentic Indian wedding celebration as a respected guest. Experience sacred rituals, intricate Mehendi henna, joyful Sangeet musical evenings, traditional celebratory attire, and royal banquets.",
+      "highlights": [
+        "Respectful, authentic access",
+        "Traditional celebratory attire",
+        "Live folk music, dancing & grand banquet"
+      ],
+      "whatsapp_message": "Hello Indiara Tours, I would like to inquire about the Join Indian Wedding experience.",
+      "buttons": {
+        "whatsapp": "Inquire via WhatsApp",
+        "contact": "Customize Journey"
+      },
+      "image": {
+        "src": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1000&q=80",
+        "alt": "Traditional Indian wedding ceremony with celebratory attire and rituals"
+      }
+    },
+    {
+      "id": "customize-your-india-tour",
+      "type": "special",
+      "category": "special-tours",
+      "title": "Customize Your India Tour",
+      "tagline": "100% Tailor-Made Itinerary",
+      "badge": "100% Bespoke",
+      "description": "Design an entirely tailored itinerary that reflects your personal passions, preferred travel dates, and style. Select your favorite regions, boutique or luxury heritage stays, and private guide services for an unforgettable journey.",
+      "highlights": [
+        "Fully customized private itinerary",
+        "Dedicated chauffeur & premium vehicle",
+        "Complete flexibility of dates & pace"
+      ],
+      "whatsapp_message": "Hello Indiara Tours, I would like to design a bespoke, tailor-made journey across India.",
+      "buttons": {
+        "whatsapp": "Design via WhatsApp",
+        "contact": "Customize Journey"
+      },
+      "image": {
+        "src": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1000&q=80",
+        "alt": "Exclusive bespoke travel and personalized journeys across India"
+      }
+    }
+  ]
+}

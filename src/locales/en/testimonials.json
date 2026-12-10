@@ -1,0 +1,103 @@
+{
+  "seo": {
+    "title": "Traveler Reviews & Testimonials | Indiara Tours",
+    "description": "Discover authentic reviews, ratings, and real experiences from international travelers who explored India with Indiara Tours."
+  },
+  "hero": {
+    "eyebrow": "REAL EXPERIENCES",
+    "title": "Stories from Our Travelers",
+    "description": "Memories, feelings, and stories from those who trusted us for a transformative journey across India."
+  },
+  "stats": {
+    "rating_val": "4.9 / 5",
+    "rating_label": "Verified average rating",
+    "travelers_val": "+1,200",
+    "travelers_label": "Travelers accompanied",
+    "satisfaction_val": "99%",
+    "satisfaction_label": "Recommend traveling with us"
+  },
+  "sources": {
+    "google": "Google Reviews",
+    "tripadvisor": "Tripadvisor",
+    "direct": "Direct Feedback",
+    "video": "Video Testimonial"
+  },
+  "verified_badge": "Verified traveler",
+  "video_modal": {
+    "close_aria": "Close video modal",
+    "title": "Traveler Video Testimonial",
+    "tagline": "Firsthand experiences shared by real travelers."
+  },
+  "cta": {
+    "eyebrow": "YOUR STORY STARTS HERE",
+    "title": "Ready to write your own travel story?",
+    "description": "Let us design a tailor-made experience that exceeds all your expectations.",
+    "btn_contact": "Speak with an Advisor",
+    "btn_packages": "Explore Recommended Tours"
+  },
+  "items": [
+    {
+      "id": "rev-01",
+      "author": "Laura Fernández & Miguel Torres",
+      "country": "Spain (Barcelona)",
+      "tripTitle": "Classic Golden Triangle",
+      "travelDate": "October 2026",
+      "type": "text",
+      "reviewText": "Our experience in India was wonderful. From our arrival in Delhi, everything was impeccably organized. Our dedicated driver was always punctual and our private Spanish guide explained the history of every site with immense patience. The Taj Mahal was simply breathtaking. We would travel with them again without hesitation.",
+      "source": "google",
+      "sourceLabel": "Google Reviews",
+      "rating": 5,
+      "videoUrl": null,
+      "videoEmbedUrl": null,
+      "videoThumbnail": null,
+      "verified": true
+    },
+    {
+      "id": "rev-02",
+      "author": "Sofía Ramírez",
+      "country": "Mexico (CDMX)",
+      "tripTitle": "Rajasthan & Golden Triangle",
+      "travelDate": "Septiembre 2026",
+      "type": "text",
+      "reviewText": "Traveling as a solo woman to India felt daunting, but Indiara Tours provided absolute reassurance from the very first minute. The private vehicle gave me immense peace of mind, and the local guides were exceptionally respectful, attentive, and professional. Jaipur and Udaipur are genuine fairy tales.",
+      "source": "tripadvisor",
+      "sourceLabel": "Tripadvisor",
+      "rating": 4.5,
+      "videoUrl": null,
+      "videoEmbedUrl": null,
+      "videoThumbnail": null,
+      "verified": true
+    },
+    {
+      "id": "rev-03",
+      "author": "Andrés Molina & Patricia Rojas",
+      "country": "Argentina (Buenos Aires)",
+      "tripTitle": "Varanasi & Northern India",
+      "travelDate": "Agosto 2026",
+      "type": "text",
+      "reviewText": "The trip exceeded all our expectations. Navigating the sacred Ganges at sunrise in Varanasi while observing centuries-old ceremonies was deeply moving. Flawless logistics, excellent hotels, and constant coordination from the team in destination.",
+      "source": "direct",
+      "sourceLabel": "Opinión Directa",
+      "rating": 5,
+      "videoUrl": null,
+      "videoEmbedUrl": null,
+      "videoThumbnail": null,
+      "verified": true
+    }
+  ],
+  "ui": {
+    "pagination_aria": "Testimonials pagination",
+    "prev_page": "Previous",
+    "prev_aria": "Previous testimonials page",
+    "next_page": "Next",
+    "next_aria": "Next testimonials page",
+    "page_aria": "Go to page {{num}}",
+    "rating_aria": "Rating: {{rating}} out of 5 stars",
+    "play_aria": "Play video review by {{author}}",
+    "empty_eyebrow": "Commitment to Authenticity",
+    "empty_title": "Coming Soon: Genuine Traveler Stories",
+    "empty_desc": "At Indiara Tours we believe in absolute transparency. We never publish fake reviews or buy ratings. This section is reserved exclusively for real traveler memories and authentic feedback.",
+    "empty_btn": "Plan Your Journey",
+    "empty_btn_contact": "Talk with a Specialist"
+  }
+}

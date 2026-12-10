@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "Kontakt & Beratung | Buchen Sie Ihre Indienreise | Indiara Tours",
+    "description": "Kontaktieren Sie die Spezialisten von Indiara Tours. Wir gestalten Ihre private Indien-Reise auf Spanisch, Englisch, Französisch oder Deutsch mit Antwort innerhalb von 24 Stunden."
+  },
+  "hero": {
+    "eyebrow": "PERSÖNLICHE BETREUUNG",
+    "title": "Wir unterstützen Sie bei der Reiseplanung",
+    "description": "Kontaktieren Sie unser internationales Beraterteam für Fragen oder ein individuelles Reiseangebot auf Spanisch, Englisch, Französisch oder Deutsch."
+  },
+  "cards": {
+    "whatsapp_title": "Direkter WhatsApp-Kontakt",
+    "whatsapp_desc": "Schnelle Rückmeldung für dringende Anfragen, Routenfragen und Betreuung unterwegs.",
+    "whatsapp_action": "Über WhatsApp schreiben",
+    "email_title": "E-Mail",
+    "email_desc": "Senden Sie uns Ihre Wünsche und wir antworten mit einem detaillierten Reisevorschlag.",
+    "email_action": "E-Mail senden",
+    "phone_title": "Telefonische Beratung",
+    "phone_desc": "Rufen Sie uns während der Geschäftszeiten an oder vereinbaren Sie ein telefonisches Beratungsgespräch.",
+    "phone_action": "Jetzt anrufen",
+    "hours_title": "Öffnungszeiten",
+    "hours_desc": "Montag bis Samstag: 09:00 - 20:00 Uhr (Indische Standardzeit / IST). 24/7 Notfallbetreuung vor Ort.",
+    "hours_val": "9:00 - 20:00 Uhr IST"
+  },
+  "form_section": {
+    "eyebrow": "KONTAKTFORMULAR",
+    "title": "Schreiben Sie uns",
+    "subtitle": "Füllen Sie die nachstehenden Felder aus und ein Reisespezialist wird sich zeitnah bei Ihnen melden."
+  },
+  "cta": {
+    "eyebrow": "SUCHEN SIE INSPIRATION?",
+    "title": "Entdecken Sie unsere beliebtesten Reiserouten.",
+    "description": "Erkunden Sie unsere privaten Reisepakete, die das Beste jeder indischen Region für Sie zusammenstellen.",
+    "btn_packages": "Reisepakete erkunden"
+  },
+  "info_cards": {
+    "email_label": "E-Mail-Kontakt",
+    "email_title": "Schreiben Sie uns direkt",
+    "email_desc": "Wir beantworten alle Anfragen und erstellen maßgeschneiderte Angebote innerhalb von 24 Stunden.",
+    "email_aria": "E-Mail an {{email}} senden",
+    "whatsapp_label": "Schnelle Betreuung",
+    "whatsapp_title": "WhatsApp & Telefon",
+    "whatsapp_desc": "Sprechen Sie in Echtzeit mit einem Reisespezialisten über Ihre Routenwünsche oder Einreisefragen.",
+    "whatsapp_aria": "WhatsApp-Chat mit Indiara Tours öffnen",
+    "hours_label": "Erreichbarkeit",
+    "hours_title": "Beratungszeiten",
+    "hours_desc": "Montag bis Sonntag: 09:00 - 20:00 Uhr IST.",
+    "hours_badge": "Aktiver 24/7-Notfallsupport für Reisende vor Ort in Indien",
+    "presence_label": "Standort & Betreuung",
+    "presence_title": "Khajuraho, MP",
+    "presence_desc": "Persönliche Betreuung internationaler Reisender. Direkte Koordination vor Ort in Indien.",
+    "presence_meta": "Betreuung auf Spanisch, Englisch, Französisch & Deutsch"
+  }
+}

@@ -1,0 +1,389 @@
+/* ==========================================================================
+   INDIARA TOURS - COOKIE CONSENT STYLES (Brand Manual 2026)
+   GDPR-Compliant Cookie Banner & Preferences Modal
+   ========================================================================== */
+
+/* ==========================================================================
+   1. BOTTOM COOKIE BANNER
+   ========================================================================== */
+.cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-sticky);
+  padding: var(--space-4) var(--space-6);
+  background-color: var(--color-crema);
+  border-top: 1px solid var(--color-lino);
+  box-shadow: var(--shadow-media);
+  animation: cookieSlideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes cookieSlideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.cookie-banner__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+}
+
+.cookie-banner__main {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  flex-grow: 1;
+}
+
+.cookie-banner__icon-wrap {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background-color: var(--color-arena);
+  border: 1px solid var(--color-oro);
+}
+
+.cookie-banner__text-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cookie-banner__title {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.cookie-banner__desc {
+  font-size: var(--font-size-xs);
+  line-height: var(--line-height-normal);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.cookie-banner__policy-link {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--transition-fast);
+}
+
+.cookie-banner__policy-link:hover {
+  color: var(--color-accent-hover);
+}
+
+.cookie-banner__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+.cookie-banner__btn {
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   2. PREFERENCES MODAL
+   ========================================================================== */
+.cookie-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+}
+
+.cookie-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(58, 20, 40, 0.72);
+}
+
+.cookie-modal-dialog {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 680px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-crema);
+  border: 1px solid var(--color-lino);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-media);
+  overflow: hidden;
+  animation: cookieFadeIn 0.25s ease-out forwards;
+}
+
+@keyframes cookieFadeIn {
+  from {
+    transform: scale(0.96);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.cookie-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: var(--space-6) var(--space-6);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.cookie-modal-header__title-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.cookie-modal-header__icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background-color: var(--color-arena);
+  border: 1px solid var(--color-oro);
+}
+
+.cookie-modal-title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0 0 2px 0;
+}
+
+.cookie-modal-subtitle {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-normal);
+  margin: 0;
+}
+
+.cookie-modal-close-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-arena);
+  border: 1px solid var(--color-lino);
+  color: var(--color-vino);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.cookie-modal-close-btn:hover {
+  background-color: var(--color-vino);
+  color: var(--color-crema);
+}
+
+.cookie-modal-body {
+  padding: var(--space-6);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.cookie-category-item {
+  padding: var(--space-4) var(--space-5);
+  background-color: var(--color-arena);
+  border: 1px solid var(--color-lino);
+  border-radius: var(--radius-md);
+}
+
+.cookie-category-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-2);
+}
+
+.cookie-category-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.cookie-category-title {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.cookie-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: var(--radius-xs);
+  font-size: 0.6875rem;
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wide);
+  background-color: var(--color-crema);
+  border: 1px solid var(--color-lino);
+  color: var(--color-vino-suave);
+}
+
+.cookie-badge--required {
+  background-color: var(--color-vino);
+  border: 1px solid var(--color-vino);
+  color: var(--color-crema);
+}
+
+/* Switch Toggle Buttons */
+.cookie-toggle-btn {
+  position: relative;
+  width: 48px;
+  height: 26px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-lino);
+  border: 1px solid var(--color-vino-suave);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+  padding: 2px;
+}
+
+.cookie-toggle-btn.is-active {
+  background-color: var(--color-vino);
+  border-color: var(--color-vino);
+}
+
+.cookie-toggle-indicator {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-crema);
+  transition: transform var(--transition-fast);
+}
+
+.cookie-toggle-btn.is-active .cookie-toggle-indicator {
+  transform: translateX(22px);
+  background-color: var(--color-crema);
+}
+
+.cookie-toggle--disabled {
+  width: 48px;
+  height: 26px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-vino);
+  border: 1px solid var(--color-vino);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 2px;
+}
+
+.cookie-toggle-slider--checked {
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-crema);
+  color: var(--color-vino);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cookie-category-desc {
+  font-size: var(--font-size-xs);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.cookie-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) var(--space-6);
+  border-top: 1px solid var(--color-lino);
+  background-color: var(--color-arena);
+}
+
+.cookie-modal-policy-link {
+  font-size: var(--font-size-xs);
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cookie-modal-footer__actions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+/* ==========================================================================
+   3. RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 900px) {
+  .cookie-banner__container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-4);
+  }
+
+  .cookie-banner__actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .cookie-banner__btn {
+    flex-grow: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .cookie-banner {
+    padding: var(--space-4);
+  }
+
+  .cookie-modal-dialog {
+    max-height: 95vh;
+  }
+
+  .cookie-modal-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+  }
+
+  .cookie-modal-footer__actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .cookie-modal-footer__actions .btn {
+    width: 100%;
+  }
+}
+

@@ -1,0 +1,153 @@
+/**
+ * Indiara Tours - Typography Hierarchy & Text Styles (Brand Manual 2026)
+ * Headings: Cormorant Garamond (500, normal + italic)
+ * Body / UI: Jost (400, 500)
+ * Signature: Great Vibes
+ */
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+h5,
+h6 {
+  font-family: var(--font-body);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-snug);
+}
+
+h1 em,
+h2 em,
+h3 em,
+h4 em,
+h1 i,
+h2 i,
+h3 i,
+h4 i {
+  font-style: italic;
+}
+
+h1 {
+  font-size: clamp(2.35rem, 5vw, 3.75rem);
+  letter-spacing: var(--letter-spacing-tighter);
+  margin-bottom: var(--space-4);
+}
+
+h2 {
+  font-size: clamp(1.85rem, 3.5vw, 2.75rem);
+  margin-bottom: var(--space-3);
+}
+
+h3 {
+  font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+  margin-bottom: var(--space-3);
+}
+
+h4 {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--space-2);
+}
+
+h5 {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-2);
+}
+
+h6 {
+  font-size: var(--font-size-base);
+  margin-bottom: var(--space-1);
+}
+
+p {
+  font-family: var(--font-body);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-normal);
+  margin-bottom: var(--space-4);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+/* Lead paragraph for intros and section summaries */
+.text-lead {
+  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+  font-weight: var(--font-weight-regular);
+}
+
+/* Metadata & Small Text */
+small,
+.text-sm {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  line-height: var(--line-height-normal);
+}
+
+.text-xs {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  letter-spacing: var(--letter-spacing-wide);
+}
+
+/* Eyebrow Label (Uppercase section category indicator) */
+.text-eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-widest);
+  color: var(--color-oro-texto);
+  margin-bottom: var(--space-2);
+}
+
+.section-dark .text-eyebrow {
+  color: var(--color-oro-claro);
+}
+
+/* Signature script font — ONLY for "con Virat" */
+.font-script {
+  font-family: var(--font-script);
+  font-weight: 400;
+}
+
+/* Accent highlight */
+.text-accent {
+  color: var(--color-accent);
+}
+
+.text-primary {
+  color: var(--color-text-primary);
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+/* Code and mono */
+code,
+pre {
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-sm);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-xs);
+  padding: 0.15rem 0.4rem;
+  color: var(--color-accent);
+}

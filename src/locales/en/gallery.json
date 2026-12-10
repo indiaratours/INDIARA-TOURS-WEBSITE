@@ -1,0 +1,218 @@
+{
+  "seo": {
+    "title": "India Photo Gallery | Travel & Landscapes | Indiara Tours",
+    "description": "Explore our visual gallery of India: iconic monuments, sacred temples of Varanasi, palaces of Rajasthan, and tropical landscapes of Kerala."
+  },
+  "hero": {
+    "eyebrow": "VISUAL INSPIRATION",
+    "title": "A Journey Through the Senses",
+    "description": "Discover authenticity, ancient architecture, and unique landscapes across India through our curated photography collection."
+  },
+  "lightbox": {
+    "close_aria": "Close image viewer",
+    "prev_aria": "Previous image",
+    "next_aria": "Next image",
+    "counter": "Image {{current}} of {{total}}"
+  },
+  "cta": {
+    "eyebrow": "INSPIRED BY THIS VISION?",
+    "title": "Experience these postcards in person.",
+    "description": "Every photograph captures a genuine place and moment you can experience firsthand on our private tours.",
+    "btn_contact": "Start Planning",
+    "btn_packages": "Explore Travel Packages"
+  },
+  "items": [
+    {
+      "id": "gal-01",
+      "title": "Group at Humayun’s Tomb",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery1.webp",
+      "description": "Travelers gathered in the red sandstone gardens in front of the majestic Humayun’s Tomb under a clear blue sky.",
+      "alt": "Group of travelers smiling together in front of Humayun’s Tomb in New Delhi",
+      "featured": true
+    },
+    {
+      "id": "gal-02",
+      "title": "Golden Sunset by the Water",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery2.webp",
+      "description": "Warm sunset reflected over calm waters, framed by silhouettes of palm trees and distant hills.",
+      "alt": "Golden sun setting over tranquil water with silhouettes of palm trees and hills",
+      "featured": false
+    },
+    {
+      "id": "gal-03",
+      "title": "Gathering at the Carved Temple",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery3.webp",
+      "description": "Our travelers seated and standing on the stone steps in front of an intricately carved historic sandstone temple.",
+      "alt": "Group of travelers posing on the steps of an ancient carved sandstone temple",
+      "featured": true
+    },
+    {
+      "id": "gal-04",
+      "title": "Humayun’s Tomb Through Latticework",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery4.webp",
+      "description": "Geometric perspective of Mughal architecture at Humayun’s Tomb framed through an octagonal stone opening.",
+      "alt": "View of Humayun’s Tomb in New Delhi framed through an octagonal stone window",
+      "featured": false
+    },
+    {
+      "id": "gal-05",
+      "title": "Celebrating the Holi Festival",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery5.webp",
+      "description": "Travelers dressed in white kurtas covered in vibrant colored powders enjoying the outdoor joy of Holi.",
+      "alt": "Group of travelers in white outfits covered in bright colors celebrating Holi outdoors",
+      "featured": true
+    },
+    {
+      "id": "gal-06",
+      "title": "Smiles and Vibrant Holi Colors",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery6.webp",
+      "description": "Candid Holi portrait of a smiling traveler dusted in pink and green powder holding bright orange gulal.",
+      "alt": "Smiling traveler wearing sunglasses covered in pink and green powder holding orange Holi powder",
+      "featured": false
+    },
+    {
+      "id": "gal-07",
+      "title": "Amber Fort Views with Musicians",
+      "location": "Jaipur, Rajasthan",
+      "src": "/images/Gallery-Img/Gallery7.webp",
+      "description": "Group photo alongside traditional musicians on a panoramic terrace with Amber Fort and the hills behind.",
+      "alt": "Group of travelers posing with local musicians in front of Amber Fort in Jaipur, Rajasthan",
+      "featured": true
+    },
+    {
+      "id": "gal-08",
+      "title": "Decorated Camel Rider",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery8.webp",
+      "description": "Rider in a colorful turban and traditional white attire seated atop a festively adorned camel before a terracotta facade.",
+      "alt": "Man in colorful turban and white traditional attire riding a decorated camel in front of a terracotta wall",
+      "featured": false
+    },
+    {
+      "id": "gal-09",
+      "title": "Holi Group Keepsake",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery9.webp",
+      "description": "The entire group gathered on the lawn after an unforgettable morning of music, color, and celebration in India.",
+      "alt": "Smiling group of travelers in color-splashed white kurtas posing on a grassy lawn during Holi",
+      "featured": false
+    },
+    {
+      "id": "gal-10",
+      "title": "Houseboats Among Palm Trees",
+      "location": "Kerala",
+      "src": "/images/Gallery-Img/Gallery10.webp",
+      "description": "Visual collage of traditional wooden houseboats gliding peacefully through Kerala’s palm-lined tropical backwaters.",
+      "alt": "Collage of traditional wooden houseboats cruising along palm-fringed Kerala backwaters",
+      "featured": true
+    },
+    {
+      "id": "gal-11",
+      "title": "Beneath the Qutub Minar",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery11.webp",
+      "description": "Travelers standing in the stone courtyard of the historic complex dominated by the towering Qutub Minar.",
+      "alt": "Group of travelers posing in the stone courtyard in front of Qutub Minar in New Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-12",
+      "title": "Joyful Coach Ride with Garlands",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery12.webp",
+      "description": "Three travelers sharing laughs aboard the tour coach wearing marigold garlands and festive Holi colors.",
+      "alt": "Three smiling travelers inside a tour coach wearing marigold flower garlands and Holi colors",
+      "featured": false
+    },
+    {
+      "id": "gal-13",
+      "title": "Visit to Gurudwara Bangla Sahib",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery13.webp",
+      "description": "Travelers wearing orange head coverings beside the sacred reflecting pool at Gurudwara Bangla Sahib.",
+      "alt": "Three travelers wearing orange headscarves beside the sacred pool at Gurudwara Bangla Sahib in New Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-14",
+      "title": "Exploring the Qutub Complex",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery14.webp",
+      "description": "Three travelers posing in the morning sun with the monumental silhouette of Qutub Minar rising behind them.",
+      "alt": "Three travelers smiling in the stone courtyard of the Qutub Minar complex in New Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-15",
+      "title": "Playful Moment at Galta Ji",
+      "location": "Jaipur, Rajasthan",
+      "src": "/images/Gallery-Img/Gallery15.webp",
+      "description": "Spontaneous smiling moment as a curious monkey perches on a traveler’s shoulder at Galta Ji temple.",
+      "alt": "Smiling traveler having her photo taken with a monkey sitting on her shoulder at Galta Ji, Jaipur",
+      "featured": true
+    },
+    {
+      "id": "gal-16",
+      "title": "Warm Marigold Welcome",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery16.webp",
+      "description": "Two travelers greeted with traditional yellow and orange marigold garlands at the start of their journey.",
+      "alt": "Two smiling travelers waving while wearing fresh yellow and orange marigold welcome garlands",
+      "featured": false
+    },
+    {
+      "id": "gal-17",
+      "title": "Stone Colonnades at Qutub Minar",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery17.webp",
+      "description": "Couple posing in front of the ancient carved sandstone colonnades and towering minaret of Qutub Minar.",
+      "alt": "Couple smiling in front of ancient carved stone colonnades and Qutub Minar in New Delhi",
+      "featured": false
+    },
+    {
+      "id": "gal-18",
+      "title": "Ancient Reliefs at the Sanctum",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery18.webp",
+      "description": "Couple standing before the richly sculpted doorway of an ancient sandstone temple sanctum.",
+      "alt": "Couple standing in front of an intricately carved ancient sandstone temple entrance",
+      "featured": false
+    },
+    {
+      "id": "gal-19",
+      "title": "Festive Group Departure",
+      "location": "",
+      "src": "/images/Gallery-Img/Gallery19.webp",
+      "description": "The whole group gathered outside their hotel wearing welcome marigold garlands before a festive day of touring.",
+      "alt": "Group of travelers wearing marigold garlands standing together outside a hotel entrance",
+      "featured": false
+    },
+    {
+      "id": "gal-20",
+      "title": "Misty Morning at Jama Masjid",
+      "location": "New Delhi",
+      "src": "/images/Gallery-Img/Gallery20.webp",
+      "description": "Four travelers walking across the vast red sandstone courtyard of Jama Masjid mosque on a misty morning.",
+      "alt": "Four travelers in the courtyard of Jama Masjid mosque in New Delhi on a misty morning",
+      "featured": true
+    }
+  ],
+  "ui": {
+    "view_photo": "View Photo",
+    "zoom_aria": "Enlarge photo: {{title}} ({{location}})",
+    "pagination_aria": "Gallery pagination",
+    "prev_page": "Previous",
+    "prev_aria": "Previous page",
+    "next_page": "Next",
+    "next_aria": "Next page",
+    "page_aria": "Go to page {{num}}",
+    "lightbox_aria": "Fullscreen photo viewer",
+    "grid_aria": "Gallery photography collection"
+  }
+}

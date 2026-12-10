@@ -1,0 +1,92 @@
+/**
+ * Indiara Tours - Master Global Stylesheet
+ * Brand Manual 2026
+ */
+
+@import './styles/variables.css';
+@import './styles/reset.css';
+@import './styles/typography.css';
+
+/* ==========================================================================
+   GLOBAL UTILITIES
+   ========================================================================== */
+
+/* Screen reader only utility for accessibility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Solid editorial card utility (replaces legacy glass-panel) */
+.glass-panel {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  box-shadow: var(--shadow-suave);
+}
+
+/* Subdued horizontal rule */
+hr {
+  border: none;
+  border-top: 1px solid var(--color-lino);
+  margin: var(--space-8) 0;
+}
+
+/* ==========================================================================
+   Language Fallback Notice Banner
+   ========================================================================== */
+.lang-fallback-banner {
+  background-color: var(--color-arena);
+  border-bottom: 1px solid var(--color-lino);
+  padding: 0.625rem 1rem;
+  font-size: 0.8125rem;
+  color: var(--color-vino-suave);
+  position: relative;
+  z-index: 90;
+}
+
+.lang-fallback-banner__container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.lang-fallback-banner__message {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.lang-fallback-banner__badge {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-vino);
+  color: var(--color-crema);
+  font-weight: var(--font-weight-medium);
+  font-size: 0.75rem;
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+}
+
+.lang-fallback-banner__link {
+  color: var(--color-oro-texto);
+  text-decoration: underline;
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+  transition: color var(--transition-fast);
+}
+
+.lang-fallback-banner__link:hover {
+  color: var(--color-vino);
+}

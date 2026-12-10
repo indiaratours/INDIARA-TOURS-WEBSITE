@@ -1,0 +1,261 @@
+/* ==========================================================================
+   FORM UI COMPONENTS STYLES
+   ========================================================================== */
+
+/* FormField wrapper */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: var(--space-5);
+  width: 100%;
+}
+
+.form-field:last-child {
+  margin-bottom: 0;
+}
+
+/* Label */
+.form-field__label-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-2);
+}
+
+.form-field__label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.form-field__required {
+  color: var(--color-error);
+  font-weight: var(--font-weight-medium);
+}
+
+.form-field__hint {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+/* Base Input Styles (TextInput, TextArea, Select) */
+.form-input-base {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  color: var(--color-vino);
+  background-color: #FFFFFF;
+  border: 1px solid var(--color-vino-suave);
+  border-radius: var(--radius-xs);
+  padding: 0.75rem 1rem;
+  min-height: 48px;
+  line-height: var(--line-height-normal);
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.form-input-base::placeholder {
+  color: var(--color-vino-suave);
+  opacity: 0.7;
+}
+
+.form-input-base:hover:not(:disabled) {
+  border-color: var(--color-vino);
+}
+
+.form-input-base:focus {
+  outline: none;
+  border: 2px solid var(--color-oro);
+  padding: calc(0.75rem - 1px) calc(1rem - 1px);
+  background-color: #FFFFFF;
+}
+
+.form-input-base:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  background-color: var(--color-arena);
+  border-color: var(--color-lino);
+}
+
+/* Error State on Input */
+.form-input-base--error {
+  border-color: var(--color-error) !important;
+}
+
+.form-input-base--error:focus {
+  border: 2px solid var(--color-error) !important;
+}
+
+/* Input with Icons */
+.form-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.form-input-wrap .form-input-base {
+  padding-left: var(--space-4);
+  padding-right: var(--space-4);
+}
+
+.form-input-wrap--has-left-icon .form-input-base {
+  padding-left: 2.75rem;
+}
+
+.form-input-wrap--has-right-icon .form-input-base {
+  padding-right: 2.75rem;
+}
+
+.form-input-icon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.form-input-icon--left {
+  left: 0.95rem;
+}
+
+.form-input-icon--right {
+  right: 0.95rem;
+}
+
+/* Textarea specific */
+.form-textarea {
+  min-height: 120px;
+  resize: vertical;
+  line-height: var(--line-height-relaxed);
+}
+
+/* Select specific */
+.form-select-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.form-select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding-right: 2.75rem;
+  cursor: pointer;
+}
+
+.form-select-chevron {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+/* Checkbox Component */
+.form-checkbox-wrap {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+}
+
+.form-checkbox-wrap--disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.form-checkbox-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.form-checkbox-control {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  border-radius: var(--radius-xs);
+  background-color: #FFFFFF;
+  border: 1px solid var(--color-vino-suave);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+  color: transparent;
+  transition: all var(--transition-fast);
+}
+
+.form-checkbox-wrap:hover .form-checkbox-control {
+  border-color: var(--color-vino);
+}
+
+.form-checkbox-input:focus-visible + .form-checkbox-control {
+  outline: 2px solid var(--color-oro);
+  outline-offset: 2px;
+}
+
+.form-checkbox-input:checked + .form-checkbox-control {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-accent-contrast);
+}
+
+.form-checkbox-control svg {
+  stroke-width: 3px;
+}
+
+.form-checkbox-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-normal);
+}
+
+/* Form Helper & Error / Success Messages */
+.form-helper-text {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  margin-top: var(--space-1-5);
+  line-height: var(--line-height-normal);
+}
+
+.form-error-msg {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1-5);
+  font-size: var(--font-size-xs);
+  color: var(--color-error);
+  margin-top: var(--space-1-5);
+  line-height: var(--line-height-normal);
+}
+
+.form-error-msg svg {
+  flex-shrink: 0;
+}
+
+.form-success-msg {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1-5);
+  font-size: var(--font-size-xs);
+  color: var(--color-success);
+  margin-top: var(--space-1-5);
+  line-height: var(--line-height-normal);
+}
+
+.form-success-msg svg {
+  flex-shrink: 0;
+}
+

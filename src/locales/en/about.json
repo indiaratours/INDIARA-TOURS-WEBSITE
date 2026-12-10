@@ -1,0 +1,213 @@
+{
+  "seo": {
+    "title": "About Us | Specialist Agency for Journeys in India | Indiara Tours",
+    "description": "Meet Indiara Tours: boutique travel agency specializing in private bespoke journeys across India in Spanish, English, French, and German with 24/7 personal assistance."
+  },
+  "hero": {
+    "eyebrow": "WHO WE ARE",
+    "title": "A Cultural Bridge Connecting Global Travelers with India",
+    "description": "We believe traveling to India should be a transformative, secure, and deeply enriching journey, experienced with personal attention and comfort."
+  },
+  "story": {
+    "eyebrow": "Our Story",
+    "title": "Founded to Transform the Experience of Traveling in India",
+    "p1": "India is a country of dazzling contrasts, ancient spirituality, and incomparable architectural grandeur. Yet, for many international travelers, planning an expedition here often meant dealing with language barriers, impersonal agencies, and rigid group tours full of unwanted commercial stops.",
+    "p2": "Indiara Tours was born with a clear and transparent purpose: to offer an authentic, refined, and deeply human travel alternative. We firmly believe the finest way to discover the magic of the Taj Mahal, the royal palaces of Rajasthan, or the tranquil backwaters of Kerala is through private journeys guided by seasoned local professionals who truly care.",
+    "p3": "We attend to every logistical detail—from selecting heritage boutique accommodations to personalized airport welcomes—so your sole focus is to immerse yourself in the wonders and emotions of India.",
+    "f1_title": "Journeys at Your Pace",
+    "f1_desc": "No rush and no crowded tour buses. Every day is tailored to your curiosity and interests.",
+    "f2_title": "Total Safety & Comfort",
+    "f2_desc": "Modern climate-controlled vehicles, dedicated private chauffeurs, and personalized support.",
+    "f3_title": "Genuine Human Connection",
+    "f3_desc": "Local guides who love their homeland and share their culture with warmth and passion.",
+    "badge_num": "100%",
+    "badge_lbl": "Private & Customized Journeys",
+    "highlights": [
+      {
+        "icon": "Compass",
+        "title": "Travel at Your Own Pace",
+        "description": "No rushing, no large crowds. Each day adapts to your personal rhythm and curiosity."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Total Comfort & Safety",
+        "description": "Modern climate-controlled vehicles, dedicated private chauffeur, and personalized care."
+      },
+      {
+        "icon": "HeartHandshake",
+        "title": "Genuine Human Connection",
+        "description": "Local guides who love their homeland and share its living culture in your language."
+      }
+    ]
+  },
+  "mv": {
+    "eyebrow": "Commitment & Future",
+    "title": "Mission & Vision of Indiara Tours",
+    "subtitle": "The cornerstones that guide every itinerary we craft and define our enduring bond with travelers.",
+    "mission_badge": "Our Purpose",
+    "mission_title": "Our Mission",
+    "mission_text": "To design and deliver private, safe, and memorable journeys across India, offering travelers a direct cultural bridge through licensed local guides, experienced chauffeurs, and carefully curated boutique accommodations, consistently guaranteeing honest pricing and 24/7 personalized care.",
+    "mission_point1": "Seamless cultural interpretation without language hurdles.",
+    "mission_point2": "Meticulous logistics and continuous on-road assistance.",
+    "mission_point3": "Zero unnecessary intermediaries and no hidden fees.",
+    "vision_badge": "Our Direction",
+    "vision_title": "Our Vision",
+    "vision_text": "To stand as the leading boutique travel agency for bespoke tourism in the Indian subcontinent, internationally recognized for the genuine warmth of our team, ethical operational standards, and our ability to craft journeys that honor local heritage and communities.",
+    "vision_point1": "Sustainable tourism creating meaningful positive impact.",
+    "vision_point2": "Continuous excellence and thoughtful innovation in service.",
+    "vision_point3": "Enduring trust and loyalty with every traveler we serve."
+  },
+  "values": {
+    "eyebrow": "Our Core Values",
+    "title": "The Principles That Guide Our Daily Work",
+    "v1_title": "Authenticity & Cultural Respect",
+    "v1_desc": "We showcase the real India with honesty and admiration, supporting local artisans and communities.",
+    "v2_title": "24/7 Dedicated Assistance",
+    "v2_desc": "Continuous guidance and support from your initial inquiry until you return safely home.",
+    "v3_title": "Complete Transparency",
+    "v3_desc": "Clear proposals, comprehensive inclusions, and absolutely no unexpected last-minute charges.",
+    "v4_title": "Safety & Comfort",
+    "v4_desc": "Premium transportation, thoroughly vetted chauffeurs, and regularly inspected accommodations.",
+    "subheading": "The ethics and passion that guide how we care for you in every corner of India.",
+    "items": [
+      {
+        "icon": "Compass",
+        "title": "Cultural Authenticity",
+        "description": "We show the real India without artificial tourist staging, fostering deep respect for ancestral traditions."
+      },
+      {
+        "icon": "HeartHandshake",
+        "title": "Genuine Human Hospitality",
+        "description": "We treat every traveler as an honored guest, offering warm, attentive support from first contact to return departure."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Absolute Transparency",
+        "description": "Itemized proposals with zero hidden charges and strictly no forced shopping commissions."
+      },
+      {
+        "icon": "Car",
+        "title": "Safety & First-Class Comfort",
+        "description": "Carefully inspected modern vehicles and vetted chauffeurs prioritizing your safety on every journey."
+      },
+      {
+        "icon": "Leaf",
+        "title": "Responsible Tourism",
+        "description": "We work directly with local families, promote traditional crafts, and uphold ethical travel practices."
+      },
+      {
+        "icon": "Sliders",
+        "title": "Private Flexibility",
+        "description": "Your trip belongs to you: we adjust timings, photo stops, and relaxation periods to match your pace daily."
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "Our Team",
+    "title": "Local Specialists Dedicated to Your Journey",
+    "subtitle": "A network of passionate professionals devoted to taking care of your travel experience at every step.",
+    "stat1_val": "100%",
+    "stat1_label": "Licensed Professional Local Guides",
+    "stat2_val": "+15",
+    "stat2_label": "Years of Experience in Tourism",
+    "stat3_val": "24/7",
+    "stat3_label": "Direct WhatsApp & Phone Support",
+    "badge": "On-the-Ground Network",
+    "heading": "Our Destination Specialists & Local Expert Network",
+    "subheading": "Behind every Indiara Tours journey stands a tightly coordinated team of certified professionals safeguarding your comfort, safety, and cultural immersion in every city.",
+    "note": "* At Indiara Tours we stand for integrity: we do not display simulated staff profiles. Every guide and chauffeur assigned to your journey is personally introduced with official credentials prior to arrival.",
+    "pillars": [
+      {
+        "icon": "Compass",
+        "role": "Licensed Expert Tour Guides",
+        "scope": "Delhi, Rajasthan, Agra, Varanasi & South India",
+        "description": "Accredited destination professionals with official government tourism licenses, sharing living history, mythology, and art with profound knowledge."
+      },
+      {
+        "icon": "Shield",
+        "role": "Trusted Private Chauffeurs",
+        "scope": "Intercity and urban luxury ground transport",
+        "description": "Experienced local drivers dedicated to cautious, punctual driving, operating pristine, climate-controlled vehicles stocked with complimentary bottled water."
+      },
+      {
+        "icon": "HeartHandshake",
+        "role": "24/7 Logistics Coordinators",
+        "scope": "On-ground dispatch & traveler concierge",
+        "description": "Bilingual specialists supervising every logistics milestone, always standing by to answer queries or accommodate spontaneous requests."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "SHALL WE TALK ABOUT YOUR TRIP?",
+    "title": "Begin designing your India journey today.",
+    "description": "Tell us what you wish to discover and we will craft a tailor-made itinerary with the peace of mind you deserve.",
+    "btn_contact": "Contact a Travel Specialist",
+    "btn_packages": "Explore Travel Packages"
+  },
+  "approach": {
+    "eyebrow": "Our Working Method",
+    "title": "How We Organize Your Journey Step by Step",
+    "lead": "A proven, structured process ensuring planning your trip to India is as enjoyable as living it.",
+    "tag_title": "Travel Without Worries",
+    "tag_desc": "We manage the logistics, you experience the real India",
+    "steps": [
+      {
+        "number": "01",
+        "icon": "MessageSquareText",
+        "title": "Active Listening & Tailor-Made Design",
+        "description": "We discuss your dates, travel style, priorities, and interests to craft an exclusive private itinerary."
+      },
+      {
+        "number": "02",
+        "icon": "FileCheck",
+        "title": "Meticulous Planning & Verified Bookings",
+        "description": "We secure hand-picked rooms in heritage and boutique hotels, inspected climate-controlled vehicles, and licensed guides."
+      },
+      {
+        "number": "03",
+        "icon": "MapPinCheck",
+        "title": "Warm Personal Airport Welcome",
+        "description": "From your first step at Delhi or Mumbai airport, your private chauffeur greets you with a nameboard and seamless assistance."
+      },
+      {
+        "number": "04",
+        "icon": "SmilePlus",
+        "title": "24/7 Dedicated Support & Peace of Mind",
+        "description": "We maintain discreet daily contact to coordinate departures, timing, or any spontaneous adjustments you desire on route."
+      }
+    ]
+  },
+  "why_us": {
+    "eyebrow": "Distinctive Standards & Quality",
+    "heading": "Why Travel with Indiara Tours",
+    "subheading": "Comparing the standard mass-tourism approach with our bespoke private travel model.",
+    "reasons": [
+      {
+        "icon": "Languages",
+        "title": "Licensed Professional Tour Guides",
+        "description": "No language hurdles or superficial narratives. Our certified guides convey the living history, rich mythology, and cultural nuances of every landmark with clarity and depth."
+      },
+      {
+        "icon": "Car",
+        "title": "Dedicated Chauffeur & Modern Vehicle Fleet",
+        "description": "Travel in total comfort and safety aboard modern, climate-controlled vehicles with complimentary bottled water and seasoned drivers who know every scenic road."
+      },
+      {
+        "icon": "Building2",
+        "title": "Accommodations with Distinctive Character",
+        "description": "We personally inspect and handpick former maharaja palaces (Havelis), serene Ayurvedic sanctuaries, and boutique retreats where hospitality is legendary."
+      },
+      {
+        "icon": "Headphones",
+        "title": "24/7 Dedicated Assistance & Concierge Support",
+        "description": "Enjoy uninterrupted peace of mind. You have a direct coordinator reachable via WhatsApp and phone to answer questions or adjust your daily schedule on the go."
+      }
+    ],
+    "checkpoints": [
+      "100% Tailor-Made Itineraries",
+      "Zero Crowded Tour Groups",
+      "Warm Personalized Airport Meet & Greet",
+      "Transparent, Fully Disclosed Pricing"
+    ]
+  }
+}
