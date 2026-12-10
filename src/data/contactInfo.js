@@ -21,7 +21,7 @@ const PHONES = [PRIMARY_PHONE];
 
 export const CONTACT_INFO = {
   brandName: "Indiara Tours",
-  domain: "https://indiaratours.com",
+  domain: "https://www.indiaratours.com",
   tagline:
     "Viajes privados y personalizados por la India en español, inglés, francés y alemán.",
 

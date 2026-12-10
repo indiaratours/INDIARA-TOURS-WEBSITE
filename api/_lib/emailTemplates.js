@@ -5,7 +5,7 @@
 
 const BRAND_NAME = 'Indiara Tours';
 const BRAND_UPPER = 'INDIARA TOURS';
-const BRAND_DOMAIN = 'https://indiaratours.com';
+const BRAND_DOMAIN = 'https://www.indiaratours.com';
 const PUBLIC_CONTACT_EMAIL = 'indiaratours@gmail.com';
 const PUBLIC_WHATSAPP = '+91 9630382854';
 const BRAND_LOCATION = 'Khajuraho, Madhya Pradesh, India';
@@ -368,7 +368,7 @@ export function buildUserConfirmationEmail({ formType, language, data }) {
       <a href="mailto:${PUBLIC_CONTACT_EMAIL}" style="color:#4B1A33;text-decoration:underline;">${PUBLIC_CONTACT_EMAIL}</a>.
     </p>
     <p style="margin:0;color:#8A6A2E;">
-      <a href="${BRAND_DOMAIN}" style="color:#8A6A2E;text-decoration:none;">indiaratours.com</a>
+      <a href="${BRAND_DOMAIN}" style="color:#8A6A2E;text-decoration:none;">www.indiaratours.com</a>
       &nbsp;·&nbsp; WhatsApp: ${PUBLIC_WHATSAPP}
       &nbsp;·&nbsp; ${BRAND_LOCATION}
     </p>
@@ -455,7 +455,7 @@ export function buildAdminNotificationEmail({ formType, language, submittedAt, d
 
     const bodyHtml = `
       <p style="margin:0 0 16px 0;font-size:15px;color:#4B1A33;">
-        A new <strong>Contact Form</strong> submission has been received from <strong>indiaratours.com</strong>.
+        A new <strong>Contact Form</strong> submission has been received from <strong>www.indiaratours.com</strong>.
       </p>
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#FFFFFF;border:1px solid #E3D3BF;border-radius:8px;border-collapse:collapse;">
         ${rowsHtml}
@@ -524,7 +524,7 @@ export function buildAdminNotificationEmail({ formType, language, submittedAt, d
 
   const bodyHtml = `
     <p style="margin:0 0 16px 0;font-size:15px;color:#4B1A33;">
-      A new <strong>Tour Inquiry</strong> has been submitted on <strong>indiaratours.com</strong>.
+      A new <strong>Tour Inquiry</strong> has been submitted on <strong>www.indiaratours.com</strong>.
     </p>
     <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#FFFFFF;border:1px solid #E3D3BF;border-radius:8px;border-collapse:collapse;">
       ${rowsHtml}

@@ -40,7 +40,7 @@
     "reject_all": "Reject Optional",
     "configure": "Configure Preferences",
     "modal_title": "Privacy and Cookie Preferences",
-    "modal_desc": "You can select which cookie categories you authorize on indiaratours.com. Strictly necessary cookies cannot be disabled as they ensure basic site functionality.",
+    "modal_desc": "You can select which cookie categories you authorize on www.indiaratours.com. Strictly necessary cookies cannot be disabled as they ensure basic site functionality.",
     "save_btn": "Save Preferences",
     "necessary_title": "Strictly Necessary Cookies",
     "necessary_badge": "Always Active",
