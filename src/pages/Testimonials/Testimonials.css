@@ -730,14 +730,14 @@
   font-size: clamp(2rem, 3.6vw, 2.8rem);
   font-weight: var(--font-weight-bold);
   line-height: var(--line-height-tight);
-  color: var(--color-text-primary);
+  color: rgb(248, 240, 225);
   margin-bottom: var(--space-4);
 }
 
 .testimonials-cta__text {
   font-size: var(--font-size-base);
   line-height: var(--line-height-relaxed);
-  color: var(--color-text-secondary);
+  color: rgb(248, 240, 225);
   max-width: 640px;
   margin: 0 auto var(--space-8);
 }

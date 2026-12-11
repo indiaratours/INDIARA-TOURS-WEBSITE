@@ -106,7 +106,7 @@
 .tour-hero__gradient-overlay {
   position: absolute;
   inset: 0;
-    background-color: rgba(58, 20, 40, 0.72);
+  background-color: rgba(58, 20, 40, 0.72);
 }
 
 .tour-hero__glow {
@@ -116,7 +116,7 @@
   transform: translateX(-50%);
   width: 600px;
   height: 280px;
-    background-color: transparent;
+  background-color: transparent;
   filter: blur(60px);
 }
 
@@ -414,7 +414,9 @@
   background-color: var(--color-surface);
   border: 1px solid var(--color-border-subtle);
   border-radius: var(--radius-xl);
-  transition: transform var(--transition-normal), border-color var(--transition-normal);
+  transition:
+    transform var(--transition-normal),
+    border-color var(--transition-normal);
 }
 
 .tour-highlights__card:hover {
@@ -518,13 +520,13 @@
 }
 
 .tour-itinerary__timeline::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 15px;
   bottom: 15px;
   left: 11px;
   width: 2px;
-    background-color: transparent;
+  background-color: transparent;
 }
 
 @media (min-width: 768px) {
@@ -588,7 +590,9 @@
   border: 1px solid var(--color-border-subtle);
   border-radius: var(--radius-xl);
   overflow: hidden;
-  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
 }
 
 .tour-itinerary__item.is-expanded .tour-itinerary__card {
@@ -1031,7 +1035,9 @@
   color: var(--color-text-primary);
   font-family: inherit;
   font-size: var(--font-size-sm);
-  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
 }
 
 .tour-inquiry__input:focus,
@@ -1045,7 +1051,7 @@
 .tour-inquiry__input--readonly {
   background-color: rgba(58, 20, 40, 0.7);
   border-color: var(--color-border-subtle);
-  color: var(--color-accent);
+  color: rgb(248, 240, 225);
   font-weight: var(--font-weight-semibold);
   cursor: default;
 }
@@ -1115,10 +1121,14 @@
   align-items: flex-start;
 }
 
+.tour-inquiry__accent {
+  color: rgb(248, 240, 225);
+}
+
 .tour-inquiry__notice--info {
   background-color: rgba(58, 20, 40, 0.85);
   border: 1px solid var(--color-accent-border);
-  color: var(--color-text-primary);
+  color: rgb(248, 240, 225);
 }
 
 .tour-inquiry__notice--success {
@@ -1130,7 +1140,7 @@
 .tour-inquiry__notice-text p {
   margin: var(--space-2) 0 var(--space-3);
   font-size: var(--font-size-xs);
-  color: var(--color-text-secondary);
+  color: rgb(248, 240, 225);
   line-height: var(--line-height-relaxed);
 }
 
@@ -1333,4 +1343,3 @@
   display: flex;
   justify-content: center;
 }
-

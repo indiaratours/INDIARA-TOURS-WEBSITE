@@ -591,14 +591,14 @@
 .about-why__card-title {
   font-size: var(--font-size-base);
   font-weight: var(--font-weight-semibold);
-  color: var(--color-text-primary);
+  color: rgb(248, 240, 225);
   margin-bottom: var(--space-2);
 }
 
 .about-why__card-desc {
   font-size: var(--font-size-sm);
   line-height: var(--line-height-relaxed);
-  color: var(--color-text-secondary);
+  color: rgb(248, 240, 225);
   margin: 0;
 }
 
@@ -620,7 +620,7 @@
   gap: var(--space-2);
   font-size: var(--font-size-xs);
   font-weight: var(--font-weight-medium);
-  color: var(--color-text-secondary);
+  color: rgb(248, 240, 225);
 }
 
 /* ==========================================================================
@@ -924,14 +924,14 @@
   font-size: clamp(2rem, 3.6vw, 2.8rem);
   font-weight: var(--font-weight-bold);
   line-height: var(--line-height-tight);
-  color: var(--color-text-primary);
+  color: rgb(248, 240, 225);
   margin-bottom: var(--space-4);
 }
 
 .about-cta__text {
   font-size: var(--font-size-base);
   line-height: var(--line-height-relaxed);
-  color: var(--color-text-secondary);
+  color: rgb(248, 240, 225);
   max-width: 640px;
   margin: 0 auto var(--space-8);
 }

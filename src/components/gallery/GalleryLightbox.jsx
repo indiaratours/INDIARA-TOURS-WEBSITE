@@ -1,6 +1,6 @@
-import { useEffect } from 'react';
-import { X, ChevronLeft, ChevronRight, MapPin } from 'lucide-react';
-import { useTranslation } from 'react-i18next';
+import { useEffect } from "react";
+import { X, ChevronLeft, ChevronRight, MapPin } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 /**
  * Gallery Page - Fullscreen Lightbox Modal Component
@@ -13,30 +13,30 @@ export default function GalleryLightbox({
   currentIndex = 0,
   onClose,
   onPrev,
-  onNext
+  onNext,
 }) {
-  const { t } = useTranslation('gallery');
+  const { t } = useTranslation("gallery");
 
   useEffect(() => {
     if (!isOpen) return;
 
     const handleKeyDown = (e) => {
-      if (e.key === 'Escape') {
+      if (e.key === "Escape") {
         onClose();
-      } else if (e.key === 'ArrowLeft') {
+      } else if (e.key === "ArrowLeft") {
         onPrev();
-      } else if (e.key === 'ArrowRight') {
+      } else if (e.key === "ArrowRight") {
         onNext();
       }
     };
 
     const originalOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    window.addEventListener('keydown', handleKeyDown);
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", handleKeyDown);
 
     return () => {
       document.body.style.overflow = originalOverflow;
-      window.removeEventListener('keydown', handleKeyDown);
+      window.removeEventListener("keydown", handleKeyDown);
     };
   }, [isOpen, onClose, onPrev, onNext]);
 
@@ -49,17 +49,23 @@ export default function GalleryLightbox({
       className="gallery-lightbox"
       role="dialog"
       aria-modal="true"
-      aria-label={t('ui.lightbox_aria', { defaultValue: 'Visor ampliado de fotografía' })}
+      aria-label={t("ui.lightbox_aria", {
+        defaultValue: "Visor ampliado de fotografía",
+      })}
     >
       {/* Dark backdrop */}
-      <div className="gallery-lightbox__backdrop" onClick={onClose} aria-hidden="true" />
+      <div
+        className="gallery-lightbox__backdrop"
+        onClick={onClose}
+        aria-hidden="true"
+      />
 
       {/* Close button */}
       <button
         type="button"
         className="gallery-lightbox__close-btn"
         onClick={onClose}
-        aria-label={t('lightbox.close_aria')}
+        aria-label={t("lightbox.close_aria")}
       >
         <X size={24} />
       </button>
@@ -76,7 +82,7 @@ export default function GalleryLightbox({
             type="button"
             className="gallery-lightbox__nav-btn gallery-lightbox__nav-btn--prev"
             onClick={onPrev}
-            aria-label={t('lightbox.prev_aria')}
+            aria-label={t("lightbox.prev_aria")}
           >
             <ChevronLeft size={28} />
           </button>
@@ -90,7 +96,9 @@ export default function GalleryLightbox({
           />
 
           <div className="gallery-lightbox__caption">
-            <h3 className="gallery-lightbox__caption-title">{currentImage.title}</h3>
+            <h3 className="gallery-lightbox__caption-title">
+              {currentImage.title}
+            </h3>
             {currentImage.location && (
               <span className="gallery-lightbox__caption-location">
                 <MapPin size={13} className="text-accent" />
@@ -110,7 +118,7 @@ export default function GalleryLightbox({
             type="button"
             className="gallery-lightbox__nav-btn gallery-lightbox__nav-btn--next"
             onClick={onNext}
-            aria-label={t('lightbox.next_aria')}
+            aria-label={t("lightbox.next_aria")}
           >
             <ChevronRight size={28} />
           </button>
@@ -119,4 +127,3 @@ export default function GalleryLightbox({
     </div>
   );
 }
-

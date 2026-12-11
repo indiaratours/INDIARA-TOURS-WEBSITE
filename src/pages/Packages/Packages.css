@@ -60,7 +60,7 @@
 .packages-hero__gradient-overlay {
   position: absolute;
   inset: 0;
-    background-color: rgba(58, 20, 40, 0.72);
+  background-color: rgba(58, 20, 40, 0.72);
 }
 
 .packages-hero__glow {
@@ -70,7 +70,7 @@
   transform: translateX(-50%);
   width: 550px;
   height: 250px;
-    background-color: transparent;
+  background-color: transparent;
   filter: blur(60px);
 }
 
@@ -372,7 +372,10 @@
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-semibold);
   cursor: pointer;
-  transition: border-color var(--transition-fast), background-color var(--transition-fast), color var(--transition-fast);
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast),
+    color var(--transition-fast);
 }
 
 .packages-pagination__btn:hover:not(:disabled) {
@@ -501,7 +504,7 @@
 .packages-cta__backdrop {
   position: absolute;
   inset: 0;
-    background-color: rgba(58, 20, 40, 0.72);
+  background-color: rgba(58, 20, 40, 0.72);
 }
 
 .packages-cta__glow {
@@ -511,7 +514,7 @@
   transform: translate(-50%, -50%);
   width: 500px;
   height: 250px;
-    background-color: transparent;
+  background-color: transparent;
   filter: blur(50px);
 }
 
@@ -545,13 +548,13 @@
   font-size: clamp(1.85rem, 3.5vw, 2.75rem);
   font-weight: var(--font-weight-extrabold);
   line-height: var(--line-height-tight);
-  color: var(--color-text-primary);
+  color: rgb(248, 240, 225);
   margin-bottom: var(--space-4);
 }
 
 .packages-cta__description {
   font-size: var(--font-size-base);
-  color: var(--color-text-secondary);
+  color: rgb(248, 240, 225);
   line-height: var(--line-height-relaxed);
   max-width: 54ch;
   margin-bottom: var(--space-8);
@@ -561,4 +564,3 @@
   display: flex;
   justify-content: center;
 }
-
